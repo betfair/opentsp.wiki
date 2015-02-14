@@ -74,6 +74,7 @@ although its memory usage remained constant.
 Subscribers receive the feed over
 a single, long-lived TCP connection
 initiated by aggregator.
+
 Alternatively, a subscriber may be configured
 to receive the feed over many TCP connections
 directly from forwarders and the poller.
