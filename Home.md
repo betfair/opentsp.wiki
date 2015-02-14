@@ -44,3 +44,8 @@ new data sources are integrated as plugins
 that take form of standalone programs,
 new data sinks are integrated as remote services
 that receive a copy of the metric feed.
+
+## DOCUMENTATION
+
+[[Architecture]]
+provides overview of the system.
