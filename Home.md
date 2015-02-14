@@ -4,7 +4,7 @@
 
 Every distributed monitoring solution requires a component
 resposible for extraction and transportation of server metrics.
-TSP is a message queue that centralizes handling of this common concern.
+_TSP is a message queue that centralizes handling of this common concern_.
 TSP provides a standard, shared data feed
 usable as input to a variety of monitoring services:
 time series databases,
