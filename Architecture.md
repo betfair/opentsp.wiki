@@ -121,8 +121,8 @@ The controller service eliminates this risk:
 there are zero TSP config files
 on the vast majority of servers.
 Instead,
-an environment variable CONTROL_HOST
-names a host (or vip)
+there is an environment variable CONTROL_HOST
+that names a host (or vip)
 where the controller service listens.
 
 TSP's feed dependability is also increased
