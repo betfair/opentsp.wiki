@@ -50,8 +50,8 @@ A sample wire-level view of the data feed:
 The feed contains 3 time series:
 
     os.cpu.Percent  host=www001.example.com
-    os.memory.Size  host=www001.example.com  type=Used
-    os.memory.Size  host=www001.example.com  type=Free
+    os.memory.Size  host=www001.example.com type=Used
+    os.memory.Size  host=www001.example.com type=Free
 
 Each time series has a metric section and a tags section.
 The two sections help users navigate
@@ -68,7 +68,7 @@ The feed contains 6 data points, which correspond to 2 samplings of the 3 time s
 * 1423944445 is the time of the second sample, 10 seconds later
 
 The values suggest that
-host www001.example.com has had a CPU usage spike,
+host www001.example.com has had cpu spike,
 although its memory usage remained constant.
 
 Subscribers receive the feed over
@@ -79,3 +79,57 @@ to receive the feed over many TCP connections
 directly from forwarders and the poller.
 This would be suitable for exporting the feed
 to a database like OpenTSDB.
+
+# IMPLEMENTATION
+
+All services are written in Go.
+The program integrates easily in a Unix environment,
+although the Windows version compiles,
+and has been tested to work well.
+
+Forwarding throughput has been a major goal.
+Aggregator is the forwarding hot spot.
+Betfair runs an aggregator instance
+that ingests 100K point/s,
+and duplicates it on behalf of 3 subscribers,
+causing an aggregate output of 300K point/s.
+This workload fits in 2 cores and 1 GB of RAM.
+
+The collection plugin subsystem is copied wholesale from tcollector
+because it offers so many benefits:
+* Plugins can be written in any language
+* Plugins are hot upgradable
+* Troubleshooting is a matter of re-running a script, maybe after an edit
+
+There are two departures from tcollector's plugin model:
+* There is no lib/ directory for storing configuration.
+* Support for one-shot plugins has been omitted.
+
+TSP encourages designing plugins
+so that configuration step is unnecessary.
+Plugins are expected to choose good defaults.
+
+For the rare cases where plugin configuration is necessary,
+TSP favors reading configuration over the network
+by downloading it from the controller service.
+In large-scale deployments,
+local config files can be impossible to update
+in a timely fashion.
+This impacts reliability of the metric feed,
+because inconsistently configured pipeline cannot be trusted.
+The controller service eliminates this risk:
+there are zero TSP config files
+on the vast majority of servers.
+Instead,
+an environment variable CONTROL_HOST
+names a host (or vip)
+where the controller service listens.
+
+TSP's feed dependability is also increased
+by not depending on any external message queue.
+Every TSP service builds in a bounded message queue,
+which breaks circular dependency that would arise
+if an external queue was used.
+In such case,
+the external queue would be unmonitorable using TSP,
+forming unacceptable blind spot in the monitoring solution.
