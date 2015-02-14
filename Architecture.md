@@ -115,7 +115,7 @@ by downloading it from the controller service.
 In large-scale deployments,
 local config files can be impossible to update
 in a timely fashion.
-This impacts reliability of the metric feed,
+This impacts reliability of the metric feed
 because inconsistently configured pipeline cannot be trusted.
 The controller service eliminates this risk:
 there are zero TSP config files
