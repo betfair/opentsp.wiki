@@ -68,7 +68,7 @@ The feed contains 6 data points, which correspond to 2 samplings of the 3 time s
 * 1423944445 is the time of the second sample, 10 seconds later
 
 The values suggest that
-host www001.example.com has had a CPU usage spike (0.2% -> 100%),
+host www001.example.com has had a CPU usage spike,
 although its memory usage remained constant.
 
 Subscribers receive the feed over
