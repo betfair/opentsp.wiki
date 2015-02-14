@@ -129,7 +129,7 @@ there is an environment variable CONTROL_HOST
 that names a host (or vip)
 where the controller service listens.
 
-TSP's feed dependability is also increased
+TSP feed's dependability is also increased
 by not depending on any external message queue.
 Every TSP service builds in a bounded message queue,
 which breaks circular dependency that would arise
