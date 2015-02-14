@@ -92,7 +92,7 @@ Aggregator is the forwarding hot spot.
 Betfair runs an aggregator instance
 that ingests 100K point/s,
 and duplicates it on behalf of 3 subscribers,
-causing an aggregate output of 300K point/s.
+causing aggregate output of 300K point/s.
 This workload fits in 2 cores and 1 GB of RAM.
 
 The collection plugin subsystem is copied wholesale from tcollector
