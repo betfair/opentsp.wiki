@@ -77,8 +77,11 @@ initiated by aggregator.
 Alternatively, a subscriber may be configured
 to receive the feed over many TCP connections
 directly from forwarders and the poller.
-This would be suitable for exporting the feed
-to a database like OpenTSDB.
+This would be suitable for
+a subscriber like OpenTSDB,
+which does not require consolidated feed,
+and in fact scales better with many smaller feeds
+because of its thread-per-connection design.
 
 # IMPLEMENTATION
 
