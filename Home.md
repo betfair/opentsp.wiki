@@ -43,38 +43,3 @@ Further development occurs externally:
 new data sources are integrated via collection plugins,
 new data sinks are integrated as network services
 that receive a copy of the metric feed.
-
-## ARCHITECTURE
-
-DIAGRAM_GOES_HERE
-
-**forwarder** - runs on every server;
-receives metrics from local host via collection plugins,
-and delivers them to external monitoring services:
-OpenTSDB,
-Graphite,
-etc.,
-but also to TSP aggregator (see below).
-
-**poller** - runs on one server;
-polls metrics from remote hosts,
-e.g. SNMP-capable devices
-or Internet APIs.
-Poller delivers metrics to
-the same services as forwarder.
-
-**aggregator** - runs on one server;
-receives many metric feeds
-incoming from forwarder and poller,
-and delivers one, combined feed
-to services like Riemann.
-Aggregator helps Riemann and services like it
-by saving them from having to demultiplex
-hundreds of feeds on their own.
-
-**controller** - runs on a few servers;
-controller serves configuration to
-all of the above services.
-Controller helps reduce operational overhead
-by following a pattern established by
-programs like dhcpd or zookeeper.
