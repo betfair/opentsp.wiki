@@ -33,7 +33,7 @@ Controller helps reduce operational overhead
 by following a pattern established by
 programs like dhcpd or zookeeper.
 
-# FEED EXAMPLE
+# FEED
 
 The metric feed format is a plain-text sequence of lines,
 one data point per line.
