@@ -46,14 +46,14 @@ A sample wire-level view of the data feed:
     put os.memory.Size 1423944445 129078112 host=www001.example.com type=Used
     put os.memory.Size 1423944445 5139616 host=www001.example.com type=Free
 
-The feed contains 3 time series:
+The feed contains 3 time series named:
 
     os.cpu.Percent  host=www001.example.com
     os.memory.Size  host=www001.example.com type=Used
     os.memory.Size  host=www001.example.com type=Free
 
-Each time series has a metric section and a tags section.
-The two sections help users navigate
+The name has two sections: a metric section and a tags section.
+These sections help users navigate
 the vast space of available time series.
 
 The _metric_ section is dot-delimited,
