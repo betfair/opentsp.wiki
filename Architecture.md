@@ -21,10 +21,9 @@ the same services as forwarder.
 receives many metric feeds
 incoming from forwarder and poller,
 and delivers one, combined feed
-to services like Riemann.
-Aggregator helps Riemann and services like it
-by saving them from having to demultiplex
-hundreds of feeds on their own.
+to services like Riemann,
+which saves them from having to
+demultiplex hundreds of feeds on their own.
 
 **controller** - runs on a few servers;
 controller serves configuration to
