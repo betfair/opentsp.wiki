@@ -6,11 +6,12 @@ DIAGRAM_GOES_HERE
 
 Runs on every server;
 receives metrics from local host via collection plugins,
-and delivers them to external monitoring services:
+and delivers them as a single host feed to external monitoring services:
 OpenTSDB,
 Graphite,
 etc.,
-but also to TSP aggregator (see below).
+but also to TSP aggregator,
+which combines host feeds into a global site feed.
 
 ### Poller
 
