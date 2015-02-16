@@ -1,5 +1,3 @@
-# SERVICES
-
 ![Diagram](https://raw.githubusercontent.com/betfair/opentsp/gh-pages/wiki/services.png)
 
 ### Forwarder
