@@ -123,10 +123,6 @@ because inconsistently configured pipeline cannot be trusted.
 The controller service eliminates this risk:
 there are zero TSP config files
 on the vast majority of servers.
-Instead,
-there is an environment variable CONTROL_HOST
-that names a host (or vip)
-where the controller service listens.
 
 TSP does not depend on any external message queue.
 Every TSP service builds in a bounded message queue,
