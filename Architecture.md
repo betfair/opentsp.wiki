@@ -1,6 +1,6 @@
 # SERVICES
 
-DIAGRAM_GOES_HERE
+![Diagram](https://raw.githubusercontent.com/betfair/opentsp/gh-pages/wiki/services.png)
 
 ### Forwarder
 
