@@ -6,12 +6,10 @@ DIAGRAM_GOES_HERE
 
 Runs on every server.
 Receives metrics from local host via collection plugins,
-and delivers them as a single host feed to external monitoring services:
-OpenTSDB,
-Graphite,
-etc.,
-but also to TSP aggregator,
-which combines host feeds into a global site feed.
+and delivers them as a single host feed to external monitoring services
+that benefit from many small feeds
+(e.g. OpenTSDB),
+but also to TSP aggregator (see below).
 
 ### Poller
 
@@ -28,9 +26,12 @@ Runs on one server.
 Receives many metric feeds
 incoming from forwarder and poller,
 and delivers one, combined feed
-to services like Riemann,
-which saves them from having to
-demultiplex hundreds of feeds on their own.
+to external monitoring systems that DON'T benefit
+from receiving many small feeds,
+for example Riemann.
+This aggregation step
+centralizes efficient concurrency handling
+on behalf of all such services.
 
 ### Controller
 
