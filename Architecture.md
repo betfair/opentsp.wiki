@@ -132,5 +132,5 @@ forming unacceptable blind spot in the monitoring solution.
 TSP allows the monitoring system to degrade gracefully.
 For example,
 OpenTSDB becoming unavailable is not a catastrophic event
-because monitoring systems that depend on aggregator feed
+because monitoring services that depend on aggregator feed
 continue to operate unaffected.
