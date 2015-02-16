@@ -11,7 +11,7 @@ and to
 for real-time graphing and alerting.
 In addition, various monitoring experiments
 are being tried thanks to the ease with which
-a developer can obtain a private copy of the TSP feed.
+any developer can obtain a private copy of the TSP feed.
 
 The set of metrics that the TSP agent extracts
 is defined by plugins,
