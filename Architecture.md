@@ -1,4 +1,4 @@
-<img src="http://opentsp.org/wiki/services.svg"></img>
+<img src="http://opentsp.org/wiki/services.svg">
 
 ### Forwarder
 
