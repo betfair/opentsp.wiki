@@ -3,7 +3,8 @@
 ### Forwarder
 
 Runs on every server.
-Receives metrics from local host via collection plugins.
+Collects metrics for local host via plugins,
+which are standalone programs that write metrics to standard output.
 Delivers metrics in a single feed to external monitoring services
 that benefit from receiving many partial feeds
 (e.g. OpenTSDB).
