@@ -10,4 +10,7 @@ alerting systems,
 real-time dashboards,
 and so on.
 
-The current release is LINK_GOES_HERE, released DATE_GOES_HERE.
+The current release is LINK_GOES_HERE,
+released DATE_GOES_HERE.
+
+See the [[Status]] page for more information about the project.
