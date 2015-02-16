@@ -1,6 +1,4 @@
-# SERVICES
-
-DIAGRAM_GOES_HERE
+<img src="http://opentsp.org/wiki/services.svg"></img>
 
 ### Forwarder
 
