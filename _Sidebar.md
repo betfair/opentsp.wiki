@@ -5,5 +5,5 @@
 [[Documentation]]
 * [[Architecture]]
 * [[Installation]]
-* [[Howto]]
+* [[HOWTO]]
 * [[Manual Pages]]
