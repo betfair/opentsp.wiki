@@ -13,7 +13,7 @@ but also to TSP aggregator (see below).
 
 Runs on one server.
 Polls metrics from remote hosts,
-e.g. SNMP-capable devices
+e.g. SNMP-only devices
 or Internet APIs.
 Poller delivers metrics to
 the same services as forwarder.
