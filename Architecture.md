@@ -132,9 +132,9 @@ TSP forwarder, aggregator, and poller
 do not depend on any external message queue.
 Every one of them builds in a bounded message queue,
 which breaks circular dependency that would arise
-if an external queue was used (e.g. RabbitMQ).
+if an external queue such as RabbitMQ was used.
 In such case,
-the RabbitMQ would be unmonitorable using TSP,
+RabbitMQ would be unmonitorable using TSP,
 introducing an unacceptable blind spot in the monitoring solution.
 
 TSP controller
