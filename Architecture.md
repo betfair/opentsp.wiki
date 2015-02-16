@@ -164,6 +164,6 @@ continue to operate unaffected.
 
 ## Nagios
 
-## Logstash/Splunk/etc
+## Logstash/Fluent/Splunk/etc
 
 ## Heka
