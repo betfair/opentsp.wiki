@@ -157,3 +157,11 @@ OpenTSDB becoming unavailable is not a catastrophic event
 because monitoring services that depend on the aggregator feed
 (e.g. Riemann)
 continue to operate unaffected.
+
+# COMPARED WITH ...
+
+## tcollector
+
+## Nagios
+
+## Logstash/Splunk/etc
