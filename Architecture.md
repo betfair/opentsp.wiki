@@ -128,13 +128,22 @@ in a timely fashion,
 which impacts reliability of the metric feed
 because inconsistently configured pipeline cannot be trusted.
 
-TSP does not depend on any external message queue.
-Every TSP service builds in a bounded message queue,
+TSP forwarder, aggregator, and poller
+do not depend on any external message queue.
+Every one of them builds in a bounded message queue,
 which breaks circular dependency that would arise
-if an external queue was used.
+if an external queue was used (e.g. RabbitMQ).
 In such case,
-the external queue would be unmonitorable using TSP,
-forming unacceptable blind spot in the monitoring solution.
+the RabbitMQ would be unmonitorable using TSP,
+introducing an unacceptable blind spot in the monitoring solution.
+
+TSP controller
+does not depend on any external configuration store.
+such as zookeeper or etcd.
+It reads configuration from a local file,
+which holds static content similar to dhcpd.conf.
+That file can be maintained by hand,
+or generated based on some external store.
 
 TSP allows the monitoring system to degrade gracefully.
 For example,
