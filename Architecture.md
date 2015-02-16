@@ -139,11 +139,13 @@ introducing an unacceptable blind spot in the monitoring solution.
 
 TSP controller
 does not depend on any external configuration store.
-such as zookeeper or etcd.
 It reads configuration from a local file,
 which holds static content similar to dhcpd.conf.
 That file can be maintained by hand,
-or generated based on some external store.
+or generated offline based on some external store.
+If an external store such as zookeeper was in the critical path,
+a monitoring blind spot would be introduced:
+zookeeper would be unmonitorable using TSP.
 
 TSP allows the monitoring system to degrade gracefully.
 For example,
