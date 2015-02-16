@@ -6,4 +6,4 @@
 * [[Architecture]]
 * [[Installation]]
 * [[Howto]]
-* [[Manpages]]
+* [[Manual Pages]]
