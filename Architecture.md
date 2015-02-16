@@ -27,7 +27,7 @@ Receives many metric feeds
 incoming from forwarder and poller.
 Delivers metrics in a single feed
 to external monitoring services that DON'T benefit
-from receiving many small feeds
+from receiving many partial feeds
 (e.g. Riemann).
 This aggregation step
 centralizes scalable concurrency handling
@@ -90,7 +90,7 @@ directly from forwarders and the poller.
 This would be suitable for
 a subscriber like OpenTSDB,
 which does not require consolidated feed,
-and in fact scales better with many smaller feeds
+and in fact scales better with many partial feeds
 because of its thread-per-connection design.
 
 # IMPLEMENTATION
