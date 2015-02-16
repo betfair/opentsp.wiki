@@ -1,5 +1,7 @@
-[[Home]]
+[Home]
+
 [[Status]]
+
 [[Documentation]]
 * [[Architecture]]
 * [[Installation]]
