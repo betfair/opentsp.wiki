@@ -2,7 +2,9 @@
 
 DIAGRAM_GOES_HERE
 
-**forwarder** - runs on every server;
+### Forwarder
+
+Runs on every server;
 receives metrics from local host via collection plugins,
 and delivers them to external monitoring services:
 OpenTSDB,
@@ -10,14 +12,18 @@ Graphite,
 etc.,
 but also to TSP aggregator (see below).
 
-**poller** - runs on one server;
+### Poller
+
+Runs on one server;
 polls metrics from remote hosts,
 e.g. SNMP-capable devices
 or Internet APIs.
 Poller delivers metrics to
 the same services as forwarder.
 
-**aggregator** - runs on one server;
+### Aggregator
+
+Runs on one server;
 receives many metric feeds
 incoming from forwarder and poller,
 and delivers one, combined feed
@@ -25,7 +31,9 @@ to services like Riemann,
 which saves them from having to
 demultiplex hundreds of feeds on their own.
 
-**controller** - runs on a few servers;
+### Controller
+
+Runs on a few servers;
 controller serves configuration to
 all of the above services.
 Controller helps reduce operational overhead
