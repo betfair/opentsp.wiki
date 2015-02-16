@@ -24,9 +24,9 @@ Delivers metrics identically to forwarder.
 ### Aggregator
 
 Runs on one server.
-Receives many metric feeds
+Receives many partial feeds
 incoming from forwarder and poller.
-Delivers metrics in a single feed
+Delivers metrics in a single, complete feed
 to external monitoring services that DON'T benefit
 from receiving many partial feeds
 (e.g. Riemann).
