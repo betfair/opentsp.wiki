@@ -1,4 +1,4 @@
-![Diagram](https://raw.githubusercontent.com/betfair/opentsp/gh-pages/wiki/services.png)
+<img src="http://opentsp.org/wiki/services.svg"></img>
 
 ### Forwarder
 
