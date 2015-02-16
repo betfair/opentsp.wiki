@@ -9,3 +9,5 @@ time series databases,
 alerting systems,
 real-time dashboards,
 and so on.
+
+The current release is LINK_GOES_HERE, released DATE_GOES_HERE.
