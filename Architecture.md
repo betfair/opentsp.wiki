@@ -9,7 +9,8 @@ that benefit from receiving many small feeds
 (e.g. OpenTSDB).
 Also delivers a copy of the feed to TSP aggregator,
 which accomodates services
-that don't benefit from receiving many small feeds.
+that don't benefit from receiving many small feeds
+(e.g. Riemann).
 
 ### Poller
 
