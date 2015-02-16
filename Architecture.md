@@ -3,8 +3,8 @@
 ### Forwarder
 
 Runs on every server.
-Receives metrics from local host via collection plugins,
-and delivers them as a single host feed to external monitoring services
+Receives metrics from local host via collection plugins.
+Delivers metrics in a single feed to external monitoring services
 that benefit from many small feeds
 (e.g. OpenTSDB),
 but also to TSP aggregator (see below).
@@ -15,20 +15,19 @@ Runs on one server.
 Polls metrics from remote hosts,
 e.g. SNMP-only devices
 or Internet APIs.
-Poller delivers metrics to
-the same services as forwarder.
+Delivers metrics identically to forwarder.
 
 ### Aggregator
 
 Runs on one server.
 Receives many metric feeds
-incoming from forwarder and poller,
-and delivers one, combined feed
-to external monitoring systems that DON'T benefit
-from receiving many small feeds,
-for example Riemann.
+incoming from forwarder and poller.
+Delivers metrics in a single feed
+to external monitoring services that DON'T benefit
+from receiving many small feeds
+(e.g. Riemann).
 This aggregation step
-centralizes efficient concurrency handling
+centralizes scalable concurrency handling
 on behalf of all such services.
 
 ### Controller
@@ -36,7 +35,7 @@ on behalf of all such services.
 Runs on a few servers.
 Serves configuration to
 all of the above services.
-Controller helps reduce operational overhead
+Helps reduce operational overhead
 by following a pattern established by
 programs like dhcpd or zookeeper.
 
