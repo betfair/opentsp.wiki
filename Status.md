@@ -1,5 +1,3 @@
-Latest release is LINK_GOES_HERE
-
 [Betfair](http://en.wikipedia.org/wiki/Betfair)
 has been using TSP in production
 as standard source of monitoring data
