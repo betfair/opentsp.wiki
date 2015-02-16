@@ -5,11 +5,11 @@
 Runs on every server.
 Receives metrics from local host via collection plugins.
 Delivers metrics in a single feed to external monitoring services
-that benefit from receiving many small feeds
+that benefit from receiving many partial feeds
 (e.g. OpenTSDB).
 Also delivers a copy of the feed to TSP aggregator,
 which accomodates services
-that don't benefit from receiving many small feeds
+that don't benefit from receiving many partial feeds
 (e.g. Riemann).
 
 ### Poller
