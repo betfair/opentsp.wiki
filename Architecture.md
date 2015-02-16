@@ -117,12 +117,9 @@ TSP favors reading configuration over the network
 by downloading it from the controller service.
 In large-scale deployments,
 local config files can be impossible to update
-in a timely fashion.
-This impacts reliability of the metric feed
+in a timely fashion,
+which impacts reliability of the metric feed
 because inconsistently configured pipeline cannot be trusted.
-The controller service eliminates this risk:
-there are zero TSP config files
-on the vast majority of servers.
 
 TSP does not depend on any external message queue.
 Every TSP service builds in a bounded message queue,
