@@ -94,7 +94,7 @@ which does not require consolidated feed,
 and in fact scales better with many partial feeds
 because of its thread-per-connection design.
 
-By construction,
+Thanks to regular sampling,
 the feed does NOT suffer from
 load-induced variability in data rate.
 Data rate remains constant
