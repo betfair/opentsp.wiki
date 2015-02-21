@@ -94,6 +94,14 @@ which does not require consolidated feed,
 and in fact scales better with many partial feeds
 because of its thread-per-connection design.
 
+By construction,
+the feed does NOT suffer from
+load-induced variability in data rate.
+Data rate remains constant
+even when the monitored systems are running hot.
+This is in contrast
+to any event-based monitoring feed (e.g. HTTP access_log).
+
 # IMPLEMENTATION
 
 All services are written in Go.
