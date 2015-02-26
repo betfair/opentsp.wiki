@@ -120,9 +120,9 @@ This workload fits in 2 cores and 1 GB of RAM.
 Data points traverse the pipeline with minimum latency.
 TSP forwarder, aggregator, and poller
 write to sockets in a line-buffered way,
-which lets feed subscriber observe new data point
+which lets feed subscriber observe a new data point
 within milliseconds of its creation.
-Nagle's algorithm in TCP keeps packet length in check
+Nagle's algorithm in TCP/IP keeps packet length in check
 (at a low latency penalty).
 
 TSP forwarder, poller, and aggregator
