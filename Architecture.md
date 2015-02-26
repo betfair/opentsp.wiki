@@ -9,14 +9,13 @@ that write metrics to standard output.
 Merges plugin output into a single TCP stream,
 and publishes it to remote subscribers.
 A subscriber like OpenTSDB
-receives the stream directly
+receives TCP streams directly
 from the many forwarders (designated as "...")
 because it benefits from by-host sharding.
 A subscriber like Riemann
-prefers an unsharded version
-(one fat TCP stream)
-so it receives it via aggregator,
-which merges the host shards.
+prefers the unsharded version
+(one fat TCP stream),
+which it obtains from aggregator.
 
 ### Poller
 
@@ -34,7 +33,7 @@ Merges their data into a single stream,
 and re-publishes it to remote subscribers.
 This step centralizes scalable merging of TCP streams
 on behalf of job-like subscribers (e.g. Riemann).
-Does not transform any metric data.
+Does not transform any data.
 
 ### Controller
 
