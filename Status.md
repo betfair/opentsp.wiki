@@ -1,6 +1,6 @@
 [Betfair](http://en.wikipedia.org/wiki/Betfair)
 has been using TSP in production
-as standard source of monitoring data
+as standard source of monitoring data (1 million metrics)
 since August 2014.
 TSP is used to duplicate the metric data stream,
 feeding it to
