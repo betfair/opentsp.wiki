@@ -3,15 +3,20 @@
 ### Forwarder
 
 Runs on every server.
-Collects metrics for local host via plugins,
-which are standalone programs that write metrics to standard output.
-Delivers metrics in a single feed to external monitoring services
-that benefit from receiving many partial feeds
-(e.g. OpenTSDB).
-Also delivers a copy of the feed to TSP aggregator,
-which accomodates services
-that don't benefit from receiving many partial feeds
-(e.g. Riemann).
+Collects metrics for local host using plugins,
+which are standalone programs
+that write metrics to standard output.
+Merges plugin output into a single stream,
+and publishes it to remote subscribers.
+A subscriber like OpenTSDB
+receives the feed directly
+from many forwarders (designated as "...")
+because it benefits from by-host sharding.
+A subscriber like Riemann
+prefers unsharded version
+(full stream over 1 TCP connection)
+so it receives it via aggregator,
+which merges the host shards.
 
 ### Poller
 
@@ -24,15 +29,12 @@ Delivers metrics identically to forwarder.
 ### Aggregator
 
 Runs on one server.
-Receives many partial feeds
-incoming from forwarder and poller.
-Delivers metrics in a single, complete feed
-to external monitoring services that DON'T benefit
-from receiving many partial feeds
-(e.g. Riemann).
-This aggregation step
-centralizes scalable concurrency handling
-on behalf of all such services.
+Subscribes to forwarder and poller streams.
+Merges their data into a single stream,
+and re-publishes it to remote subscribers.
+This step centralizes scalable merging of TCP streams
+on behalf of job-like subscribers (e.g. Riemann).
+Does not transform any metric data.
 
 ### Controller
 
