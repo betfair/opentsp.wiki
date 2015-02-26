@@ -37,11 +37,13 @@ on behalf of all such services.
 ### Controller
 
 Runs on a few servers.
-Serves configuration to
+Responds to configuration requests made by
 all of the above services.
 Helps reduce operational overhead
-by following a pattern established by
-programs like dhcpd or zookeeper.
+by letting the operator
+dynamically reconfigure the pipeline,
+analogously to how dhcpd(8) helps
+reconfigure an entire computer network.
 
 # FEED
 
