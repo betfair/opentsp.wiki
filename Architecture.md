@@ -122,7 +122,7 @@ causing aggregate output of 300K point/s.
 This workload fits in 2 cores and 1 GB of RAM.
 
 Data points traverse the pipeline with minimum latency.
-TSP forwarder, aggregator, and poller
+Forwarder, aggregator, and poller
 write to sockets in a line-buffered way,
 which lets feed subscriber observe a new data point
 within milliseconds of its creation.
@@ -154,7 +154,7 @@ in a timely fashion,
 which impacts reliability of the metric feed
 because inconsistently configured pipeline cannot be trusted.
 
-TSP forwarder, aggregator, and poller
+Forwarder, aggregator, and poller
 do not depend on any external message queue.
 Every one of them builds in a bounded message queue,
 which breaks circular dependency that would arise
@@ -163,8 +163,7 @@ In such case,
 RabbitMQ would be unmonitorable using TSP,
 introducing an unacceptable blind spot in the monitoring solution.
 
-TSP controller
-does not depend on any external configuration store.
+Controller does not depend on any external configuration store.
 It reads configuration from a local file,
 which holds static content similar to dhcpd.conf.
 That file can be maintained by hand,
