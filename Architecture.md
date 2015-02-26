@@ -6,15 +6,15 @@ Runs on every server.
 Collects metrics for local host using plugins,
 which are standalone programs
 that write metrics to standard output.
-Merges plugin output into a single stream,
+Merges plugin output into a single TCP stream,
 and publishes it to remote subscribers.
 A subscriber like OpenTSDB
-receives the feed directly
-from many forwarders (designated as "...")
+receives the stream directly
+from the many forwarders (designated as "...")
 because it benefits from by-host sharding.
 A subscriber like Riemann
-prefers unsharded version
-(full stream over 1 TCP connection)
+prefers an unsharded version
+(one fat TCP stream)
 so it receives it via aggregator,
 which merges the host shards.
 
