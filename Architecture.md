@@ -125,7 +125,9 @@ TSP forwarder, aggregator, and poller
 write to sockets in a line-buffered way,
 which lets feed subscriber observe a new data point
 within milliseconds of its creation.
-Nagle's algorithm in TCP/IP keeps packet length in check
+Nagle's algorithm in TCP/IP
+is responsible for batching these data points
+into good-sized packets
 (at a low latency penalty).
 
 The collection plugin subsystem is copied wholesale from tcollector
