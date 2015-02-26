@@ -125,11 +125,6 @@ within milliseconds of its creation.
 Nagle's algorithm in TCP/IP keeps packet length in check
 (at a low latency penalty).
 
-TSP forwarder, poller, and aggregator
-forward data points to their subscribers
-as fast as possible,
-The only artificial source of latency 
-
 The collection plugin subsystem is copied wholesale from tcollector
 because it offers so many benefits:
 * Plugins can be written in any language
