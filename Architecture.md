@@ -117,6 +117,19 @@ and duplicates it on behalf of 3 subscribers,
 causing aggregate output of 300K point/s.
 This workload fits in 2 cores and 1 GB of RAM.
 
+Data points traverse the pipeline with minimum latency.
+TSP forwarder, aggregator, and poller
+write to sockets in a line-buffered way,
+which lets feed subscriber observe new data point
+within milliseconds of its creation.
+Nagle's algorithm in TCP keeps packet length in check
+(at a low latency penalty).
+
+TSP forwarder, poller, and aggregator
+forward data points to their subscribers
+as fast as possible,
+The only artificial source of latency 
+
 The collection plugin subsystem is copied wholesale from tcollector
 because it offers so many benefits:
 * Plugins can be written in any language
@@ -165,13 +178,3 @@ OpenTSDB becoming unavailable is not a catastrophic event
 because monitoring services that depend on the aggregator feed
 (e.g. Riemann)
 continue to operate unaffected.
-
-# COMPARED WITH ...
-
-## tcollector
-
-## Nagios
-
-## Logstash/Fluent/Splunk/etc
-
-## Heka
