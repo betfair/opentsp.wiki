@@ -43,7 +43,7 @@ all of the above services.
 Helps reduce operational overhead
 by letting the operator
 dynamically reconfigure the pipeline
-(e.g. add subscriber),
+(e.g. add a subscriber),
 analogously to how dhcpd(8) helps
 reconfigure an entire computer network.
 
