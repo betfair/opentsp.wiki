@@ -11,7 +11,7 @@ and publishes it to remote subscribers.
 A subscriber like OpenTSDB
 receives TCP streams directly
 from the many forwarders (designated as "...")
-because it benefits from by-host sharding.
+because it benefits from by-server sharding.
 A subscriber like Riemann
 prefers the unsharded version
 (one fat TCP stream),
@@ -29,7 +29,7 @@ Delivers metrics identically to forwarder.
 
 Runs on one server.
 Subscribes to forwarder and poller streams.
-Merges their data into a single stream,
+Merges their data into a single TCP stream,
 and re-publishes it to remote subscribers.
 This step centralizes scalable merging of TCP streams
 on behalf of job-like subscribers (e.g. Riemann).
