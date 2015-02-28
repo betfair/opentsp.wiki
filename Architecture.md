@@ -7,7 +7,8 @@ Collects metrics for local host using plugins,
 which are standalone programs
 that write metrics to standard output.
 Merges plugin output into a single TCP stream,
-and publishes it to remote subscribers.
+and publishes it to remote subscribers
+over a simple protocol (see FEED).
 A subscriber like OpenTSDB
 receives TCP streams directly
 from the many forwarders (designated as "...")
@@ -38,7 +39,7 @@ Does not transform any data.
 ### Controller
 
 Runs on a few servers.
-Responds to configuration requests made by
+Responds to configuration requests (HTTP) made by
 all of the above services.
 Helps reduce operational overhead
 by letting the operator
