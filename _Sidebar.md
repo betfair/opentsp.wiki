@@ -1,8 +1,8 @@
-[[Home]]
+**[[Home]]**
 
-[[Status]]
+**[[Status]]**
 
-[[Documentation]]
+**[[Documentation]]**
 * [[Architecture]]
 * [[Installation]]
 * [[HOWTO]]
