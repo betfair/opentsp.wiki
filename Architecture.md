@@ -46,7 +46,7 @@ Merges their data into a single TCP stream,
 and re-publishes it to remote subscribers.
 This step centralizes scalable merging of TCP streams
 on behalf of job-like subscribers (e.g. Riemann).
-Does not transform any data.
+Does not transform data in any way.
 
 ### Controller
 
