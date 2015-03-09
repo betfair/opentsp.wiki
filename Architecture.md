@@ -148,7 +148,7 @@ into good-sized packets
 The collection plugin subsystem is copied wholesale from tcollector
 because it offers so many benefits:
 * Plugins can be written in any language
-* Plugins are hot upgradable
+* Plugins are hot-upgradable
 * Troubleshooting is a matter of re-running a script, maybe after an edit
 
 There are two departures from tcollector's plugin model:
