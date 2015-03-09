@@ -1,6 +1,6 @@
 ### System Goal
 
-There is one overarching goal:
+The overarching goal is:
 _serve all data center metrics as a low-latency stream_.
 This lays a foundation for higher-level services:
 alert generators,
