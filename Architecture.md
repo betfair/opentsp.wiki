@@ -3,7 +3,7 @@
 The overarching goal is:
 _make all cluster metrics accessible in a streaming API_.
 
-This API lays a foundation for higher-level server monitoring systems:
+This API lays a foundation for higher-level server monitoring solutions:
 alert generators,
 real-time dashboards,
 time series databases that enable retrospective analysis,
