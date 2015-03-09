@@ -1,7 +1,7 @@
 # OVERVIEW
 
 The overarching goal is:
-_make all cluster metrics accessible in a streaming API_.
+_make all cluster metrics accessible using a streaming API_.
 
 This API lays a foundation for higher-level server monitoring solutions:
 alert generators,
