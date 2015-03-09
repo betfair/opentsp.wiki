@@ -1,7 +1,7 @@
 ### System Goal
 
 The overarching goal is:
-_make cluster metrics accessible in a streaming API_.
+_make all cluster metrics accessible in a streaming API_.
 This lays a foundation for higher-level server monitoring systems:
 alert generators,
 real-time dashboards,
