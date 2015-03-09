@@ -143,7 +143,7 @@ within milliseconds of its creation.
 Nagle's algorithm in TCP/IP
 is responsible for batching these data points
 into good-sized packets
-(at a low latency penalty).
+(at a modest latency cost).
 
 The collection plugin subsystem is copied wholesale from tcollector
 because it offers so many benefits:
