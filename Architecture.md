@@ -8,9 +8,8 @@ alert generators,
 real-time dashboards,
 time series databases that enable retrospective analysis,
 and so on.
-The API can also satisfy non-monitoring needs.
-For example,
-it could be used to make load balancing decisions.
+(The API can also satisfy non-monitoring needs,
+for example to help make load balancing decisions.)
 
 The TSP services are:
 
