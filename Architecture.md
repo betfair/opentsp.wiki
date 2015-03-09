@@ -1,7 +1,7 @@
 ### System Goal
 
 The overarching goal is:
-_serve all data center metrics as a low-latency stream_.
+_make all server metrics accessible in a streaming API_.
 This lays a foundation for higher-level services:
 alert generators,
 real-time dashboards,
