@@ -1,4 +1,4 @@
-### System Goal
+# OVERVIEW
 
 The overarching goal is:
 _make all cluster metrics accessible in a streaming API_.
