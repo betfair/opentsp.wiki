@@ -58,7 +58,8 @@ Runs on a few servers.
 Responds to configuration requests (HTTP) made by
 all of the above services.
 Helps reduce operational overhead
-by letting the operator
+by giving the operator
+a central point of control that can
 dynamically reconfigure the pipeline
 (e.g. add a subscriber),
 analogously to how dhcpd(8) helps
