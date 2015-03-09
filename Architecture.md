@@ -20,7 +20,8 @@ which are standalone programs
 that write metrics to standard output.
 Merges plugin output into a single TCP stream,
 and publishes it to remote subscribers
-over a simple protocol (see FEED).
+over a simple protocol
+(see [FEED](https://github.com/betfair/opentsp/wiki/Architecture#feed)).
 A subscriber like OpenTSDB
 receives TCP streams directly
 from the many forwarders (designated as "...")
