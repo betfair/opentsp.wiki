@@ -124,7 +124,13 @@ even when the monitored systems are running hot.
 This is in contrast
 to any event-based monitoring feed (e.g. HTTP access_log).
 
-# IMPLEMENTATION
+# FITNESS FOR PURPOSE
+
+The information contained in this section
+is not necessary for understanding TSP
+at a high level, but it may help decide
+if TSP will fit well into your existing
+architecture.
 
 All services are written in Go.
 The program integrates easily in a Unix environment,
@@ -151,19 +157,20 @@ into good-sized packets
 
 The collection plugin subsystem is copied wholesale from tcollector
 because it offers so many benefits:
-* Plugins can be written in any language
-* Plugins are hot-upgradable
-* Troubleshooting is a matter of re-running a script, maybe after an edit
+* Plugins can be written in any language.
+* Plugins are hot-upgradable.
+* Troubleshooting is a matter of re-running a script, maybe after an edit.
 
 There are two departures from tcollector's plugin model:
-* There is no lib/ directory for storing configuration.
+* There is no lib/ directory for storing local configuration.
 * Support for one-shot plugins has been omitted.
 
-TSP encourages designing plugins
-so that configuration step is unnecessary.
+TSP eschews local configuration.
+Developers are encouraged to design plugins
+so that the configuration step is unnecessary.
 Plugins are expected to choose good defaults.
 
-For the rare cases where plugin configuration is necessary,
+For the rare cases where plugin configuration is unavoidable,
 TSP favors reading configuration over the network
 by downloading it from the controller service.
 In large-scale deployments,
