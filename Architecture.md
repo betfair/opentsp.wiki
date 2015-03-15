@@ -33,6 +33,8 @@ A subscriber like Riemann
 prefers the unsharded version
 (one fat TCP stream),
 which it obtains from the aggregator.
+Described in detail in
+[tsp-forwarder(8)](../Manual-Pages#tsp-forwarder8)
 
 ### Poller
 
