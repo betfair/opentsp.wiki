@@ -167,6 +167,18 @@ is responsible for batching these data points
 into good-sized packets
 (at a modest latency cost).
 
+TSP follows a hybrid push/pull model.
+Forwarder *pulls* metrics
+over procfs/snmp/jmx/etc
+but it *pushes* them to any subscribers.
+Pulling offers two advantages:
+(1) control over the sampling interval,
+(2) independent development of the monitoring system
+as there is no tsp library that needs linking into the apps.
+The main advantage of pushing
+is that it handles temporary errors
+such as network partitions or subscriber overload.
+
 The collection plugin subsystem is copied wholesale from tcollector
 because it offers so many benefits:
 * Plugins can be written in any language.
