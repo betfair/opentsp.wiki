@@ -18,7 +18,7 @@ The TSP services are:
 ### Forwarder
 
 Aka
-[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8).
+[tsp-forwarder](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8).
 Runs on every server.
 Collects metrics for local host using plugins,
 which are standalone programs
@@ -38,7 +38,7 @@ which it obtains from the aggregator.
 
 ### Poller
 
-Aka [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8).
+Aka [tsp-poller](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8).
 Runs on one server.
 Polls metrics from remote hosts,
 e.g. SNMP-only devices
@@ -48,7 +48,7 @@ Delivers metrics identically to forwarder.
 ### Aggregator
 
 Aka
-[tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8).
+[tsp-aggregator](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8).
 Runs on one server.
 Subscribes to forwarder and poller streams.
 Merges their data into a single TCP stream,
@@ -60,7 +60,7 @@ Does not transform data in any way.
 ### Controller
 
 Aka
-[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8).
+[tsp-controller](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8).
 Runs on a few servers.
 Responds to configuration requests (HTTP) made by
 all of the above services.
