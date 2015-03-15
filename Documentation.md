@@ -2,4 +2,4 @@
 provides overview of the system.
 
 [[Manual Pages]]
-is a snapshot of all man pages installed on the server.
+describe every component of the system.
