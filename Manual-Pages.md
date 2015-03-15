@@ -10,7 +10,7 @@
 
 [[tsp-poller(8)]] - extract time series from remote hosts
 
-### collect-statse(1)
+## collect-statse(1)
 
     NAME
            collect-statse - derive time series from a flow of Statse records
@@ -134,7 +134,7 @@
            tifier  to  the  metric  name of every outgoing record, for example the
            application's name.  Failing that, the records will be merged.
 
-### statse(5)
+## statse(5)
 
     NAME
            statse - a protocol for exporting event-based metric data
@@ -299,7 +299,7 @@
     SEE ALSO
            collect-statse(1)
 
-### tsp-aggregator(8)
+## tsp-aggregator(8)
 
     NAME
            tsp-aggregator - aggregate time series
@@ -351,7 +351,7 @@
     SEE ALSO
            tsp-forwarder(8)
 
-### tsp-controller(8)
+## tsp-controller(8)
 
     NAME
            tsp-controller - control the time series pipeline
@@ -487,7 +487,7 @@
                  dedup="true"/>
            </network>
 
-### tsp-forwarder(8)
+## tsp-forwarder(8)
 
     NAME
            tsp-forwarder - forward time series
@@ -642,7 +642,7 @@
                 }
            }
 
-### tsp-poller(8)
+## tsp-poller(8)
 
     NAME
            tsp-poller - extract time series from remote hosts
