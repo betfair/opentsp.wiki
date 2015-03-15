@@ -18,7 +18,7 @@ and reference it from every host:
 
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
 is a service responsible for cluster management.
-All TSP processes follow instructions fetched from the controller.
+All TSP processes follow instructions served by the controller.
 
 Start a few instances:
 
