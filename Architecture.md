@@ -17,6 +17,8 @@ The TSP services are:
 
 ### Forwarder
 
+Aka
+[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8).
 Runs on every server.
 Collects metrics for local host using plugins,
 which are standalone programs
@@ -33,11 +35,10 @@ A subscriber like Riemann
 prefers the unsharded version
 (one fat TCP stream),
 which it obtains from the aggregator.
-Described in detail in
-[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8).
 
 ### Poller
 
+Aka [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8).
 Runs on one server.
 Polls metrics from remote hosts,
 e.g. SNMP-only devices
@@ -46,6 +47,8 @@ Delivers metrics identically to forwarder.
 
 ### Aggregator
 
+Aka
+[tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8).
 Runs on one server.
 Subscribes to forwarder and poller streams.
 Merges their data into a single TCP stream,
@@ -56,6 +59,8 @@ Does not transform data in any way.
 
 ### Controller
 
+Aka
+[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8).
 Runs on a few servers.
 Responds to configuration requests (HTTP) made by
 all of the above services.
@@ -66,9 +71,6 @@ dynamically reconfigure the pipeline
 (e.g. add a subscriber),
 analogously to how dhcpd(8) helps
 reconfigure an entire computer network.
-Described in detail in
-[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8).
-
 
 # FEED
 
