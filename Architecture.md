@@ -17,8 +17,9 @@ The TSP services are:
 
 ### Forwarder
 
-Aka
-[tsp-forwarder](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8).
+Aka the
+[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
+agent.
 Runs on every server.
 Collects metrics for local host using plugins,
 which are standalone programs
@@ -26,7 +27,7 @@ that write metrics to standard output.
 Merges plugin output into a single TCP stream,
 and publishes it to remote subscribers
 over a simple protocol
-(see [FEED](https://github.com/betfair/opentsp/wiki/Architecture#feed)).
+(see [FEED](https://github.com/betfair/opentsp/wiki/Architecture#feed) below).
 A subscriber like OpenTSDB
 receives TCP streams directly
 from the many forwarders (designated as "...")
@@ -38,7 +39,9 @@ which it obtains from the aggregator.
 
 ### Poller
 
-Aka [tsp-poller](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8).
+Aka the
+[tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
+service.
 Runs on one server.
 Polls metrics from remote hosts,
 e.g. SNMP-only devices
@@ -47,8 +50,9 @@ Delivers metrics identically to forwarder.
 
 ### Aggregator
 
-Aka
-[tsp-aggregator](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8).
+Aka the
+[tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
+service.
 Runs on one server.
 Subscribes to forwarder and poller streams.
 Merges their data into a single TCP stream,
@@ -59,8 +63,9 @@ Does not transform data in any way.
 
 ### Controller
 
-Aka
-[tsp-controller](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8).
+Aka the
+[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
+service.
 Runs on a few servers.
 Responds to configuration requests (HTTP) made by
 all of the above services.
