@@ -1,14 +1,14 @@
 [collect-statse(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#collect-statse1) - derive time series from a flow of Statse records
 
-[[statse(5)]] - protocol for exporting event-based metric data
+[statse(5)](https://github.com/betfair/opentsp/wiki/Manual-Pages#statse5) - protocol for exporting event-based metric data
 
-[[tsp-aggregator(8)]] - aggregate time series
+[tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8) - aggregate time series
 
-[[tsp-controller(8)]] - control the time series pipeline
+[tsp-controller(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8) - control the time series pipeline
 
-[[tsp-forwarder(8)]] - forward time series
+[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8) - forward time series
 
-[[tsp-poller(8)]] - extract time series from remote hosts
+[tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8) - extract time series from remote hosts
 
 ## collect-statse(1)
 
