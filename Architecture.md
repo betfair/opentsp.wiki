@@ -34,7 +34,7 @@ prefers the unsharded version
 (one fat TCP stream),
 which it obtains from the aggregator.
 Described in detail in
-[tsp-forwarder(8)](../Manual-Pages#tsp-forwarder8)
+[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
 
 ### Poller
 
