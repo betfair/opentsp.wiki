@@ -105,4 +105,4 @@ Apply the new settings:
 
     service tsp-controller restart
 
-Read the [[HOWTO]] to learn about the common use cases.
+The installation is complete. See [[HOWTO]] to learn about the common use cases.
