@@ -6,7 +6,7 @@ on a cluster of RedHat machines.
 
 The stable release comes in form of a yum repository.
 Upload it to your yum server,
-and reference it from every host:
+and reference it from every server:
 
     cat >/etc/yum.repos.d/opentsp.repo << EOF
     [opentsp]
