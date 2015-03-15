@@ -40,7 +40,7 @@ as it will be needed in the following steps.
 is the agent that collects metrics
 and forwards them to any subscribers.
 
-Start one instance per server,
+Start an instance on every server in the data center,
 replacing *host:port* with the previously noted controller address:
 
     yum install tsp
