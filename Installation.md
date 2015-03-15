@@ -1,5 +1,5 @@
 This guide takes you through
-the steps required to setup a production instance of TSP
+the steps required to set up a production instance of TSP
 on a cluster of RedHat machines.
 
 ## Repository
