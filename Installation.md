@@ -90,9 +90,19 @@ A good rule of thumb is 1 core per 2 GB.
 
 The aggregator instance listens on port 4242
 for time series connections incoming from the forwarders.
-Take note of this host:port
-as it will be needed in the following step.
 
-## Setup routing
+## Register aggregator and poller
 
-...
+On controller hosts, edit ```/etc/tsp-controller/network```,
+replacing the dots with the actual host names:
+
+    <network>
+        <aggregator host="..."/>
+        <poller host="..."/>
+    </network>
+
+Apply the new settings:
+
+    service tsp-controller restart
+
+Read the [[HOWTO]] to learn about the common use cases.
