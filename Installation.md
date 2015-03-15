@@ -86,7 +86,7 @@ replacing *host:port* with the previously noted controller address:
 
 It is best to run aggregator on
 a machine that has ample CPU and RAM.
-A good rule of thumb is 1 core per 1 GB.
+A good rule of thumb is 1 core per 2 GB.
 
 The aggregator instance listens on port 4242
 for time series connections incoming from the forwarders.
