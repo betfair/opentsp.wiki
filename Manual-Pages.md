@@ -1,4 +1,4 @@
-[collect-statse(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#collect-statse1) - derive time series from a flow of Statse records
+[collect-statse(1)](#collect-statse1) - derive time series from a flow of Statse records
 
 [statse(5)](https://github.com/betfair/opentsp/wiki/Manual-Pages#statse5) - protocol for exporting event-based metric data
 
