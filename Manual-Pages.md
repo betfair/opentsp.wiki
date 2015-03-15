@@ -4,7 +4,7 @@
 
 [tsp-aggregator(8)](#tsp-aggregator8) - aggregate time series
 
-[tsp-controller(1)](#tsp-controller8) - control the time series pipeline
+[tsp-controller(8)](#tsp-controller8) - control the time series pipeline
 
 [tsp-forwarder(8)](#tsp-forwarder8) - forward time series
 
