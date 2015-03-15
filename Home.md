@@ -5,7 +5,7 @@ resposible for extraction and transportation of server metrics.
 _TSP is a message queue that centralizes handling of this common concern_.
 TSP makes all metrics available as a
 real-time data source
-usable as input to a higher-level monitoring services:
+usable as input to higher-level monitoring services:
 time series databases,
 alerting systems,
 real-time dashboards,
