@@ -34,7 +34,7 @@ prefers the unsharded version
 (one fat TCP stream),
 which it obtains from the aggregator.
 Described in detail in
-[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
+[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8).
 
 ### Poller
 
@@ -66,6 +66,9 @@ dynamically reconfigure the pipeline
 (e.g. add a subscriber),
 analogously to how dhcpd(8) helps
 reconfigure an entire computer network.
+Described in detail in
+[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8).
+
 
 # FEED
 
