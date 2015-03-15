@@ -1,4 +1,4 @@
-# Time Series Pipeline
+# ⌇ Time Series Pipeline
 
 Every distributed monitoring solution requires a component
 resposible for extraction and transportation of server metrics.
