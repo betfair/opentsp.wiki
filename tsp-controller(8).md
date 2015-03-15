@@ -125,5 +125,9 @@
            </config>
 
            <network>
-                <subscriber id="tsd" host="tsd.example.com" direct="true" dedup="true"/>
+                <subscriber
+                 id="tsd"
+                 host="tsd.example.com"
+                 direct="true"
+                 dedup="true"/>
            </network>
