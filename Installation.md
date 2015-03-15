@@ -53,7 +53,7 @@ replacing *host:port* with the previously noted controller address:
 [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
 is a service that collects metrics from remote hosts.
 It is only used in situations where
-the tsp-forwarder agent cannot be installed,
+the forwarder agent cannot be installed,
 for example in case of
 proprietary SNMP-only appliances
 or Internet APIs.
