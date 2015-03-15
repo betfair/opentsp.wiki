@@ -2,10 +2,10 @@
 provides overview of the system.
 
 [[Installation]]
-helps you set up a production TSP instance.
+helps you deploy TSP in a production environment.
 
 [[HOWTO]]
-explains the common use cases.
+explains common use cases.
 
 [[Manual Pages]]
 describe every component of the system.
