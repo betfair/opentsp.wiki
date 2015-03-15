@@ -4,7 +4,7 @@ on a cluster of RedHat machines.
 
 ## Repository
 
-The stable release is a yum repository.
+The stable release comes in form of a yum repository.
 Upload it to your yum server,
 and reference it from every host:
 
