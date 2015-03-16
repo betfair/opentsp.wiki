@@ -99,7 +99,7 @@ for data feeds incoming from the forwarders.
 ## Register aggregator and poller hosts
 
 Forwarders need to learn the address of the aggregator host
-before they can forward their feed.
+before they can forward their feed to it.
 
 The poller's host name needs to be registered with controller so that
 it can prevent overpolling by ensuring at most one poller instance
