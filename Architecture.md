@@ -43,7 +43,7 @@ Collects metrics for local host using plugins,
 which are standalone programs
 that write metrics to standard output.
 Merges plugin output into a single stream,
-transforms it by adding host-identifying tags
+transforms it by setting host-identifying tags
 (```host``` and ```cluster```),
 and publishes it to remote subscribers
 over the TCP/4242
@@ -68,7 +68,7 @@ e.g. SNMP-only devices
 or Internet APIs.
 Delivers metrics identically to forwarder
 except it does not transform data in any way.
-Poller's plugins are expected to provide host-identifying
+Poller's plugins are expected to set host-identifying
 tags (```host``` and ```cluster```).
 
 ### Aggregator
