@@ -60,9 +60,9 @@ expected to be a member of the ```web.us``` server group.
 However,
 this convention can be difficult to enforce.
 For this reason,
-TSP provides a method for storing this
-group information explicitly:
-in the ```cluster``` tag of every data point.
+TSP provides a method for providing this
+group information explicitly
+by storing it in the ```cluster``` tag of every data point.
 
 Provide this cluster information by
 creating the file ```/etc/tsp-controller/config```:
