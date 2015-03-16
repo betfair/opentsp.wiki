@@ -1,10 +1,10 @@
 This guide takes you through
-the steps required to set up a production instance of TSP
+the steps required to install TSP
 on a cluster of RedHat machines.
 
-## Repository
+## Prerequsites
 
-The stable release comes in form of a yum repository.
+TSP is released as a yum repository.
 Upload it to your yum server,
 and reference it from every server:
 
@@ -13,6 +13,14 @@ and reference it from every server:
     name = time series pipeline
     baseurl = http://yum.example.com/opentsp
     EOF
+
+Prepare the following machines:
+* controller - two or more lightweight machines.
+* aggregator - one high-power machine (rule of thumb: 1 core for every 2G of RAM)
+* poller - one medium-power machine (rule of thumb: 1 core for every 1G of RAM)
+
+It is okay to use one powerful machine to run both aggregator and poller.
+It is best to avoid reusing any machines running OpenTSDB.
 
 ## Install controller
 
@@ -25,9 +33,6 @@ Start a few instances:
     yum install tsp-controller
     service tsp-controller start
     chkconfig tsp-controller on
-
-It is best to run controller on
-low-power but dedicated machines.
 
 The instances are serving HTTP on port 8084.
 Group them in a VIP or a DNS load balancing record.
@@ -66,10 +71,6 @@ replacing *host:port* with the previously noted controller address:
     service tsp-poller start
     chkconfig tsp-poller on
 
-It is best to run poller on
-a machine that has ample CPU and RAM.
-A good rule of thumb is 1 core per 1 GB.
-
 ## Install aggregator
 
 [tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
@@ -83,10 +84,6 @@ replacing *host:port* with the previously noted controller address:
     echo CONTROL_HOST=host:port >/etc/sysconfig/tsp-aggregator
     service tsp-aggregator start
     chkconfig tsp-aggregator on
-
-It is best to run aggregator on
-a machine that has ample CPU and RAM.
-A good rule of thumb is 1 core per 2 GB.
 
 The aggregator instance listens on port 4242
 for time series connections incoming from the forwarders.
