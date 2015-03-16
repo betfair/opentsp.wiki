@@ -96,21 +96,30 @@ replacing *host:port* with the previously noted controller address:
 The aggregator instance listens on port 4242
 for data feeds incoming from the forwarders.
 
-## Register aggregator and poller
+## Register aggregator and poller hosts
 
-On controller hosts, edit ```/etc/tsp-controller/network```
-replacing the dots with the actual host names:
+Forwarders need to learn the address of the aggregator host
+before they can forward their feed.
+
+The poller's host name needs to be registered with controller so that
+it can prevent overpolling by ensuring at most one poller instance
+is allowed to poll.
+
+Both steps are done by editing ```/etc/tsp-controller/network```.
+Replace the dots with the actual host names:
 
     <network>
         <aggregator host="..."/>
         <poller host="..."/>
     </network>
 
-Propagate this routing information to forwarders (and the poller):
+Apply the new settings:
 
     service tsp-controller restart
 
-The propagation delay is 1 minute.
-After this time elapses the installation is complete.
+Controller will propagate updated configuration to the forwarders
+(and the poller).
+The propagation delay is about 1 minute.
 
+The installation is complete.
 See [[HOWTO]] to learn about common use cases.
