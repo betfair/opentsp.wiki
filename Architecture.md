@@ -152,14 +152,6 @@ which does not require consolidated feed,
 and in fact scales better with many partial feeds
 because of its thread-per-connection design.
 
-Thanks to regular sampling,
-the feed does NOT suffer from
-load-induced variability in data rate.
-Data rate remains constant
-even when the monitored systems are running hot.
-This is in contrast
-to any event-based monitoring feed (e.g. HTTP access_log).
-
 # FITNESS FOR PURPOSE
 
 The information contained in this section
@@ -255,6 +247,14 @@ OpenTSDB becoming unavailable is not a catastrophic event
 because monitoring services that depend on the aggregator feed
 (e.g. Riemann)
 continue to operate unaffected.
+
+Thanks to regular sampling,
+the feed does not suffer from
+load-induced variability in data rate.
+Data rate remains constant
+even when the monitored systems are running hot.
+This is in contrast
+to any event-based monitoring feed (e.g. HTTP access_log).
 
 Dependability, low latency and good throughput make for *fun* user experience.
 There is nothing more demotivating than waiting for a
