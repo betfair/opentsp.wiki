@@ -131,7 +131,7 @@ by running the following command on the aggregator host:
     tcpdump -Alnp -i any "dst host aggregator-ip and dst port 4242" | grep "put "
 
 On average, it prints one line per each incoming data point.
-Expect to see mentions of every host that had forwarder installed
-(look for ```host=foo.example.com```).
+Expect to see mentions of every host that had forwarder installed.
+Look for a substring that looks like```host=foo.example.com```.
 
 The installation is now complete. See [[HOWTO]] to learn about common use cases.
