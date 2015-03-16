@@ -5,7 +5,7 @@ on a cluster of RedHat machines.
 ## Prerequsites
 
 TSP is released as a yum repository.
-Upload it to your yum local server,
+Upload it to your local yum server,
 and reference it from every server:
 
     cat >/etc/yum.repos.d/opentsp.repo << EOF
