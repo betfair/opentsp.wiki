@@ -85,6 +85,9 @@ Once the config propagates (about 1 minute),
 the real-time feed will start including the new tag
 for all metrics originating at these three hosts.
 
+[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
+has more details about the format of the ```config``` file.
+
 ## Access the API
 
 In order to access the real-time API,
@@ -190,6 +193,5 @@ Make it executable:
 Once the propagation delay elapses (about 1 minute),
 the forwarders will start dropping all matching data points.
 
-More details about the filtering mechanism can be found in
-[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8),
-in description of the ```<filter>``` element.
+[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
+has more details about the filter mechanism.
