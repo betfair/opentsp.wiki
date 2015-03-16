@@ -125,9 +125,7 @@ The propagation delay is about 1 minute.
 
 ## Test
 
-The installation is now complete.
-
-You can check health of the pipeline
+Check health of the pipeline
 by running the following command on the aggregator host:
 
     tcpdump -Alnp -i any "dst host aggregator-ip and dst port 4242" | grep "put "
@@ -136,4 +134,4 @@ On average, it prints one line per each incoming data point.
 Expect to see mentions of every host that had forwarder installed
 (look for ```host=foo.example.com```).
 
-See [[HOWTO]] to learn about common use cases.
+The installation is now complete. See [[HOWTO]] to learn about common use cases.
