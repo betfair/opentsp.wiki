@@ -247,7 +247,7 @@ a monitoring blind spot would be introduced:
 zookeeper would be unmonitorable using TSP.
 
 Nothing in the system depends on availability of disk space.
-The metrics are delivered despite space shortage.
+Metrics are delivered despite space shortage.
 
 TSP allows the monitoring system to degrade gracefully.
 For example,
