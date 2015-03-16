@@ -249,3 +249,8 @@ OpenTSDB becoming unavailable is not a catastrophic event
 because monitoring services that depend on the aggregator feed
 (e.g. Riemann)
 continue to operate unaffected.
+
+Dependability, low latency and good throughput make for *fun* user experience.
+There is nothing more demotivating than waiting for a
+a monitoring system to unblock/unbreak and supply fresh data,
+especially during an outage.
