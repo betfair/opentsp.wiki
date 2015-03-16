@@ -28,6 +28,11 @@ Alternatively, a DNS load balancing record.
 * tcp connectivity from 0.0.0.0/0 to aggregator-ip:4242
 * tcp connectivity from 0.0.0.0/0 to controller-vip:80
 
+Installation of packages will consume a few megabytes of disk space.
+The only other use of disk is logging.
+The quiet mode is on by default,
+which means only notable messages will be logged.
+
 ## Deploy services
 
 ### controller
