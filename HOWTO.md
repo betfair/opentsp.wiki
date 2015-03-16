@@ -101,7 +101,7 @@ Apply by restarting controller:
     service tsp-controller restart
 
 Once the config propagates (about 1 minute),
-the job will receive the stream over a connection established by aggregator.
+your job will receive the stream over a connection established by aggregator.
 
 Developing stream-processing jobs is easy.
 Example: proof-of-concept threshold checker implemented in bash:
