@@ -53,7 +53,7 @@ by running the following command on the aggregator host:
 By default,
 data points obtained from TSP lack explicit server group information.
 The ```host``` tag provides identification of individual hosts,
-and in some cases it can be sufficient to infer group membership.
+which in some cases can be sufficient to infer group membership.
 For example, ```host=web01.us.example.com``` can be reasonably
 expected to be a member of the ```web.us``` server group.
 
