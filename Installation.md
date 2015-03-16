@@ -102,9 +102,13 @@ Start it on the aggregator machine:
 Forwarders must learn the address of the aggregator host
 before they can forward their feed to it.
 
-Controllers must learn the address of the poller host
-so that they can prevent overpolling in case of accidental
-startup of a poller instance on an invalid host.
+Controller must learn the address of the poller host
+so that it can prevent overpolling.
+It's a protection against accidental startup of an extra poller instance.
+Without this protection,
+two pollers would poll the same host,
+producing duplicate metric data and
+potentially overloading the host.
 
 Both steps are done by editing ```/etc/tsp-controller/network```.
 Replace the dots with fully-qualified domain names:
