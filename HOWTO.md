@@ -1,6 +1,7 @@
 1. [Write to OpenTSDB](#write-to-opentsdb)
 2. [Collect operating system metrics](#collect-operating-system-metrics)
 3. [Set a cluster tag](#set-a-cluster-tag)
+4. [Access the API](#access-the-api)
 
 ## Write to OpenTSDB
 
@@ -80,3 +81,51 @@ Apply by restarting controller:
 Once the config propagates (about 1 minute),
 the real-time feed will start including the new tag
 for all metrics originating at these three hosts.
+
+## Access the API
+
+In order to access the real-time API,
+you must write a job that accepts single TCP connection on port 4242,
+and reads the ```put``` commands from the aggregator.
+Every 5 seconds, the job has to respond to a heartbeat request
+(the ```version``` command).
+
+Once the job is up and listening on port 4242,
+register it
+by adding the following entry to ```/etc/tsp-controller/network```:
+
+    <subscriber id="myjob" host="myjob.example.com"/>
+
+Once the config propagates (about 1 minute),
+the job will receive the stream over a connection established by aggregator.
+
+Developing stream-processing jobs is easy.
+Example: proof-of-concept threshold checker implemented in bash:
+
+    # heartbeat responds to aggregator's heartbeat requests.
+    heartbeat() {
+    	while true
+    	do
+    		echo "Built on <unknown> (myjob)" || exit
+    		sleep 5
+    	done
+    }
+    
+    # readfeed reads the feed looking for problems with blocked i/o
+    readfeed() {
+    	while read _ metric t n tags
+    	do
+    		if [ "$metric" = "proc.stat.procs_blocked" -a $n -gt 100 ]
+    		then
+    			series="$metric $tags"
+    			echo "$t,$series,too many blocked processes ($n>100)"
+    		fi
+    	done
+    }
+    
+    heartbeat | nc -k -l 4242 | grep "^put " | readfeed
+
+Its output is a 3-column csv,
+where the first column is time in Unix epoch format,
+the second is the series used to detect the problem,
+and the third is the diagnostic message.
