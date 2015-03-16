@@ -2,7 +2,7 @@
 * [Collect operating system metrics](#collect-operating-system-metrics)
 * [Set a cluster tag](#set-a-cluster-tag)
 * [Access the API](#access-the-api)
-* [Poll remote hosts](#collect-remote-metrics)
+* [Poll remote hosts](#poll-remote-hosts)
 * [Shed load](#shed-load)
 
 ## Write to OpenTSDB
