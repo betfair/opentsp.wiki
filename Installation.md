@@ -4,11 +4,13 @@ on a cluster of RedHat machines.
 
 ## Prerequsites
 
-TSP is released as a yum repository.
-Upload it to your local yum server,
+To make it easy to set up a local mirror,
+TSP is released in the form of a yum repository
+(i.e. it holds individual rpms and related yum metadata).
+Upload the repo to your local yum server,
 and add it to the repo list:
 
-    cat >/etc/yum.repos.d/opentsp.repo << EOF
+    cat >/etc/yum.repos.d/opentsp.repo <<EOF
     [opentsp]
     name = Time Series Pipeline
     baseurl = http://yum.example.com/opentsp
