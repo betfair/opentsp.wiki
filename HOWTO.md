@@ -85,7 +85,7 @@ Apply by restarting controller:
 
 Once the config propagates (about 1 minute),
 the real-time feed will start including the new tag
-for all metrics originating at these three hosts.
+for all metrics originating at these three web hosts.
 
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
 has more details about the format of the ```config``` file.
