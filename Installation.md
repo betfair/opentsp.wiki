@@ -33,7 +33,7 @@ Prepare the following machines:
 
 Ensure that the following network configuration is in place:
 * tcp vip for the controller service:
-controller-vip:80 maps to port 8084 on controller machines.
+controller-vip:80 maps to port 8084 on controller machines
 * tcp connectivity from 0.0.0.0/0 to controller-vip:80
 * tcp connectivity from 0.0.0.0/0 to aggregator-ip:4242
 
