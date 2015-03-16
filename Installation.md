@@ -135,5 +135,7 @@ by running the following command on the aggregator host:
 On average, it prints one line per each incoming data point.
 Expect to see mentions of every host that had forwarder installed.
 Look for a substring that looks like ```host=foo01.example.com```.
+If data is missing,
+read the logs under ```/var/log/tsp```.
 
 The installation is now complete. See [[HOWTO]] to learn about common use cases.
