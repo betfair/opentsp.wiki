@@ -176,7 +176,7 @@ Pulling offers two advantages:
 (2) independent development of the monitoring system
 as there is no tsp library that needs linking into the apps.
 The main advantage of pushing
-is that it can prevent data loss
+is its ability to prevent data loss
 during temporary network partition or subscriber overload.
 
 The collection plugin subsystem is copied wholesale from tcollector
