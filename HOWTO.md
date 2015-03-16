@@ -96,6 +96,10 @@ by adding the following entry to ```/etc/tsp-controller/network```:
 
     <subscriber id="myjob" host="myjob.example.com"/>
 
+Apply by restarting controller:
+
+    service tsp-controller restart
+
 Once the config propagates (about 1 minute),
 the job will receive the stream over a connection established by aggregator.
 
