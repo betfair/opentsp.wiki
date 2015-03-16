@@ -31,9 +31,7 @@ controller-vip:80 maps to port 8084 on controller machines.
 * tcp connectivity from 0.0.0.0/0 to controller-vip:80
 
 Installation of packages will consume a few megabytes of disk space.
-The only other use of disk is logging.
-Quiet mode is on by default,
-which means only notable messages are logged.
+The only other use of disk is logging of diagnostic messages.
 
 ## Deploy services
 
