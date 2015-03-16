@@ -1,7 +1,7 @@
 # ⌇ Time Series Pipeline
 
-Every distributed monitoring solution requires a component
-responsible for extraction and transportation of server metrics.
+Every distributed monitoring solution requires a method
+for extraction and transportation of server metrics.
 _TSP is a message queue that centralizes handling of this common concern_.
 TSP makes all metrics available as a
 real-time data source
