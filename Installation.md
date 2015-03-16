@@ -27,7 +27,9 @@ Ensure that following network configuration is in place:
 * tcp connectivity from 0.0.0.0/0 to aggregator-ip:4242
 * tcp connectivity from 0.0.0.0/0 to controller-vip:80
 
-## Install controller
+## Deploy services
+
+### controller
 
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
 is a service responsible for cluster management.
@@ -44,7 +46,7 @@ Group them in a VIP or a DNS load balancing record.
 Take note of the host:port that represents the group
 as it will be needed in the following steps.
 
-## Install forwarder
+### forwarder
 
 [tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
 is the agent that collects metrics
@@ -58,7 +60,7 @@ replacing *host:port* with the previously noted controller address:
     service tsp start
     chkconfig tsp on
 
-## Install poller
+### poller
 
 [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
 is a service that collects metrics from remote hosts.
@@ -76,7 +78,7 @@ replacing *host:port* with the previously noted controller address:
     service tsp-poller start
     chkconfig tsp-poller on
 
-## Install aggregator
+### aggregator
 
 [tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
 is a service that receives feeds from individual servers,
@@ -91,7 +93,7 @@ replacing *host:port* with the previously noted controller address:
     chkconfig tsp-aggregator on
 
 The aggregator instance listens on port 4242
-for time series connections incoming from the forwarders.
+for data feeds incoming from the forwarders.
 
 ## Register aggregator and poller
 
