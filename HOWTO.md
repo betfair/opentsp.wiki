@@ -140,6 +140,9 @@ where the first column is time in Unix epoch format,
 the second is the series used to detect the problem,
 and the third is the diagnostic message.
 
+[tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
+has more details on the data contract of the feed.
+
 ## Poll remote hosts
 
 The
