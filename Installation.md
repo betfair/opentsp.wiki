@@ -22,6 +22,11 @@ Prepare the following machines:
 It is okay to use one powerful machine to run both aggregator and poller.
 It is best to avoid reusing any machines running OpenTSDB.
 
+Ensure that following network configuration is in place:
+* a network VIP for the controller service (or a DNS load balancing record)
+* tcp connectivity from 0.0.0.0/0 to aggregator-ip:4242
+* tcp connectivity from 0.0.0.0/0 to controller-vip:80
+
 ## Install controller
 
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
@@ -102,4 +107,4 @@ Apply the new settings:
 
     service tsp-controller restart
 
-The installation is complete. See [[HOWTO]] to learn about the common use cases.
+The installation is complete. See [[HOWTO]] to learn about common use cases.
