@@ -46,7 +46,7 @@ it is executed automatically.
 You can observe the newly added metrics
 by running the following command on the aggregator host:
 
-    tcpdump -Alnp -i any "dst net localnet and dst port 4242" | grep "put .*proc\."
+    tcpdump -Alnp -i any "dst net localnet and dst port 4242" | grep "put proc\."
 
 ## Set the cluster tag
 
