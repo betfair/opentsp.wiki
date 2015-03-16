@@ -50,7 +50,8 @@ by running the following command on the aggregator host:
 
 ## Set the cluster tag
 
-Data points obtained from TSP lack explicit server group information.
+By default,
+data points obtained from TSP lack explicit server group information.
 The ```host``` tag provides identification of individual hosts,
 and in some cases it can be sufficient to infer group membership.
 For example, ```host=web01.us.example.com``` can be reasonably
