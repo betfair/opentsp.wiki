@@ -177,7 +177,7 @@ Pulling offers two advantages:
 as there is no tsp library that needs linking into the apps.
 The main advantage of pushing
 is that it can prevent data loss
-during a network partition or subscriber overload.
+during temporary network partition or subscriber overload.
 
 The collection plugin subsystem is copied wholesale from tcollector
 because it offers so many benefits:
