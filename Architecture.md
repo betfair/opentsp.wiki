@@ -215,7 +215,7 @@ introducing an unacceptable blind spot in the monitoring solution.
 
 Controller does not depend on any external configuration store.
 It reads configuration from a local file,
-which holds static content similar to dhcpd.conf.
+which holds static content similar in purpose to dhcpd.conf.
 That file can be maintained by hand,
 or generated offline based on some external store.
 If an external store such as zookeeper was in the critical path,
