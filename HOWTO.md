@@ -138,10 +138,10 @@ and the third is the diagnostic message.
 ## Poll remote hosts
 
 The
-[tsp-poller](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
+[tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
 service exists to allow polling of remote hosts.
 It accepts plugins just like
-[tsp-forwarder](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
+[tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
 except these plugins are installed under ```/etc/tsp-poller/collect.d```.
 
 TODO: include collect-f5 and collect-netscaler examples.
