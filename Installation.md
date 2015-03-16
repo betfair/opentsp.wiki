@@ -30,7 +30,7 @@ Alternatively, a DNS load balancing record.
 
 Installation of packages will consume a few megabytes of disk space.
 The only other use of disk is logging.
-The quiet mode is on by default,
+Quiet mode is on by default,
 which means only notable messages will be logged.
 
 ## Deploy services
