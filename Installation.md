@@ -67,11 +67,6 @@ Start it on every server in the data center:
     service tsp start
     chkconfig tsp on
 
-(Don't forget to start it on the
-controller,
-aggregator,
-and poller machines.)
-
 ### poller
 
 [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
