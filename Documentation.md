@@ -2,7 +2,7 @@
 provides overview of the system.
 
 [[Installation]]
-helps you deploy TSP in a production environment.
+helps you deploy to a production environment.
 
 [[HOWTO]]
 explains common use cases.
