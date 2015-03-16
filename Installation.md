@@ -10,7 +10,7 @@ and add it to the repo list:
 
     cat >/etc/yum.repos.d/opentsp.repo << EOF
     [opentsp]
-    name = time series pipeline
+    name = Time Series Pipeline
     baseurl = http://yum.example.com/opentsp
     EOF
 
