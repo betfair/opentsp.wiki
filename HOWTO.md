@@ -1,6 +1,6 @@
 * [Write to OpenTSDB](#write-to-opentsdb)
 * [Collect operating system metrics](#collect-operating-system-metrics)
-* [Set a cluster tag](#set-a-cluster-tag)
+* [Set the cluster tag](#set-the-cluster-tag)
 * [Access the API](#access-the-api)
 * [Poll remote hosts](#poll-remote-hosts)
 * [Shed load](#shed-load)
@@ -48,7 +48,7 @@ by running the following command on the aggregator host:
 
     tcpdump -Alnp -i any "dst net localnet and dst port 4242" | grep "put .*proc\."
 
-## Set a cluster tag
+## Set the cluster tag
 
 Data points obtained from TSP lack explicit server group information.
 The ```host``` tag provides identification of individual hosts,
