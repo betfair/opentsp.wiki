@@ -7,8 +7,8 @@
 
 ## Write to OpenTSDB
 
-OpenTSDB is just another subscriber
-except it has some special requirements:
+OpenTSDB is fundamentally just a stream subscriber.
+However, it has some special requirements:
 * It scales best when receiving feeds directly (i.e. not indirecting via aggregator).
 * It doesn't need to receive data points that don't contribute to line plots.
 
@@ -23,7 +23,7 @@ Apply by restarting controller:
 
 Once the config propagates (about 1 minute),
 tsd.example.com will start receiving feeds on
-tcp port 4242 from all forwarders (and the poller).
+TCP/4242 from all forwarders (and the poller).
 
 ## Collect operating system metrics
 
@@ -91,12 +91,12 @@ has more details about the format of the ```config``` file.
 ## Access the API
 
 In order to access the real-time API,
-you must write a job that accepts single TCP connection on port 4242,
+you must write a job that accepts single TCP connection on TCP/4242,
 and reads the ```put``` commands from it.
 In addition, every 5 seconds the job has to respond to a heartbeat request
 (the ```version``` command).
 
-Once the job is up and listening on port 4242,
+Once the job is up and listening on TCP/4242,
 register it
 by adding the following entry to ```/etc/tsp-controller/network```:
 
