@@ -25,10 +25,12 @@ It is okay to use one powerful machine to run both aggregator and poller.
 It is best to avoid reusing any machines running OpenTSDB.
 
 Ensure that the following network configuration is in place:
-* tcp vip for the controller service: controller-vip:80 maps to port 8084 on controller machines.
-Alternatively, create a DNS load balancing record.
+* tcp vip for the controller service:
+controller-vip:80 maps to port 8084 on controller machines.
+(Alternatively, create a DNS load balancing record.)
 * tcp connectivity from 0.0.0.0/0 to aggregator-ip:4242
 * tcp connectivity from 0.0.0.0/0 to controller-vip:80
+(or controller-vip:8084 in case of DNS load balancing.)
 
 Installation of packages will consume a few megabytes of disk space.
 The only other use of disk is logging.
