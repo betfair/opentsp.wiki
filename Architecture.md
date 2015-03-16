@@ -158,7 +158,7 @@ causing aggregate output of 300K point/s.
 This workload fits in 2 cores and 1 GB of RAM.
 
 TSP enables rapid orientation thanks to
-data points traversing the pipeline with minimum latency.
+low latency at which data points traverse the pipeline.
 Forwarder, aggregator, and poller
 write to sockets in a line-buffered way,
 which lets feed subscriber observe a new data point
