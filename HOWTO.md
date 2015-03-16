@@ -2,6 +2,7 @@
 2. [Collect operating system metrics](#collect-operating-system-metrics)
 3. [Set a cluster tag](#set-a-cluster-tag)
 4. [Access the API](#access-the-api)
+5. [Poll remote hosts](#collect-remote-metrics)
 
 ## Write to OpenTSDB
 
@@ -133,3 +134,14 @@ Its output is a 3-column csv,
 where the first column is time in Unix epoch format,
 the second is the series used to detect the problem,
 and the third is the diagnostic message.
+
+## Poll remote hosts
+
+The
+[tsp-poller](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
+service exists to allow polling of remote hosts.
+It accepts plugins just like
+[tsp-forwarder](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
+except these plugins are installed under ```/etc/tsp-poller/collect.d```.
+
+TODO: include collect-f5 and collect-netscaler examples.
