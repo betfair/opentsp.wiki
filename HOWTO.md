@@ -66,7 +66,7 @@ TSP provides a method for providing this
 group information explicitly
 by storing it in the ```cluster``` tag of every data point.
 
-Provide this cluster information by
+Provide the desired cluster information by
 creating the file ```/etc/tsp-controller/config```:
 
     <config>
