@@ -16,8 +16,8 @@ and add it to the repo list:
 
 Prepare the following machines:
 * controller - two or more lightweight machines.
-* aggregator - one high-power machine (rule of thumb: 1 core for every 2G of RAM)
-* poller - one medium-power machine (rule of thumb: 1 core for every 1G of RAM)
+* aggregator - one high-power machine (rule of thumb: 1 core for every 2G of RAM).
+* poller - one medium-power machine (rule of thumb: 1 core for every 1G of RAM).
 
 It is okay to use one powerful machine to run both aggregator and poller.
 It is best to avoid reusing any machines running OpenTSDB.
