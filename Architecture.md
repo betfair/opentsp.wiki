@@ -257,7 +257,7 @@ This is in contrast
 to any event-based monitoring feed (e.g. HTTP access_log).
 
 Dependability, low latency and good throughput make for *fun* user experience.
-There is nothing more demotivating than waiting for a
+There is nothing more demotivating than waiting for
 a monitoring system to unblock/unbreak and supply fresh data,
 especially during an outage.
 
