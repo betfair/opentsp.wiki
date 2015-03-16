@@ -185,8 +185,8 @@ TSP enables rapid orientation thanks to
 low latency at which data points traverse the pipeline.
 Forwarder, aggregator, and poller
 write to sockets in a line-buffered way,
-which lets feed subscriber observe a new data point
-within milliseconds of its creation.
+which lets subscribers observe new data points
+within milliseconds since creation.
 Nagle's algorithm in TCP/IP
 is responsible for batching these data points
 into good-sized packets
