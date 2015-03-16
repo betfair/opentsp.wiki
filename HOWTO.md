@@ -1,3 +1,6 @@
+1. [Write to OpenTSDB](#write-to-opentsdb)
+2. [Set a cluster tag](#set-a-cluster-tag)
+
 ## Write to OpenTSDB
 
 OpenTSDB is just another subscriber
