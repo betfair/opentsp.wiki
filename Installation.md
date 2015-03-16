@@ -105,7 +105,7 @@ replacing the dots with the actual host names:
         <poller host="..."/>
     </network>
 
-Apply the new settings:
+Propagate these routing settings to forwarders (and the poller):
 
     service tsp-controller restart
 
