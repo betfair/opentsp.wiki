@@ -2,8 +2,8 @@
 
 OpenTSDB is just another subscriber
 except it has some special requirements:
-* Indirecting via aggregator offers no benefit.
-* There is no need to send data points that don't contribute to line plots.
+* It scales best when receiving feeds directly (i.e. not indirecting via aggregator).
+* It doesn't need to receive data points that don't contribute to line plots.
 
 Therefore, register it by
 adding the following entry to ```/etc/tsp-controller/network```:
@@ -29,14 +29,15 @@ expected to be a member of the ```web.us``` server group.
 However,
 this convention can be difficult to enforce.
 For this reason,
-TSP provides a mechanism for storing this
-group information explicitly in the ```cluster``` tag.
+TSP provides a method for storing this
+group information explicitly:
+in the ```cluster``` tag of every data point.
 
-Provide cluster information by
+Provide this cluster information by
 creating the file ```/etc/tsp-controller/config```:
 
     <config>
-        <hostgroup id="web"/>
+        <hostgroup id="web">
             <cluster id="web.us">
                 <host id="web01.us.example.com"/>
                 <host id="web02.us.example.com"/>
@@ -50,5 +51,5 @@ Apply by restarting controller:
     service tsp-controller restart
 
 Once the config propagates (about 1 minute),
-the real-time feed will start including the new cluster tag
+the real-time feed will start including the new tag
 for all metrics originating at these three hosts.
