@@ -86,8 +86,8 @@ for all metrics originating at these three hosts.
 
 In order to access the real-time API,
 you must write a job that accepts single TCP connection on port 4242,
-and reads the ```put``` commands from the aggregator.
-Every 5 seconds, the job has to respond to a heartbeat request
+and reads the ```put``` commands from it.
+In addition, every 5 seconds the job has to respond to a heartbeat request
 (the ```version``` command).
 
 Once the job is up and listening on port 4242,
