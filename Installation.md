@@ -61,6 +61,8 @@ replacing *host:port* with the previously noted controller address:
     service tsp start
     chkconfig tsp on
 
+Don't forget to start an instance on controller, aggregator, and poller machines.
+
 ### poller
 
 [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
@@ -121,5 +123,17 @@ Controller will propagate updated configuration to the forwarders
 (and the poller).
 The propagation delay is about 1 minute.
 
-The installation is complete.
+## Test
+
+The installation is now complete.
+
+You can confirm health of the pipeline
+by running the following command on the aggregator host:
+
+    tcpdump -Alnp -i any "dst host aggregator-ip and dst port 4242" | grep "put "
+
+On average, it prints one line per each incoming data point.
+Expect to see mentions of every host that had forwarder installed
+(look for ```host=foo.example.com```).
+
 See [[HOWTO]] to learn about common use cases.
