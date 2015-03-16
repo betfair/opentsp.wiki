@@ -97,7 +97,7 @@ for data feeds incoming from the forwarders.
 
 ## Register aggregator and poller
 
-On controller hosts, edit ```/etc/tsp-controller/network```,
+On controller hosts, edit ```/etc/tsp-controller/network```
 replacing the dots with the actual host names:
 
     <network>
