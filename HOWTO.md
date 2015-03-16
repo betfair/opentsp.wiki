@@ -1,9 +1,9 @@
-1. [Write to OpenTSDB](#write-to-opentsdb)
-2. [Collect operating system metrics](#collect-operating-system-metrics)
-3. [Set a cluster tag](#set-a-cluster-tag)
-4. [Access the API](#access-the-api)
-5. [Poll remote hosts](#collect-remote-metrics)
-6. [Shed load](#shed-load)
+* [Write to OpenTSDB](#write-to-opentsdb)
+* [Collect operating system metrics](#collect-operating-system-metrics)
+* [Set a cluster tag](#set-a-cluster-tag)
+* [Access the API](#access-the-api)
+* [Poll remote hosts](#collect-remote-metrics)
+* [Shed load](#shed-load)
 
 ## Write to OpenTSDB
 
