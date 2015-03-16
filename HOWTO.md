@@ -1,3 +1,6 @@
+How to ...
+* [Write to OpenTSDB](#write-to-opentsdb)
+
 ## Write to OpenTSDB
 
 Add the following entry to ```/etc/tsp-controller/network```:
