@@ -110,5 +110,6 @@ Propagate this routing information to forwarders (and the poller):
     service tsp-controller restart
 
 The propagation delay is 1 minute.
-After this time the installation is complete.
+After this time elapses the installation is complete.
+
 See [[HOWTO]] to learn about common use cases.
