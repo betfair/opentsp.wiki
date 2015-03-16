@@ -61,7 +61,7 @@ Start it on every controller machine:
 is a lightweight agent that collects metrics
 and forwards them to any subscribers.
 
-Start an instance on every server in the data center:
+Start it on every server in the data center:
 
     yum install tsp
     echo CONTROL_HOST=controller-vip >/etc/sysconfig/tsp
