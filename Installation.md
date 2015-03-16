@@ -67,10 +67,10 @@ Start it on every server in the data center:
     service tsp start
     chkconfig tsp on
 
-Don't forget to start it on the
+(Don't forget to start it on the
 controller,
 aggregator,
-and poller machines.
+and poller machines.)
 
 ### poller
 
