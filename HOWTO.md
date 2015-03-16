@@ -43,7 +43,7 @@ to install these scripts.
 
 Once tsp-forwarader detects the new script (about 1 second),
 it is executed automatically.
-You can confirm addition of new metrics to the pipeline
+You can observe the newly added metrics
 by running the following command on the aggregator host:
 
     tcpdump -Alnp -i any "dst net localnet and dst port 4242" | grep "put .*proc\."
