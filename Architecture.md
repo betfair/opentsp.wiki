@@ -31,7 +31,7 @@ or be fronted by a translation gateway.
 TSP makes no attempt to resolve data mismatch
 between incompatible systems.
 This decision to standardize on one protocol for metric transport
-has major simplifying effect on the entire system.
+has major simplifying effect.
 
 ### Forwarder
 
@@ -42,10 +42,12 @@ Runs on every server.
 Collects metrics for local host using plugins,
 which are standalone programs
 that write metrics to standard output.
-Merges plugin output into a single TCP stream,
+Merges plugin output into a single stream,
+transforms it by adding host-identifying tags
+(```host``` and ```cluster```),
 and publishes it to remote subscribers
-over a simple protocol
-(see [FEED](https://github.com/betfair/opentsp/wiki/Architecture#feed) below).
+over the TCP/4242
+[feed protocol](https://github.com/betfair/opentsp/wiki/Architecture#feed).
 A subscriber like OpenTSDB
 receives TCP streams directly
 from the many forwarders (designated as "...")
@@ -64,7 +66,10 @@ Runs on one server.
 Polls metrics from remote hosts,
 e.g. SNMP-only devices
 or Internet APIs.
-Delivers metrics identically to forwarder.
+Delivers metrics identically to forwarder
+except it does not transform data in any way.
+Poller's plugins are expected to provide host-identifying
+tags (```host``` and ```cluster```).
 
 ### Aggregator
 
@@ -73,8 +78,9 @@ Aka the
 service.
 Runs on one server.
 Subscribes to forwarder and poller streams.
-Merges their data into a single TCP stream,
-and re-publishes it to remote subscribers.
+Merges their data into a single stream,
+and re-publishes it to remote subscribers
+over the feed protocol.
 This step centralizes scalable merging of TCP streams
 on behalf of job-like subscribers (e.g. Riemann).
 Does not transform data in any way.
