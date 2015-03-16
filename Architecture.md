@@ -193,7 +193,7 @@ but it *pushes* them to any subscribers.
 Pulling offers two advantages:
 (1) control over the sampling interval,
 (2) independent development of the monitoring system
-as there is no tsp library that needs linking into the apps.
+as there is no special tsp library that needs linking into the apps.
 The main advantage of pushing
 is its ability to prevent data loss
 during temporary network partition or subscriber overload.
