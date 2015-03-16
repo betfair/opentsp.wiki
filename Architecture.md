@@ -6,7 +6,7 @@ _make all cluster metrics accessible as a real-time stream API_.
 This API lays a foundation for higher-level server monitoring solutions:
 alert generators,
 real-time dashboards,
-time series databases that enable retrospective analysis,
+time series databases,
 and so on.
 (The API can also satisfy non-monitoring needs,
 for example to help make load balancing decisions.)
