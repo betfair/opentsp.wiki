@@ -194,4 +194,4 @@ Once the propagation delay elapses (about 1 minute),
 the forwarders will start dropping all matching data points.
 
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
-has more details about the filter mechanism.
+has more details about the ```filter``` mechanism.
