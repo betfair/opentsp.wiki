@@ -56,3 +56,26 @@ Apply by restarting controller:
 Once the config propagates (about 1 minute),
 the real-time feed will start including the new tag
 for all metrics originating at these three hosts.
+
+## Collect operating system metrics
+
+TSP does not ship a plugin that reads operating systems metrics.
+Instead,
+it makes it easy to reuse plugins developed by the tcollector project.
+
+For example,
+collecting cpu metrics is a matter of running:
+
+    cd /etc/tsp/collect.d
+    wget https://raw.githubusercontent.com/OpenTSDB/tcollector/bd7c16e47e7617e93a092da50b2f9be671d4ef47/collectors/0/procstats.py
+    chmod +x procstats.py
+
+Use your favorite deployment system
+to install these scripts.
+
+Once tsp-forwarader detects the new script (about 1 second),
+it is executed automatically.
+You can confirm addition of new metrics to the pipeline
+by running the following command on the aggregator host:
+
+    tcpdump -Alnp -i any "dst net localnet and dst port 4242" | grep "put .*proc\."
