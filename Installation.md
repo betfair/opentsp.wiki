@@ -1,12 +1,20 @@
 This guide takes you through
 the steps required to install TSP
 on a cluster of RedHat machines.
+TSP is a fundamental service
+like crond or sshd,
+so you should expect all the usual niceties to be available:
+rpm-based deployment,
+man pages,
+canonical placement of configs and logs,
+automatic log rotation,
+and so on.
 
 ## Prerequsites
 
 To make it easy to set up a local mirror,
 TSP is released in the form of a yum repository
-(i.e. it holds individual rpms and related yum metadata).
+(i.e. a set of rpms and the related yum metadata).
 Upload the repo to your local yum server,
 and add it to the repo list:
 
