@@ -55,7 +55,7 @@ as it will be needed in the following steps.
 ### forwarder
 
 [tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
-is the agent that collects metrics
+is a lightweight agent that collects metrics
 and forwards them to any subscribers.
 
 Start an instance on every server in the data center,
