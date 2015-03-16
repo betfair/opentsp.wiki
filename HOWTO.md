@@ -3,6 +3,7 @@
 3. [Set a cluster tag](#set-a-cluster-tag)
 4. [Access the API](#access-the-api)
 5. [Poll remote hosts](#collect-remote-metrics)
+6. [Shed load](#shed-load)
 
 ## Write to OpenTSDB
 
@@ -145,3 +146,49 @@ It accepts plugins just like
 except these plugins are installed under ```/etc/tsp-poller/collect.d```.
 
 TODO: include collect-f5 and collect-netscaler examples.
+
+## Shed load
+
+Betfair experienced complete failure of OpenTSDB caused by
+partial failure of the underlying HBase layer.
+The right emergency response in such scenario
+is to reduce the data rate of the real-time feed
+so that it stops exceeding the available capacity.
+
+TSP gives the operator a mechanism for
+precise blocking of data points inserted into the feed.
+For example,
+in order to block all metrics matching ```foo.*```,
+create the file ```/etc/tsp-controller/filter``` with
+the following content:
+
+    #!/bin/bash
+    
+    program=$1
+    
+    noop() {
+    	echo "[]"
+    	exit 0
+    }
+    
+    [ "$program" = "tsp-forwarder" ] || noop
+    
+    cat <<'EOF'
+    [
+    	{
+    		"Match": ["^foo\."],
+    		"Block": true
+    	}
+    ]
+    EOF
+
+Make it executable:
+
+    chmod +x /etc/tsp-controller/filter
+
+Once the propagation delay elapses (about 1 minute),
+the forwarders will start dropping all matching data points.
+
+More details about the filtering mechanism can be found in
+[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8),
+in description of the ```<filter>``` element.
