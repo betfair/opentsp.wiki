@@ -49,16 +49,11 @@ The only other use of disk is logging of diagnostic messages.
 is a service responsible for cluster management.
 All TSP processes follow instructions served by the controller.
 
-Start a few instances:
+Start it on every controller machine:
 
     yum install tsp-controller
     service tsp-controller start
     chkconfig tsp-controller on
-
-The instances are serving HTTP on port 8084.
-Group them in a VIP or a DNS load balancing record.
-Take note of the host:port that represents the group
-as it will be needed in the following steps.
 
 ### forwarder
 
@@ -66,15 +61,14 @@ as it will be needed in the following steps.
 is a lightweight agent that collects metrics
 and forwards them to any subscribers.
 
-Start an instance on every server in the data center,
-replacing *host:port* with the previously noted controller address:
+Start an instance on every server in the data center:
 
     yum install tsp
-    echo CONTROL_HOST=host:port >/etc/sysconfig/tsp
+    echo CONTROL_HOST=controller-vip >/etc/sysconfig/tsp
     service tsp start
     chkconfig tsp on
 
-Don't forget to start an instance on controller, aggregator, and poller machines.
+Don't forget to start an instance also on controller, aggregator, and poller machines.
 
 ### poller
 
@@ -86,11 +80,10 @@ for example in case of
 proprietary SNMP-only appliances
 or Internet APIs.
 
-Start it in a single instance,
-replacing *host:port* with the previously noted controller address:
+Start it on the poller machine:
 
     yum install tsp-poller
-    echo CONTROL_HOST=host:port >/etc/sysconfig/tsp-poller
+    echo CONTROL_HOST=controller-vip >/etc/sysconfig/tsp-poller
     service tsp-poller start
     chkconfig tsp-poller on
 
@@ -100,28 +93,24 @@ replacing *host:port* with the previously noted controller address:
 is a service that receives feeds from individual servers,
 and forwards it as a single stream to any subscribers.
 
-Start it in a single instance,
-replacing *host:port* with the previously noted controller address:
+Start it on the aggregator machine:
 
     yum install tsp-aggregator
-    echo CONTROL_HOST=host:port >/etc/sysconfig/tsp-aggregator
+    echo CONTROL_HOST=controller-vip >/etc/sysconfig/tsp-aggregator
     service tsp-aggregator start
     chkconfig tsp-aggregator on
 
-The aggregator instance listens on port 4242
-for data feeds incoming from the forwarders.
-
 ## Register aggregator and poller hosts
 
-Forwarders need to learn the address of the aggregator host
+Forwarders must learn the address of the aggregator host
 before they can forward their feed to it.
 
-The poller's host name needs to be registered with controller so that
-it can prevent overpolling by ensuring at most one poller instance
-is allowed to poll.
+Controllers must learn the address of the poller host
+so that they can prevent overpolling in case of accidental
+startup of a poller instance on an invalid host.
 
 Both steps are done by editing ```/etc/tsp-controller/network```.
-Replace the dots with the actual host names:
+Replace the dots with fully-qualified domain names:
 
     <network>
         <aggregator host="..."/>
@@ -145,6 +134,6 @@ by running the following command on the aggregator host:
 
 On average, it prints one line per each incoming data point.
 Expect to see mentions of every host that had forwarder installed.
-Look for a substring that looks like ```host=foo.example.com```.
+Look for a substring that looks like ```host=foo01.example.com```.
 
 The installation is now complete. See [[HOWTO]] to learn about common use cases.
