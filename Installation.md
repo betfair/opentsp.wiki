@@ -127,7 +127,7 @@ The propagation delay is about 1 minute.
 
 The installation is now complete.
 
-You can confirm health of the pipeline
+You can check health of the pipeline
 by running the following command on the aggregator host:
 
     tcpdump -Alnp -i any "dst host aggregator-ip and dst port 4242" | grep "put "
