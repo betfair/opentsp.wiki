@@ -222,6 +222,9 @@ If an external store such as zookeeper was in the critical path,
 a monitoring blind spot would be introduced:
 zookeeper would be unmonitorable using TSP.
 
+Nothing in the system depends on availability of disk space.
+The metrics are delivered even during space shortage.
+
 TSP allows the monitoring system to degrade gracefully.
 For example,
 OpenTSDB becoming unavailable is not a catastrophic event
