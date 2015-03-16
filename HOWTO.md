@@ -7,9 +7,8 @@
 
 ## Write to OpenTSDB
 
-OpenTSDB is fundamentally just a stream subscriber.
-However, it has some special requirements:
-* It scales best when receiving feeds directly (i.e. not indirecting via aggregator).
+OpenTSDB is seen as a feed subscriber with special requirements:
+* It scales best when receiving feeds directly from forwarders (without indirecting via aggregator).
 * It doesn't need to receive data points that don't contribute to line plots.
 
 Therefore, register it by
@@ -24,6 +23,9 @@ Apply by restarting controller:
 Once the config propagates (about 1 minute),
 tsd.example.com will start receiving feeds on
 TCP/4242 from all forwarders (and the poller).
+
+[tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
+has more details about registering subscribers.
 
 ## Collect operating system metrics
 
