@@ -15,6 +15,24 @@ The TSP services are:
 
 <img src="http://opentsp.org/wiki/services.svg">
 
+**Dotted** lines represent control traffic (HTTP).
+**Solid** lines represent time series feed traffic (TCP/4242).
+Both are described later.
+
+The Riemann server is assumed to be running a translation gateway
+that converts TSP's feed to Riemann's own format.
+The OpenTSDB server does not require such translation step
+because TSP is wire-compatible with OpenTSDB's line-based protocol.
+
+In general,
+for an external system to consume the feed,
+it must either support TSP's feed traffic natively,
+or be fronted by a translation gateway.
+TSP makes no attempt to resolve data mismatch
+between incompatible systems.
+This decision to standardize on one protocol for metric transport
+has major simplifying effect on the entire system.
+
 ### Forwarder
 
 Aka the
