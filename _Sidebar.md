@@ -7,3 +7,5 @@
 * [[Installation]]
 * [[HOWTO]]
 * [[Manual Pages]]
+
+**[[Contacts]]**
