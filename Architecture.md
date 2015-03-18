@@ -3,13 +3,18 @@
 The overarching goal is:
 _make all cluster metrics accessible as a real-time stream API_.
 
-This API lays a foundation for higher-level server monitoring solutions:
+The API does not solve any problem on its own,
+but it serves as a platform for building higher-level monitoring solutions:
 alert generators,
 real-time dashboards,
 time series databases,
 and so on.
-(The API can also satisfy non-monitoring needs,
-for example to help make load balancing decisions.)
+The intent is to spark off
+creation of new kinds of metric-based tools.
+Their scope doesn't have to be limited to monitoring.
+For example,
+one could use the API to automatically reconfigure load balancers
+or add service capacity by starting more containers.
 
 The TSP services are:
 
