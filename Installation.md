@@ -10,7 +10,7 @@ canonical placement of configs and logs,
 automatic log rotation,
 and so on.
 
-## Prerequsites
+## 0. Prerequsites
 
 To make it easy to set up a local mirror,
 TSP is released in the form of a yum repository
@@ -40,9 +40,9 @@ controller-vip:80 maps to port 8084 on controller machines
 Installation of packages will consume a few megabytes of disk space.
 The only other use of disk is logging of diagnostic messages.
 
-## Deploy services
+## 1. Deploy services
 
-### controller
+### 1.1. controller
 
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
 is a service responsible for cluster management.
@@ -54,7 +54,7 @@ Start it on every controller machine:
     service tsp-controller start
     chkconfig tsp-controller on
 
-### forwarder
+### 1.2. forwarder
 
 [tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
 is a lightweight agent that collects metrics
@@ -67,7 +67,7 @@ Start it on every server in the data center:
     service tsp start
     chkconfig tsp on
 
-### poller
+### 1.3. poller
 
 [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
 is a service that collects metrics from remote hosts.
@@ -84,7 +84,7 @@ Start it on the poller machine:
     service tsp-poller start
     chkconfig tsp-poller on
 
-### aggregator
+### 1.4. aggregator
 
 [tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
 is a service that receives feeds from individual servers,
@@ -97,7 +97,7 @@ Start it on the aggregator machine:
     service tsp-aggregator start
     chkconfig tsp-aggregator on
 
-## Register aggregator and poller hosts
+## 2. Register aggregator and poller hosts
 
 Forwarders must learn the address of the aggregator host
 before they can forward their feed to it.
@@ -126,7 +126,7 @@ Controller will propagate updated configuration to the forwarders
 (and the poller).
 The propagation delay is about 1 minute.
 
-## Test
+## 3. Test
 
 Check health of the pipeline
 by running the following command on the aggregator host:
