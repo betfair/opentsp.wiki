@@ -34,14 +34,14 @@ based on incoming config requests,
 and its own configuration file.
 This central file gives the operator
 single point of configuration.
-It is currently xml-based,
-although it may get replaced with dedicated syntax eventually.
 
 To summarize,
 json can be thought of as a wire format of
 configuration data,
 an internal detail.
-Humans only ever edit tsp-controller's xml config.
+Humans only ever edit tsp-controller's config,
+which is currently xml-based,
+although it may get replaced with dedicated syntax eventually.
 
 ## collect-statse(1)
 
