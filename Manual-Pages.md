@@ -1,6 +1,20 @@
 This document contains
 snapshots of all man pages released with TSP.
 
+## Index
+
+[collect-statse(1)](#collect-statse1) - derive time series from a flow of Statse records
+
+[statse(5)](#statse5) - protocol for exporting event-based metric data
+
+[tsp-aggregator(8)](#tsp-aggregator8) - aggregate time series
+
+[tsp-controller(8)](#tsp-controller8) - control the time series pipeline
+
+[tsp-forwarder(8)](#tsp-forwarder8) - forward time series
+
+[tsp-poller(8)](#tsp-poller8) - extract time series from remote hosts
+
 ## Note about configuration
 
 Many components take an
@@ -28,21 +42,6 @@ json can be thought of as a wire format of
 configuration data,
 an internal detail.
 Humans only ever edit tsp-controller's xml config.
-
-## Index
-
-[collect-statse(1)](#collect-statse1) - derive time series from a flow of Statse records
-
-[statse(5)](#statse5) - protocol for exporting event-based metric data
-
-[tsp-aggregator(8)](#tsp-aggregator8) - aggregate time series
-
-[tsp-controller(8)](#tsp-controller8) - control the time series pipeline
-
-[tsp-forwarder(8)](#tsp-forwarder8) - forward time series
-
-[tsp-poller(8)](#tsp-poller8) - extract time series from remote hosts
-
 
 ## collect-statse(1)
 
