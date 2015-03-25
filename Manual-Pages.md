@@ -17,7 +17,7 @@ snapshots of all man pages released with TSP.
 
 ## Note about configuration
 
-Many components take an
+Many programs take an
 **-f**
 command-line flag that points to a json configuration file.
 Use of json is highly untypical in Unix environment,
