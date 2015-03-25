@@ -43,7 +43,7 @@ To summarize,
 json can be thought of as wire format of
 configuration data,
 an internal detail.
-Humans only ever edit tsp-controller's config,
+Humans only ever edit [controller](#tsp-controller8)'s config,
 which is currently xml-based
 (it may get replaced with dedicated syntax eventually).
 
