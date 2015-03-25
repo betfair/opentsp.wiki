@@ -1,3 +1,36 @@
+This document contains
+snapshots of all man pages related to TSP.
+
+## Note about configuration
+
+Many components take an
+**-f**
+command-line flag that points to a json configuration file.
+Use of json is highly untypical in Unix environment,
+and may be shocking at first.
+
+The good news is that the config file is almost always optional.
+TSP makes it easy
+to avoid the need for hand-crafting and deploying static json files
+throughout the data center
+by instead requesting them from the provided configuration service,
+tsp-controller.
+The controller generates these json configs on-the-fly
+based on incoming config requests,
+and its own configuration file.
+This central file gives the operator
+an integrated and simplified configuration method.
+It is currently xml-based,
+although it may get replaced with dedicated syntax eventually.
+
+To summarize,
+json can be thought of as a wire format of
+configuration data,
+an internal detail.
+Humans only ever edit tsp-controller's xml config.
+
+## Index
+
 [collect-statse(1)](#collect-statse1) - derive time series from a flow of Statse records
 
 [statse(5)](#statse5) - protocol for exporting event-based metric data
@@ -9,6 +42,7 @@
 [tsp-forwarder(8)](#tsp-forwarder8) - forward time series
 
 [tsp-poller(8)](#tsp-poller8) - extract time series from remote hosts
+
 
 ## collect-statse(1)
 
