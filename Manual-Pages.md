@@ -20,10 +20,11 @@ snapshots of all man pages released with TSP.
 Many programs take an
 **-f**
 command-line flag that points to a json configuration file.
-Use of json is highly untypical in Unix environment,
-and may be shocking at first.
+Their man pages dedicate long sections to
+documenting the details of the configuration structure.
 
-The good news is that the config file is almost always optional.
+The good news is that most users can avoid learning it.
+Local json config file is almost always optional.
 TSP makes it easy
 to avoid the need for hand-crafting and deploying static json files
 throughout the data center
@@ -32,16 +33,19 @@ tsp-controller.
 The controller generates these json configs on-the-fly
 based on incoming config requests,
 and its own configuration file.
-This central file gives the operator
+This central file is TSP operator's
 single point of configuration.
+It also helps establish an illusion
+that TSP is a single system
+and not a network of processes.
 
 To summarize,
 json can be thought of as wire format of
 configuration data,
 an internal detail.
 Humans only ever edit tsp-controller's config,
-which is currently xml-based,
-although it may get replaced with dedicated syntax eventually.
+which is currently xml-based
+(it may get replaced with dedicated syntax eventually).
 
 ## collect-statse(1)
 
