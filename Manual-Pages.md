@@ -36,7 +36,7 @@ This central file gives the operator
 single point of configuration.
 
 To summarize,
-json can be thought of as a wire format of
+json can be thought of as wire format of
 configuration data,
 an internal detail.
 Humans only ever edit tsp-controller's config,
