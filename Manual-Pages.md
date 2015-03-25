@@ -34,8 +34,8 @@ The controller generates these json configs on-the-fly
 based on incoming config requests,
 and its own configuration file.
 This central file is TSP operator's
-single point of configuration.
-It also helps establish an illusion
+single point of configuration,
+which also helps establish an illusion
 that TSP is a single system
 and not a network of processes.
 
