@@ -13,7 +13,7 @@ The good news is that the config file is almost always optional.
 TSP makes it easy
 to avoid the need for hand-crafting and deploying static json files
 throughout the data center
-by instead requesting them from the provided configuration service,
+by instead having all programs request it from the configuration service,
 tsp-controller.
 The controller generates these json configs on-the-fly
 based on incoming config requests,
