@@ -19,7 +19,7 @@ The controller generates these json configs on-the-fly
 based on incoming config requests,
 and its own configuration file.
 This central file gives the operator
-an integrated and simplified configuration method.
+an integrated and simplified configuration channel.
 It is currently xml-based,
 although it may get replaced with dedicated syntax eventually.
 
