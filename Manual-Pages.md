@@ -1,5 +1,5 @@
 This document contains
-snapshots of all man pages related to TSP.
+snapshots of all man pages released with TSP.
 
 ## Note about configuration
 
