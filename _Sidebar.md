@@ -5,7 +5,7 @@
 **[[Documentation]]**
 * [[Architecture]]
 * [[Installation]]
-* [[HOWTO]]
+* [[Tutorials]]
 * [[Manual Pages]]
 
 **[[Contacts]]**
