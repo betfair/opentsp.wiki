@@ -45,7 +45,7 @@ configuration data,
 a low-level detail.
 Humans only ever edit [controller](#tsp-controller8)'s config,
 which is currently xml-based
-(it may get replaced with dedicated syntax eventually).
+(although it may get replaced with dedicated syntax eventually).
 
 ## collect-statse(1)
 
