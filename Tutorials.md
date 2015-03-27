@@ -43,7 +43,7 @@ collecting cpu metrics is a matter of running:
 Use your favorite deployment system
 to install these scripts.
 
-Once tsp-forwarader detects the new script (about 1 second),
+Once tsp-forwarader detects a new script (about 1 second),
 it is executed automatically.
 You can observe the newly added metrics
 by running the following command on the aggregator host:
