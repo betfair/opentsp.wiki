@@ -3,8 +3,8 @@
 The overarching goal is:
 _make all cluster metrics accessible as a real-time stream API_.
 
-The API does not solve any problem on its own,
-but it serves as a platform for building higher-level monitoring solutions:
+The API provides a raw data feed
+that is well suited as an underpinning of higher-level monitoring solutions:
 alert generators,
 real-time dashboards,
 time series databases,
