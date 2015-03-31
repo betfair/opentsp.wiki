@@ -33,10 +33,15 @@ In general,
 for an external system to consume the feed,
 it must either support TSP's feed traffic natively,
 or be fronted by a translation gateway.
-TSP deliberately makes no attempt to resolve the data mismatch
-between incompatible systems.
-It employs one standard protocol for transporting metrics,
-and expects the various end users to do their own translation.
+TSP deliberately omits support for any protocol beyond its own.
+Resolving protocol incompatibility globally at TSP level
+is not worth the added overhead in code,
+configuration,
+deployment,
+and cognitive load in general.
+Therefore,
+TSP employs a common protocol for transporting metrics,
+and expects the various subscribers to do their own local translation.
 
 ### Forwarder
 
