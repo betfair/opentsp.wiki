@@ -120,25 +120,27 @@ and restarts it in case of crashes, hangs, or mtime changes.
 It rewrites the incoming point using the filter ruleset
 downloaded from controller.
 Assuming the ruleset did not block the point,
-forwarder fans it out to every host in the subscribers list,
+forwarder fans it out to every host in the relay list,
 also discovered using controller.
 In this case,
-forwarder's immediate subscribers are OpenTSDB and aggregator
+forwarder has learned about two relays: OpenTSDB and aggregator.
 
 The points are fanned out over two connections:
-each subscribers gets a copy of the point over a dedicated,
+each relay gets a copy of the point over a dedicated,
 long-lived connection.
-If a subscriber cannot keep up with the rate of data point arrivals,
+If the remote cannot keep up with the rate of data point arrivals,
 its forwarder-side queue eventually fills
 causing any points that arrive during this space shortage
 to be discarded.
 
-OpenTSDB stores incoming forwarder data feeds in HBase.
+OpenTSDB,
+a direct subscriber,
+stores incoming forwarder data feeds in HBase.
 
-Aggregator merges incoming forwarder data feeds
-into a single feed,
-and fans it out to any indirect subscribers,
-in this case just Riemann. 
+Riemann,
+an indirect subscriber,
+receives a combined feed via aggregator.
+It analyses the feed for anomalies.
 
 # FEED
 
