@@ -142,8 +142,8 @@ an indirect subscriber,
 continuously analyses the combined aggregator feed
 looking for anomalies.
 
-As usual,
-aggregator used controller to learn about the Riemann relay.
+(As usual,
+aggregator used controller to learn about the Riemann relay.)
 
 # FEED
 
