@@ -139,8 +139,8 @@ stores incoming forwarder feeds in HBase.
 
 Riemann,
 an indirect subscriber,
-receives the combined aggregator feed.
-It analyses the feed for anomalies.
+analyses the combined aggregator feed in on-the-fly,
+looking for anomalies defined by users ahead of time.
 
 # FEED
 
