@@ -106,6 +106,14 @@ dynamically reconfigure the pipeline
 analogously to how dhcpd(8) helps
 reconfigure an entire computer network.
 
+# LIFETIME OF A DATA POINT
+
+The processing stages of
+a hypothetical collector procfs collector
+would look as follows:
+
+<img src="http://opentsp.org/wiki/lifecycle.svg">
+
 # FEED
 
 The metric feed format is a plain-text sequence of lines,
