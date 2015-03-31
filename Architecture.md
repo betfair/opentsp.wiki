@@ -129,7 +129,7 @@ The points are fanned out over two connections:
 each relay gets a copy of the point over a dedicated,
 long-lived connection.
 If a remote cannot keep up with the rate of data point arrivals,
-its forwarder-side queue eventually fills
+its forwarder-side queue eventually fills,
 causing any points that arrive during this space shortage
 to be discarded.
 
