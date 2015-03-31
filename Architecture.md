@@ -60,7 +60,7 @@ because it benefits from by-server sharding.
 A subscriber like Riemann
 prefers the unsharded version
 (one fat TCP stream),
-which it obtains from the aggregator.
+which it obtains via aggregator.
 
 ### Poller
 
