@@ -143,7 +143,7 @@ continuously analyses the combined aggregator feed
 looking for anomalies.
 
 As usual,
-aggregator used controller to discover the Riemann relay.
+aggregator used controller to learn about the Riemann relay.
 
 # FEED
 
