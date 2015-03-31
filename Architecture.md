@@ -121,7 +121,7 @@ It rewrites the incoming point using the filter ruleset
 downloaded from controller.
 Assuming the ruleset did not block the point,
 forwarder fans it out to every host in the subscribers list,
-also downloaded from controller.
+also discovered using controller.
 In this case,
 forwarder's immediate subscribers are OpenTSDB and aggregator
 
