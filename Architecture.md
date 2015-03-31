@@ -135,7 +135,7 @@ to be discarded.
 
 OpenTSDB,
 a direct subscriber,
-stores incoming forwarder feeds in HBase.
+persists incoming forwarder feeds to HBase.
 
 Riemann,
 an indirect subscriber,
