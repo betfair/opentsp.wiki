@@ -159,7 +159,7 @@ A sample wire-level view of the data feed:
     put os.memory.Size 1423944445 129078112 host=www001.example.com type=Used
     put os.memory.Size 1423944445 5139616 host=www001.example.com type=Free
 
-The feed contains 3 time series named:
+The example contains 3 time series named:
 
     os.cpu.Percent  host=www001.example.com
     os.memory.Size  host=www001.example.com type=Used
@@ -175,7 +175,7 @@ It organizes time series namespace into broad categories.
 The _tags_ section is the remaining list of key=value pairs.
 It serves to subdivide each metric along independent dimensions.
 
-The feed contains 6 data points, which correspond to 2 samplings of the 3 time series:
+The example contains 2 samples of each time series:
 * 1423944435 is the time of the first collection sample 
 * 1423944445 is the time of the second sample, 10 seconds later
 
