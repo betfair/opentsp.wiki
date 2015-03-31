@@ -41,7 +41,7 @@ deployment,
 and cognitive load in general.
 Therefore,
 TSP employs a common protocol for transporting metrics,
-and expects the various subscribers to do their own local translation.
+and expects subscribers to do their own local translation.
 
 ### Forwarder
 
