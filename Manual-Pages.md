@@ -30,14 +30,11 @@ to avoid the need for hand-crafting and deploying static json files
 throughout the data center
 by instead having all programs request it from the configuration service,
 tsp-controller.
-The controller generates these json configs on-the-fly
-based on incoming config requests,
-and its own configuration file.
-This central file is TSP operator's
-single point of configuration,
-which also helps establish an illusion
-that TSP is a single system
-and not a network of processes.
+The controller centrally generates these json configs based on
+its own easy-to-use configuration file.
+This central file is operator's
+uniform view into configuration
+of the many remote processes that make up TSP.
 
 To summarize,
 json can be thought of as wire format of
