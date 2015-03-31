@@ -141,6 +141,8 @@ Riemann,
 an indirect subscriber,
 continuously analyses the combined aggregator feed
 looking for anomalies.
+As usual,
+aggregator used controller to discover the Riemann relay.
 
 # FEED
 
