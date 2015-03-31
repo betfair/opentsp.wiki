@@ -119,7 +119,7 @@ and restarts it in case of crashes, hangs, or mtime changes.
 
 It rewrites every incoming point using the filter ruleset
 downloaded from controller.
-Assuming the ruleset did not block the point,
+Assuming the ruleset did not reject the point,
 forwarder fans it out to every host in the relay list,
 also discovered using controller.
 In this case,
