@@ -36,7 +36,7 @@ or be fronted by a translation gateway (or a plugin).
 TSP deliberately makes no attempt to resolve the data mismatch
 between incompatible systems.
 It employs one standard protocol for transporting metrics,
-and expects the various end consumers to do their own translation.
+and expects the various end users to do their own translation.
 
 ### Forwarder
 
