@@ -114,6 +114,31 @@ would look as follows:
 
 <img src="http://opentsp.org/wiki/lifecycle.svg">
 
+Forwarder starts the procfs.sh child on startup,
+and restarts it in case of crashes, hangs, or mtime changes.
+
+It rewrites the incoming point using the filter ruleset
+downloaded from controller.
+Assuming the ruleset did not block the point,
+forwarder fans it out to every host in the subscribers list,
+also downloaded from controller.
+In this case,
+forwarder's immediate subscribers are OpenTSDB and aggregator
+
+The points are fanned out over two connections:
+each subscriber gets a copy over a dedicated connection.
+If a subscriber cannot keep up with the rate of data point arrivals,
+its forwarder-side queue eventually fills
+causing any points that arrive during this space shortage
+to be discarded.
+
+OpenTSDB stores incoming forwarder data feeds in HBase.
+
+Aggregator merges incoming forwarder data feeds
+into a single feed,
+and fans it out to any indirect subscribers,
+in this case just Riemann. 
+
 # FEED
 
 The metric feed format is a plain-text sequence of lines,
