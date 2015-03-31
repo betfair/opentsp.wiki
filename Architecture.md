@@ -169,11 +169,11 @@ The name has two sections: a metric section and a tags section.
 These sections help users navigate
 the vast space of available time series.
 
-The _metric_ section is dot-delimited,
-and it serves to organize time series namespace into broad categories.
+The _metric_ section is the dot-delimited one.
+It organizes time series namespace into broad categories.
 
-The _tags_ section is a list of key=value pairs,
-and it serves to subdivide each metric along independent dimensions.
+The _tags_ section is the remaining list of key=value pairs.
+It serves to subdivide each metric along independent dimensions.
 
 The feed contains 6 data points, which correspond to 2 samplings of the 3 time series:
 * 1423944435 is the time of the first collection sample 
