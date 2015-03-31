@@ -109,7 +109,7 @@ reconfigure an entire computer network.
 # LIFETIME OF A DATA POINT
 
 The processing stages of
-a hypothetical collector procfs collector
+a hypothetical procfs collector
 would look as follows:
 
 <img src="http://opentsp.org/wiki/lifecycle.svg">
