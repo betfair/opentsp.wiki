@@ -24,7 +24,7 @@ Their man pages dedicate long sections to
 documenting the details of the configuration structure.
 
 The good news is that most users can avoid learning it.
-Local json config file is almost always optional.
+Local json config file is almost never necessary.
 TSP makes it easy
 to avoid the need for hand-crafting and deploying static json files
 throughout the data center
