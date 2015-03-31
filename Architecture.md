@@ -32,7 +32,7 @@ because TSP is wire-compatible with OpenTSDB's line-based protocol.
 In general,
 for an external system to consume the feed,
 it must either support TSP's feed traffic natively,
-or be fronted by a translation gateway (or a plugin).
+or be fronted by a translation gateway.
 TSP deliberately makes no attempt to resolve the data mismatch
 between incompatible systems.
 It employs one standard protocol for transporting metrics,
