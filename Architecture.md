@@ -117,7 +117,7 @@ would look as follows:
 Forwarder starts the procfs.sh child on startup,
 and restarts it in case of crashes, hangs, or mtime changes.
 
-It rewrites the incoming point using the filter ruleset
+It rewrites every incoming point using the filter ruleset
 downloaded from controller.
 Assuming the ruleset did not block the point,
 forwarder fans it out to every host in the relay list,
