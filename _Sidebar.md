@@ -3,7 +3,7 @@
 **[[Status]]**
 
 **[[Documentation]]**
-* [[Architecture]]
+* [[Concepts]]
 * [[Installation]]
 * [[Tutorials]]
 * [[Manual Pages]]
