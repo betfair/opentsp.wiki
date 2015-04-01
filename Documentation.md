@@ -1,5 +1,5 @@
-[[Architecture]]
-provides overview of the system.
+[[Concepts]]
+explains the core concepts of the system.
 
 [[Installation]]
 helps you deploy to a production environment.
