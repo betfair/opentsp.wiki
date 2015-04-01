@@ -22,7 +22,7 @@ The format is identical to one used by the
 which makes TSP compatible with large set of existing
 tcollector plugins.
 
-TSP is considered stable and feature-complete.
+TSP is considered stable and mostly feature-complete.
 Further development occurs externally:
 new data sources are integrated as plugins
 that take form of standalone programs,
