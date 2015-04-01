@@ -23,10 +23,10 @@ which makes TSP compatible with large set of existing
 tcollector plugins.
 
 TSP is considered stable and mostly feature-complete.
-Further development occurs externally:
-new data sources are integrated as plugins
-that take form of standalone programs,
-new data sinks are integrated as remote services
+Further development occurs externally.
+New data sources are integrated as plugins,
+which are standalone, independent programs.
+New data sinks are integrated as remote services
 that receive a copy of the metric feed.
 
 Learn more by reading [[Documentation]].
