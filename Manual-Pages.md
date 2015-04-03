@@ -1,5 +1,6 @@
 This document contains
 snapshots of all man pages released with TSP.
+Look up unfamiliar terms in the [glossary](Glossary).
 
 ## Index
 
