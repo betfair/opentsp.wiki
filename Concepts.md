@@ -235,13 +235,13 @@ into good-sized packets
 (at a modest latency cost).
 
 TSP follows a hybrid push/pull model.
-It *pulls* metrics
+The entry points (forwarder and poller)
+*pull* metrics
 over procfs/snmp/jmx/etc
-but it *pushes* them to any subscribers.
+but they *push* them to any subscribers.
 Pulling offers two advantages:
 (1) control over the sampling interval,
-(2) independent development of the monitoring system
-as there is no special tsp library that needs linking into the apps.
+(2) monitored programs aren't required to integrate any special tsp library.
 The main advantage of pushing
 is its ability to prevent data loss
 during temporary network partition or subscriber overload.
