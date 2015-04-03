@@ -87,10 +87,9 @@ Aka the
 [tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
 service.
 Runs on one server.
-Subscribes to forwarder and poller streams.
-Merges their data into a single stream,
-and re-publishes it to remote subscribers
-over the feed protocol.
+Receives forwarder and poller feeds.
+Merges them into a single stream,
+and publishes it to remote subscribers.
 This step centralizes scalable merging of TCP streams
 on behalf of job-like subscribers (e.g. Riemann).
 Does not transform data in any way.
