@@ -24,7 +24,7 @@ A ruleset that lets user edit or block time series.
 
 ### forwarder
 
-**Agent that publishes time series pertaining to local programs.**
+**Agent that publishes time series pertaining to local host's programs.**
 
 ### metric
 
