@@ -2,7 +2,7 @@ Key concepts are in **bold**.
 
 ### aggregator
 
-Service that publishes a feed that carries time series pertaining to all hosts.
+**Service that publishes a feed that carries time series pertaining to all hosts.**
 
 ### controller
 
