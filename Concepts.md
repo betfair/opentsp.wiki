@@ -243,9 +243,9 @@ Pulling offers two advantages:
 (1) control over the sampling interval,
 (2) monitored programs don't require any changes.
 The main advantage of pushing
-is that each subscriber has a dedicated queue
+is that each subscriber get a dedicated sender-side queue
 that helps mitigate data loss
-during temporary network partition or subscriber overload.
+during temporary network partition or receiver overload.
 
 The collection plugin subsystem is copied wholesale from tcollector
 because it offers so many benefits:
