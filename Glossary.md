@@ -14,7 +14,7 @@ Service responsible for cluster management.
 
 ### feed
 
-**1) TCP stream carrying time series pertaining to all hosts (indirect feed).**
+1) **TCP stream carrying time series pertaining to all hosts (indirect feed).**
 
 2) TCP stream carrying time series pertaining to local host (direct feed).
 
