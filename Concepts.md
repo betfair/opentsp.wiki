@@ -278,7 +278,7 @@ which breaks circular dependency that would arise
 if an external queue such as RabbitMQ was used.
 In such case,
 RabbitMQ would be unmonitorable using TSP,
-introducing an unacceptable blind spot in the monitoring solution.
+introducing unacceptable blind spot in the monitoring solution.
 
 Controller does not depend on any external configuration store.
 It reads configuration from a local file,
