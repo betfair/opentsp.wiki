@@ -1,4 +1,4 @@
-Key concepts are in **bold**.
+> Key concepts are in **bold**.
 
 ### aggregator
 
