@@ -2,7 +2,7 @@ Key concepts are in **bold**.
 
 ### aggregator
 
-Service that publishes time series pertaining to all hosts.
+Service that publishes a feed that carries time series pertaining to all hosts.
 
 ### controller
 
@@ -24,7 +24,7 @@ A ruleset that lets user edit or block time series.
 
 ### forwarder
 
-**Agent that publishes time series pertaining to local host.**
+**Agent that publishes a feed that carries time series pertaining to local host.**
 
 ### metric
 
