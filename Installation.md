@@ -32,10 +32,10 @@ Prepare the following machines:
 (It is okay to use one powerful machine to run both aggregator and poller.)
 
 Ensure that the following network configuration is in place:
-* tcp vip for the controller service:
+* Load balancer TCP virtual IP for the controller service:
 controller-vip:80 maps to port 8084 on controller machines
-* tcp connectivity from 0.0.0.0/0 to controller-vip:80
-* tcp connectivity from 0.0.0.0/0 to aggregator-ip:4242
+* Firewall rule to allow TCP connectivity from 0.0.0.0/0 to controller-vip:80
+* Firewall rule to allow TCP connectivity from 0.0.0.0/0 to aggregator-ip:4242
 
 Installation of packages will consume a few megabytes of disk space.
 Thereafter, the only use of disk is logging of diagnostic messages.
