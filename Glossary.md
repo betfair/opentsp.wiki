@@ -2,7 +2,7 @@ Key concepts are in **bold**.
 
 ### aggregator
 
-Helper service that simplifies job-like subscribers and helps avoid excessive firewall reconfigurations.
+Service that publishes time series pertaining to all hosts.
 
 ### controller
 
@@ -24,7 +24,7 @@ A ruleset that lets user edit or block time series.
 
 ### forwarder
 
-**Agent that publishes time series pertaining to local host's programs.**
+**Agent that publishes time series pertaining to local host.**
 
 ### metric
 
@@ -37,7 +37,7 @@ A dot-delimited string that represents a broad category of time series (e.g. fil
 
 ### poller
 
-A service that publishes time series pertaining to the remote hosts (e.g. SNMP devices).
+Service that publishes time series pertaining to the remote hosts (e.g. SNMP devices).
 
 ### statse
 
