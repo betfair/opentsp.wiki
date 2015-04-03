@@ -1,5 +1,3 @@
-# OVERVIEW
-
 The overarching goal is:
 _make all cluster metrics accessible as a real-time stream API_.
 
