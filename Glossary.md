@@ -2,11 +2,19 @@ Key concepts are in **bold**.
 
 ...
 
-**collection plugin** - 
+aggregator - 
+
+controller - 
+
+**feed** - 
 
 **forwarder** - 
 
 metric - 
+
+**plugin** - 
+
+poller - 
 
 propagation delay - 
 
