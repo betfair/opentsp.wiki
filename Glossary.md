@@ -27,7 +27,7 @@ A ruleset used to rewrite data points on the fly.
 
 ### plugin
 
-**Program emitting data points.**
+**Program that submits data points to the pipeline.**
 
 ### poller
 
@@ -39,7 +39,7 @@ Plugin responsible for continuous statistical aggregation of events (e.g. web lo
 
 ### subscriber
 
-**Program consuming the feed (e.g. time series database).**
+**Program consuming the feed from the pipeline (e.g. time series database).**
 
 ### time series
 
