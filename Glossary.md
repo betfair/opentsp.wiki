@@ -15,7 +15,7 @@ Service responsible for cluster management.
 ### feed
 
 1. **TCP stream carrying data points pertaining to all hosts (indirect feed).**
-2. TCP stream carrying data points pertaining to local host (direct feed).
+2. TCP stream carrying data points pertaining to the local host (direct feed).
 
 ### filter
 
@@ -23,7 +23,7 @@ A ruleset used to rewrite data points on the fly.
 
 ### forwarder
 
-**Agent that publishes a feed that carries data points pertaining to local host.**
+**Agent that publishes a feed that carries data points pertaining to the local host.**
 
 ### plugin
 
