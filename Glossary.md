@@ -33,7 +33,7 @@ A dot-delimited string that represents a broad category of time series (e.g. fil
 
 ### plugin
 
-**A program that creates time series.**
+**A program that creates data points for one or more time series.**
 
 ### poller
 
