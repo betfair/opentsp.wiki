@@ -141,13 +141,14 @@ also discovered using controller.
 In this case,
 forwarder has learned about two relays: OpenTSDB and aggregator.
 
-The points are fanned out over two connections:
-each relay gets a copy of the point over a dedicated,
+Every point is transmitted twice:
+each of the two relays gets a copy of the point over a
 long-lived connection.
-If a remote cannot keep up with the rate of data point arrivals,
+If a relay cannot keep up with the rate of data point arrivals,
 its forwarder-side queue eventually fills,
 causing any points that arrive during this resource shortage
 to be discarded.
+Other healthy relays are unaffected.
 
 OpenTSDB,
 a direct subscriber,
