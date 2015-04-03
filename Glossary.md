@@ -26,7 +26,8 @@ A ruleset that lets user edit or block time series.
 
 ### metric
 
-(...)
+The first section of a time series identifier.
+A dot-delimited string that represents a broad category of time series (e.g. filesys.usage).
 
 ### plugin
 
@@ -51,7 +52,7 @@ A service that publishes time series pertaining to the remote hosts (e.g. SNMP d
 ### tags
 
 The second section of a time series identifier.
-List of key=value pairs that subdivide metric along independent dimensions.
+List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
 
 ### time series identifier
 
