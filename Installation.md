@@ -38,7 +38,9 @@ controller-vip:80 maps to port 8084 on controller machines
 * Firewall rule to allow TCP connectivity from 0.0.0.0/0 to aggregator-ip:4242
 
 Installation of packages will consume a few megabytes of disk space.
-Thereafter, the only use of disk is logging of diagnostic messages.
+Thereafter,
+the only use of disk is
+logging of occasional diagnostic message.
 
 ## 1. Deploy services
 
