@@ -8,9 +8,9 @@ Service that publishes a feed that carries time series pertaining to all hosts.
 
 Service responsible for cluster management.
 
-### data points in a time series
+### data point
 
-**Regularly sampled sequence of (id, time, value) triples.**
+An (id, time, value) triple representing a named numeric value in time.
 
 ### feed
 
@@ -24,11 +24,6 @@ A ruleset that lets user rewrite or block time series.
 ### forwarder
 
 **Agent that publishes a feed that carries time series pertaining to local host.**
-
-### metric
-
-The first section of a time series identifier.
-A dot-delimited string that represents a broad category of time series (e.g. filesys.usage).
 
 ### plugin
 
@@ -46,11 +41,16 @@ Plugin responsible for continuous statistical aggregation of events (e.g. web lo
 
 **A program making use of the feed.**
 
-### tags
+### time series
 
-The second section of a time series identifier.
-List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
+**Regularly sampled sequence of data points identified using a (id, time, value) triple.**
 
 ### time series identifier
 
-**metric + tags**
+The id part of the (id, time, value) data point triple.
+
+Metric: the first section of a time series identifier.
+A dot-delimited string that represents a broad category of time series (e.g. filesys.usage).
+
+Tags: the second section of a time series identifier.
+List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
