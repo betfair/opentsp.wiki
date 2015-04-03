@@ -2,7 +2,7 @@
 
 ### aggregator
 
-**Service that publishes a feed that carries time series pertaining to all hosts.**
+**Service that publishes a feed that carries data points pertaining to all hosts.**
 
 ### controller
 
@@ -14,8 +14,8 @@ Service responsible for cluster management.
 
 ### feed
 
-1. **TCP stream carrying time series pertaining to all hosts (indirect feed).**
-2. TCP stream carrying time series pertaining to local host (direct feed).
+1. **TCP stream carrying data points pertaining to all hosts (indirect feed).**
+2. TCP stream carrying data points pertaining to local host (direct feed).
 
 ### filter
 
@@ -23,7 +23,7 @@ A ruleset used to rewrite data points on the fly.
 
 ### forwarder
 
-**Agent that publishes a feed that carries time series pertaining to local host.**
+**Agent that publishes a feed that carries data points pertaining to local host.**
 
 ### plugin
 
@@ -31,7 +31,7 @@ A ruleset used to rewrite data points on the fly.
 
 ### poller
 
-Service that publishes time series pertaining to the remote hosts (e.g. SNMP devices).
+Service that publishes data points pertaining to the remote hosts (e.g. SNMP devices).
 
 ### statse
 
@@ -39,7 +39,7 @@ Plugin responsible for continuous statistical aggregation of events (e.g. web lo
 
 ### subscriber
 
-**Program consuming the feed from the pipeline (e.g. time series database).**
+**Program consuming data points from the pipeline (e.g. time series database).**
 
 ### time series
 
