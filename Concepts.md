@@ -1,8 +1,8 @@
 1. [Overview](#overview)
-2. [Lifetime of a Data Point](#lifetime-of-a-data-point)
-3. [Feed](#feed)
-4. [Fitness for Purpose](#fitness-for-purpose)
-
+2. [Architecture](#architecture)
+3. [Lifetime of a Data Point](#lifetime-of-a-data-point)
+4. [Feed](#feed)
+5. [Fitness for Purpose](#fitness-for-purpose)
 
 # OVERVIEW
 
@@ -23,6 +23,8 @@ one could use the API to automatically reconfigure load balancers
 or add service capacity by starting more containers.
 
 _HIGH_LEVEL_GRAPH_GOES_HERE_
+
+# ARCHITECTURE
 
 TSP is broken down in a few services (white boxes):
 
