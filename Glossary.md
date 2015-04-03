@@ -45,7 +45,7 @@ End-to-end delay between creation of data point by a plugin and its processing b
 
 ### statse
 
-(...)
+Plugin responsible for continuous statistical aggregation of events (e.g. web logs).
 
 ### subscriber
 
