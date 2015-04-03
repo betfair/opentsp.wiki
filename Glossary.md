@@ -19,7 +19,7 @@ Service responsible for cluster management.
 
 ### filter
 
-A ruleset that lets user rewrite or block time series.
+A ruleset that lets user rewrite data points on the fly.
 
 ### forwarder
 
