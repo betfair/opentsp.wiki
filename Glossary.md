@@ -35,7 +35,8 @@ Service that publishes data points pertaining to the remote hosts (e.g. SNMP dev
 
 ### statse
 
-Plugin responsible for continuous statistical aggregation of events (e.g. web logs).
+Plugin responsible for deriving data points from event streams (e.g. web logs)
+through continuous statistical aggregation.
 
 ### subscriber
 
