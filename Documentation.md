@@ -5,7 +5,10 @@ explains the core concepts of the system.
 helps you deploy to a production environment.
 
 [[Tutorials]]
-explain common use cases.
+teach how to do common tasks.
 
 [[Manual Pages]]
 describe every component of the system.
+
+[[Glossary]]
+explains the terminology.
