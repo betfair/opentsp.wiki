@@ -39,10 +39,6 @@ A dot-delimited string that represents a broad category of time series (e.g. fil
 
 A service that publishes time series pertaining to the remote hosts (e.g. SNMP devices).
 
-### propagation delay
-
-End-to-end delay between creation of data point by a plugin and its processing by a subscriber.
-
 ### statse
 
 Plugin responsible for continuous statistical aggregation of events (e.g. web logs).
