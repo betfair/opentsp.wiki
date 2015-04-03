@@ -47,7 +47,7 @@ Plugin responsible for continuous statistical aggregation of events (e.g. web lo
 
 ### time series identifier
 
-The id part of the (id, time, value) data point triple.
+The id part in the (id, time, value) data point triple.
 
 Metric: the first section of a time series identifier.
 A dot-delimited string that represents a broad category of time series (e.g. filesys.usage).
