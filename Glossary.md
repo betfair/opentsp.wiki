@@ -39,7 +39,7 @@ A service that publishes time series pertaining to the remote hosts (e.g. SNMP d
 
 ### propagation delay
 
-(...)
+End-to-end delay between creation of data point by a plugin and its processing by a subscriber.
 
 ### statse
 
@@ -47,7 +47,7 @@ A service that publishes time series pertaining to the remote hosts (e.g. SNMP d
 
 ### subscriber
 
-**(...)**
+**A program making use of the feed.**
 
 ### tags
 
