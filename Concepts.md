@@ -86,10 +86,7 @@ Runs on one server.
 Pulls metrics from remote hosts,
 e.g. SNMP-only devices
 or Internet APIs.
-Publishes to same subscribers as forwarder
-except it does not transform data in any way.
-Poller's plugins are expected to set host-identifying
-tags (mainly ```host```).
+Publishes to the same subscribers as forwarder.
 
 ### Aggregator
 
