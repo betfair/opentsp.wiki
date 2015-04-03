@@ -27,7 +27,7 @@ A ruleset used to rewrite data points on the fly.
 
 ### plugin
 
-**Program that creates data points for one or more time series.**
+**Program emitting data points.**
 
 ### poller
 
