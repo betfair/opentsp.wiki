@@ -31,7 +31,7 @@ A ruleset used to rewrite data points on the fly.
 
 ### poller
 
-Service that publishes data points pertaining to the remote hosts (e.g. SNMP devices).
+Service that publishes a feed that carries data points pertaining to remote hosts (e.g. SNMP devices).
 
 ### statse
 
