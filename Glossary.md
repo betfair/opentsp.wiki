@@ -2,7 +2,7 @@ Key concepts are in **bold**.
 
 ...
 
-aggregator - 
+aggregator - helper service simplifies subscriber code and helps avoid excessive firewall reconfigurations.
 
 controller - 
 
