@@ -1,8 +1,8 @@
 This guide takes you through
 the steps required to install TSP
 on a cluster of RedHat machines.
-TSP is a fundamental service
-like crond or syslogd,
+TSP is a core service
+just like crond or syslogd
 so you can expect all the usual niceties to be available:
 rpm-based deployment,
 man pages,
