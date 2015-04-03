@@ -1,3 +1,11 @@
+1. [Overview](#overview1)
+2. [Lifetime of a Data Point](#lifetime-of-a-data-point1)
+3. [Feed](#feed1)
+4. [Fitness for Purpose](#fitness-for-purpose1)
+
+
+# OVERVIEW
+
 The overarching goal is:
 _make all cluster metrics accessible as a real-time stream API_.
 
