@@ -16,7 +16,9 @@ For example,
 one could use the API to automatically reconfigure load balancers
 or add service capacity by starting more containers.
 
-The TSP services are:
+_HIGH_LEVEL_GRAPH_GOES_HERE_
+
+TSP is broken down in a few services (white boxes):
 
 <img src="http://opentsp.org/wiki/services.svg">
 
