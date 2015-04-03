@@ -39,7 +39,7 @@ Plugin responsible for continuous statistical aggregation of events (e.g. web lo
 
 ### subscriber
 
-**Program consuming data points from the pipeline (e.g. time series database).**
+**Program that consumes data points from the pipeline (e.g. time series database).**
 
 ### time series
 
