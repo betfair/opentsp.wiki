@@ -1,3 +1,5 @@
+Key concepts are in **bold**.
+
 ...
 
 **collection plugin** - 
