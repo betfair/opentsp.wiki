@@ -1,7 +1,7 @@
-1. [Overview](#overview1)
-2. [Lifetime of a Data Point](#lifetime-of-a-data-point1)
-3. [Feed](#feed1)
-4. [Fitness for Purpose](#fitness-for-purpose1)
+1. [Overview](#overview)
+2. [Lifetime of a Data Point](#lifetime-of-a-data-point)
+3. [Feed](#feed)
+4. [Fitness for Purpose](#fitness-for-purpose)
 
 
 # OVERVIEW
