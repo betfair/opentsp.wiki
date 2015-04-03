@@ -76,10 +76,10 @@ Runs on one server.
 Polls metrics from remote hosts,
 e.g. SNMP-only devices
 or Internet APIs.
-Delivers metrics identically to forwarder
+Publishes to same subscribers as forwarder
 except it does not transform data in any way.
 Poller's plugins are expected to set host-identifying
-tags (```host``` and ```cluster```).
+tags (mainly ```host```).
 
 ### Aggregator
 
