@@ -147,9 +147,8 @@ Riemann,
 an indirect subscriber,
 continuously analyses incoming points
 looking for anomalies.
-
-(As usual,
-aggregator used controller to learn about the Riemann relay.)
+As usual,
+aggregator learned about Riemann from controller.
 
 # FEED
 
