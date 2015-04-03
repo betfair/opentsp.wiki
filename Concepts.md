@@ -235,7 +235,7 @@ into good-sized packets
 (at a modest latency cost).
 
 TSP follows a hybrid push/pull model.
-The entry points (forwarder and poller)
+Forwarders and the poller
 *pull* metrics
 over procfs/snmp/jmx/etc
 but they *push* them to any subscribers.
@@ -243,7 +243,8 @@ Pulling offers two advantages:
 (1) control over the sampling interval,
 (2) monitored programs don't require any changes.
 The main advantage of pushing
-is its ability to prevent data loss
+is that each subscriber has a dedicated queue
+that helps mitigate data loss
 during temporary network partition or subscriber overload.
 
 The collection plugin subsystem is copied wholesale from tcollector
