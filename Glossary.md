@@ -39,7 +39,7 @@ Plugin responsible for continuous statistical aggregation of events (e.g. web lo
 
 ### subscriber
 
-**A program consuming the feed (e.g. time series database).**
+**Program consuming the feed (e.g. time series database).**
 
 ### time series
 
