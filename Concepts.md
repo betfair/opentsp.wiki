@@ -141,11 +141,11 @@ to be discarded.
 
 OpenTSDB,
 a direct subscriber,
-persists incoming forwarder feeds to HBase.
+persists incoming points to HBase.
 
 Riemann,
 an indirect subscriber,
-continuously analyses the combined aggregator feed
+continuously analyses incoming points
 looking for anomalies.
 
 (As usual,
