@@ -27,7 +27,7 @@ A ruleset that lets user rewrite or block time series.
 
 ### plugin
 
-**A program that creates data points for one or more time series.**
+**Program that creates data points for one or more time series.**
 
 ### poller
 
@@ -43,7 +43,7 @@ Plugin responsible for continuous statistical aggregation of events (e.g. web lo
 
 ### time series
 
-**Regularly sampled sequence of data points identified using a (id, time, value) triple.**
+**Regularly sampled sequence of data points.**
 
 ### time series identifier
 
