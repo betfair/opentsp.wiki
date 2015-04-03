@@ -235,7 +235,7 @@ into good-sized packets
 (at a modest latency cost).
 
 TSP follows a hybrid push/pull model.
-Forwarder *pulls* metrics
+It *pulls* metrics
 over procfs/snmp/jmx/etc
 but it *pushes* them to any subscribers.
 Pulling offers two advantages:
