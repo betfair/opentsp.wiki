@@ -1,31 +1,53 @@
 Key concepts are in **bold**.
 
-...
+### aggregator
 
-aggregator - helper service simplifies subscriber code and helps avoid excessive firewall reconfigurations.
+Helper service simplifies subscriber code and helps avoid excessive firewall reconfigurations.
 
-controller - 
+### controller
 
-**feed** - 
+(...)
 
-filter -
+### feed
 
-**forwarder** - 
+**Foo bar.**
 
-metric - 
+### filter
 
-**plugin** - 
+(...)
 
-poller - 
+### forwarder
 
-propagation delay - 
+**(...)**
 
-statse - 
+### metric
 
-**subscriber** - 
+(...)
 
-tag - 
+### plugin
 
-**time series** - 
+**(...)**
 
-...
+### poller
+
+(...)
+
+### propagation delay
+
+(...)
+
+### statse
+
+(...)
+
+### subscriber
+
+**(...)**
+
+### tag
+
+(...)
+
+### time series
+
+**(...)**
