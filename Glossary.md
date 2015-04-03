@@ -2,7 +2,7 @@
 
 ### aggregator
 
-**Service that publishes a feed that carries data points pertaining to all hosts.**
+Service that publishes a feed that carries data points pertaining to all hosts.
 
 ### controller
 
