@@ -2,7 +2,7 @@ Key concepts are in **bold**.
 
 ### aggregator
 
-Helper service simplifies subscriber code and helps avoid excessive firewall reconfigurations.
+Helper service that simplifies job-like subscribers and helps avoid excessive firewall reconfigurations.
 
 ### controller
 
@@ -14,7 +14,7 @@ Helper service simplifies subscriber code and helps avoid excessive firewall rec
 
 ### filter
 
-(...)
+A ruleset that lets user edit or block time series.
 
 ### forwarder
 
