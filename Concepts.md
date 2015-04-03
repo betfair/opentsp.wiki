@@ -241,7 +241,7 @@ over procfs/snmp/jmx/etc
 but they *push* them to any subscribers.
 Pulling offers two advantages:
 (1) control over the sampling interval,
-(2) monitored programs aren't required to integrate any special tsp library.
+(2) monitored programs don't require any changes.
 The main advantage of pushing
 is its ability to prevent data loss
 during temporary network partition or subscriber overload.
