@@ -6,7 +6,7 @@ Helper service that simplifies job-like subscribers and helps avoid excessive fi
 
 ### controller
 
-(...)
+Service responsible for cluster management.
 
 ### data points in a time series
 
