@@ -8,9 +8,13 @@ Helper service that simplifies job-like subscribers and helps avoid excessive fi
 
 (...)
 
+### data points in a time series
+
+**Regularly sampled sequence of (id, time, value) triples.**
+
 ### feed
 
-**Foo bar.**
+TCP stream carrying time series.
 
 ### filter
 
@@ -44,10 +48,11 @@ A service that publishes time series pertaining to the remote hosts (e.g. SNMP d
 
 **(...)**
 
-### tag
+### tags
 
-(...)
+The second section of a time series identifier.
+List of key=value pairs that subdivide metric along independent dimensions.
 
-### time series
+### time series identifier
 
-**(...)**
+**metric + tags**
