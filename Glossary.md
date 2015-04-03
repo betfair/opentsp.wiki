@@ -14,9 +14,9 @@ Service responsible for cluster management.
 
 ### feed
 
-TCP stream carrying data points of
-all series for a given host (direct feed),
-or all series globally (indirect feed).
+TCP stream carrying all data points globally (indirect feed).
+Alternatively,
+TCP stream carrying data points pertaining to a single host (direct feed).
 
 ### filter
 
