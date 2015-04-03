@@ -23,7 +23,7 @@ A ruleset used to rewrite data points on the fly.
 
 ### forwarder
 
-**Agent that publishes a feed that carries data points pertaining to the local host.**
+Agent that publishes a feed that carries data points pertaining to the local host.
 
 ### plugin
 
