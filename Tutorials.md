@@ -17,7 +17,7 @@ adding the following entry to ```/etc/tsp-controller/network```:
     <subscriber id="tsd" host="tsd.example.com" direct="true" dedup="true"/>
 
 In case your OpenTSDB servers aren't reachable via single domain name,
-list all domain names (likely fqdns) in the host attribute separated using commas.
+list all domain names separated using commas.
 
 Apply by restarting controller:
 
