@@ -83,7 +83,7 @@ Aka the
 [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
 service.
 Runs on one server.
-Polls metrics from remote hosts,
+Pulls metrics from remote hosts,
 e.g. SNMP-only devices
 or Internet APIs.
 Publishes to same subscribers as forwarder
