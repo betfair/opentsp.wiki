@@ -10,7 +10,7 @@ Service responsible for cluster management.
 
 ### data point
 
-**An (id, time, value) triple representing a named numeric value in time.**
+**An (id, time, value) triple representing a sample of a variable at specific time.**
 
 ### feed
 
