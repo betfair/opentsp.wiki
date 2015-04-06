@@ -45,7 +45,7 @@ through continuous statistical aggregation.
 ### time series
 
 **Data points representing regular sampling of a variable (e.g. of %cpu used)**
-Produced by plugins.
+**Produced by plugins.**
 
 ### time series identifier
 
