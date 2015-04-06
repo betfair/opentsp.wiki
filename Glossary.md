@@ -44,7 +44,8 @@ through continuous statistical aggregation.
 
 ### time series
 
-**Regularly sampled sequence of data points.**
+**Data points representing regular sampling of a variable.**
+**Produced by plugins.**
 
 ### time series identifier
 
