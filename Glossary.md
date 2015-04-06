@@ -19,7 +19,7 @@ Service responsible for cluster management.
 
 ### filter
 
-A ruleset used to rewrite data points on the fly.
+Ruleset used to rewrite data points on the fly.
 
 ### forwarder
 
