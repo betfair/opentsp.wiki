@@ -27,7 +27,7 @@ Agent that publishes a feed that carries data points pertaining to the local hos
 
 ### plugin
 
-**Program that submits data points to the pipeline.**
+**User program that submits data points to the pipeline.**
 
 ### poller
 
@@ -40,7 +40,7 @@ through continuous statistical aggregation.
 
 ### subscriber
 
-**Program that consumes data points from the pipeline (e.g. time series database).**
+**User program that consumes data points from the pipeline (e.g. time series database).**
 
 ### time series
 
