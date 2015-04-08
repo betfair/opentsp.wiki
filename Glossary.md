@@ -10,7 +10,7 @@ Central service responsible for cluster management.
 
 ### data point
 
-**Value representing sampling of a variable at a specific time. Element of a [time series](#time-series).**
+**Number representing reading of a statistic at a specific time. Element of a [time series](#time-series). Produced by [plugins](#plugin).**
 
 **In a line plot, it corresponds to every (x,y) that contributes to line's shape.**
 
@@ -48,8 +48,7 @@ through continuous statistical aggregation.
 
 ### time series
 
-**Sequence of [data points](#data-point) created based on periodic sampling of the same variable (e.g. cpu utilization of the local host).**
-**Produced by [plugins](#plugin).**
+**Sequence of [data points](#data-point) created by periodically reading the value of a statistic (e.g. cpu utilization of the local host).**
 
 **In a line plot, it corresponds to the line itself.**
 
