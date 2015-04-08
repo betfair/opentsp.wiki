@@ -132,15 +132,17 @@ and restarts it in case of crashes, hangs, or new releases
 Forwarder rewrites every incoming point using a filter ruleset
 downloaded from controller.
 The main role of the filter is
-to decorate points with host-identifying tags.
-Assuming the ruleset did not reject the point,
-forwarder fans it out to every host in the relay list,
-also discovered using controller.
+to decorate points with host-identifying tags,
+and to drop undesirable points.
+
+Finally,
+forwarder fans the data point out to a set of relay hosts,
+which is also discovered using controller.
 In this case,
 forwarder has learned about two relays: OpenTSDB and aggregator.
 
 Every point is transmitted twice:
-each of the two relays gets a copy of the point over a
+each relays gets a copy of the point over a
 long-lived connection.
 If a relay cannot keep up with the rate of data point arrivals,
 its forwarder-side queue eventually fills,
@@ -148,16 +150,26 @@ causing any points that arrive during this resource shortage
 to be discarded.
 Other healthy relays are unaffected.
 
-OpenTSDB,
-a direct subscriber,
-persists incoming points to HBase.
+The OpenTSDB relay is a direct subscriber.
+It receives points directly from forwarders
+and persists them in HBase.
 
-Riemann,
-an indirect subscriber,
-continuously analyses incoming points
-looking for anomalies.
+The Riemann relay is an indirect subscriber.
+It receives points via aggregator
+and continuously analyses them.
+
+The aggregator relay is not a subscriber.
+It's an internal helper service that
+fans in many forwarder feeds,
+and fans them out as a single feed
+to subscribers like Riemann.
+This extra step saves such subscribers from
+having to implement support for efficient handling
+of hundreds of concurrent forwarder connections.
+It also saves the operator from having to reconfigure
+any firewalls on the path between forwarders and Riemann.
 As usual,
-aggregator learned about Riemann from controller.
+aggregator's relay list is downloaded from controller.
 
 # FEED
 
