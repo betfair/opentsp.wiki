@@ -45,7 +45,7 @@ through continuous statistical aggregation.
 
 **1) A direct subscriber receives points directly from [forwarders](#forwarder) and the [poller](#poller).**
 
-**2) An indirect subscriber receives same content as direct subscriber, but it gets it over single TCP connection from [aggregator](#aggregator). This indirection simplifies subscriber code (only one connection to manage) and deployment (fewer firewall reconfigurations).**
+**2) An indirect subscriber receives data points indirectly, i.e. from [aggregator](#aggregator).**
 
 ### time series
 
