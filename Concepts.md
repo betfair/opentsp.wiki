@@ -167,7 +167,7 @@ This extra step saves such subscribers from
 having to implement support for efficient handling
 of hundreds of concurrent forwarder connections.
 It also saves the operator from having to reconfigure
-any firewalls on the path between forwarders and Riemann.
+any firewalls on the network path between forwarders and Riemann.
 As usual,
 aggregator's relay list is downloaded from controller.
 
