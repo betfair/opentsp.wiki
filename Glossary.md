@@ -49,12 +49,12 @@ through continuous statistical aggregation.
 
 ### time series
 
-**Data points representing regular sampling of a variable (e.g. cpu utilization of the local host).**
+**Sequence of data points created based on periodic sampling of the same variable (e.g. cpu utilization of the local host). In a line plot, it corresponds to the line itself.**
 **Produced by plugins.**
 
 ### time series identifier
 
-Human-readable name for a sequence of data points tracking the same variable. In a line plot, it corresponds to line's label in the legend (key) section.
+Human-readable name of a time series. In a line plot, it corresponds to line's label in the legend (key) section.
 
 The identifier consists of two sections:
 
