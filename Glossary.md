@@ -20,7 +20,7 @@ Central service responsible for cluster management.
 
 ### filter
 
-Ruleset used to rewrite data points on the fly.
+Ruleset used to drop data points, or to rewrite them before publishing to subscribers.
 
 ### forwarder
 
