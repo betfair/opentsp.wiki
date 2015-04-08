@@ -11,7 +11,9 @@ Look up unfamiliar terms in the [glossary](Glossary).
 
 ### man5
 
-[statse(5)](#statse5) - protocol for exporting event-based metric data
+[statse(5)](#statse5) - import event-based metric data
+
+TODO: [tsp(5)](#tsp5) - import periodically sampled metric data
 
 ### man8
 
