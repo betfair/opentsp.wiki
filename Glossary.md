@@ -43,9 +43,8 @@ through continuous statistical aggregation.
 
 **User program that consumes the [feed](#feed).**
 
-**1) A direct subscriber receives points directly from [forwarders](#forwarder) and the [poller](#poller).**
-
-**2) An indirect subscriber receives data points indirectly, i.e. from [aggregator](#aggregator).**
+1. **An indirect subscriber receives data points from [aggregator](#aggregator).**
+2. A direct subscriber receives points from [forwarders](#forwarder) and the [poller](#poller).
 
 ### time series
 
