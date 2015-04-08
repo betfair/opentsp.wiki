@@ -10,7 +10,7 @@ Central service responsible for cluster management.
 
 ### data point
 
-**Value of a [time series](#time-series) at the given time.**
+**Value representing sampling of a variable at a specific time. Element of a [time series](#time-series).**
 
 **In a line plot, it corresponds to every (x,y) that contributes to line's shape.**
 
