@@ -2,7 +2,7 @@
 
 ### aggregator
 
-Service that publishes a feed that carries data points pertaining to all hosts.
+**Central service acting as a publisher of a feed that carries data points pertaining to all hosts.**
 
 ### controller
 
@@ -23,11 +23,11 @@ Ruleset used to rewrite data points on the fly.
 
 ### forwarder
 
-Agent that publishes a feed that carries data points pertaining to the local host.
+**Agent distributed to every host. Publisher of a feed that carries data points pertaining to the local host.**
 
 ### plugin
 
-**User program that submits data points to the pipeline.**
+**User program that extracts data points from the local host (if executed by forwarder) or from remote hosts (if executed by poller). It submits these points to forwarder/poller for filtering and delivery to subscribers.**
 
 ### poller
 
