@@ -57,6 +57,6 @@ Human-readable name of a [time series](#time-series). In a line plot, it corresp
 
 The identifier consists of two sections:
 
-Metric: A dot-delimited string that represents a broad category of time series (e.g. filesys.usage).
+Metric: A dot-delimited string that represents a broad category of time series (e.g. os.filesystem.usage).
 
 Tags: List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
