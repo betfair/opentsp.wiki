@@ -1,8 +1,6 @@
-> Key concepts are in **bold**.
-
 ### aggregator
 
-**Central service acting as a publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to all hosts. This feed is effectively a union of [forwarder](#forwarder) and [poller](#poller) feeds.**
+Central service acting as a publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to all hosts. This feed is effectively a union of [forwarder](#forwarder) and [poller](#poller) feeds.
 
 ### controller
 
@@ -10,13 +8,13 @@ Central service responsible for cluster management.
 
 ### data point
 
-**Numeric value obtained by reading of a statistic at a specific time. Element of a [time series](#time-series). Produced by [plugins](#plugin).**
+Numeric value obtained by reading of a statistic at a specific time. Element of a [time series](#time-series). Produced by [plugins](#plugin).
 
-**In a line plot, it corresponds to every (x,y) that contributes to line's shape.**
+In a line plot, it corresponds to every (x,y) that contributes to line's shape.
 
 ### feed
 
-**TCP connection carrying real-time stream of recently extracted [data points](#data-point). Produced by [forwarder](#forwarder), [poller](#poller), and [aggregator](#aggregator).**
+TCP connection carrying real-time stream of recently extracted [data points](#data-point). Produced by [forwarder](#forwarder), [poller](#poller), and [aggregator](#aggregator).
 
 ### filter
 
@@ -24,11 +22,11 @@ Ruleset used to drop [data points](#data-point) received from [plugins](#plugin)
 
 ### forwarder
 
-**Agent distributed to every host. Publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to the local host.**
+Agent distributed to every host. Publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to the local host.
 
 ### plugin
 
-**User program running a loop that extracts [data points](#data-point) from the local host (if executed by [forwarder](#forwarder)) or from remote hosts (if executed by [poller](#poller)). It submits these points to forwarder/poller for [filtering](#filter) and delivery to [subscribers](#subscriber).**
+User program running a loop that extracts [data points](#data-point) from the local host (if executed by [forwarder](#forwarder)) or from remote hosts (if executed by [poller](#poller)). It submits these points to forwarder/poller for [filtering](#filter) and delivery to [subscribers](#subscriber).
 
 ### poller
 
@@ -41,16 +39,16 @@ through continuous statistical aggregation.
 
 ### subscriber
 
-**User program that consumes the [feed](#feed).**
+User program that consumes the [feed](#feed).
 
-1. **An indirect subscriber receives data points from [aggregator](#aggregator).**
-2. A direct subscriber receives points from [forwarders](#forwarder) and the [poller](#poller).
+1. Indirect: receives data points from [aggregator](#aggregator).
+2. Direct receives points from [forwarders](#forwarder) and the [poller](#poller).
 
 ### time series
 
-**Sequence of [data points](#data-point) created by periodically reading the value of a statistic (e.g. cpu utilization of the local host).**
+Sequence of [data points](#data-point) created by periodically reading the value of a statistic (e.g. cpu utilization of the local host).
 
-**In a line plot, it corresponds to the line itself.**
+In a line plot, it corresponds to the line itself.
 
 ### time series identifier
 
