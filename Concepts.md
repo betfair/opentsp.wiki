@@ -6,7 +6,7 @@
 
 # OVERVIEW
 
-The overarching goal is:
+The overarching goal is to
 _make all cluster metrics accessible as a real-time stream API_.
 
 The API provides a raw data feed
