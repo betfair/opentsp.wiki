@@ -11,7 +11,7 @@ Central service responsible for cluster management.
 
 ### data point
 
-**Value of a [time series](#timeseries) at the given time. In a line plot, it corresponds to every (X,Y) that contributes to line's shape.**
+**Value of a [time series](#time-series) at the given time. In a line plot, it corresponds to every (X,Y) that contributes to line's shape.**
 
 ### feed
 
