@@ -49,7 +49,7 @@ through continuous statistical aggregation.
 User program that consumes the [feed](#feed).
 
 1. Indirect: receives data points from [aggregator](#aggregator).
-2. Direct receives points from [forwarders](#forwarder) and the [poller](#poller).
+2. Direct receives data points from [forwarders](#forwarder) and the [poller](#poller).
 
 ### time series
 
