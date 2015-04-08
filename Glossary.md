@@ -2,7 +2,7 @@
 
 ### aggregator
 
-**Central service acting as a publisher of the feed that carries [data points](#data-point) pertaining to all hosts.**
+**Central service acting as a publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to all hosts.**
 **In other words, it publishes a union of [forwarder](#forwarder) and [poller](#poller) feeds.**
 
 ### controller
@@ -28,15 +28,15 @@ Ruleset used to drop [data points](#data-point) received from [plugins](#plugin)
 
 ### plugin
 
-**User program that extracts data points from the local host (if executed by forwarder) or from remote hosts (if executed by poller). It submits these points to forwarder/poller for filtering and delivery to subscribers.**
+**User program that extracts [data points](#data-point) from the local host (if executed by [forwarder](#forwarder)) or from remote hosts (if executed by [poller](#poller)). It submits these points to forwarder/poller for [filtering](#filter) and delivery to [subscribers](#subscriber).**
 
 ### poller
 
-Central service acting as a publisher of the feed that carries data points pertaining to remote hosts (e.g. SNMP devices).
+Central service acting as a publisher of the [feed](#feed) that carries [data points](#data-point) pertaining to remote hosts (e.g. SNMP devices).
 
 ### statse
 
-Plugin responsible for deriving data points from event streams (e.g. web logs)
+[Plugin](#plugin) responsible for deriving [data points](#data-point) from event streams (e.g. web logs)
 through continuous statistical aggregation.
 
 ### subscriber
