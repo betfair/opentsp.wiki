@@ -3,10 +3,11 @@
 ### aggregator
 
 **Central service acting as a publisher of the feed that carries data points pertaining to all hosts.**
+**In other words, it publishes a union of forwarder and poller feeds.**
 
 ### controller
 
-Service responsible for cluster management.
+Central service responsible for cluster management.
 
 ### data point
 
@@ -31,7 +32,7 @@ Ruleset used to rewrite data points on the fly.
 
 ### poller
 
-Service that publishes a feed that carries data points pertaining to remote hosts (e.g. SNMP devices).
+Central service acting as a publisher of the feed that carries data points pertaining to remote hosts (e.g. SNMP devices).
 
 ### statse
 
