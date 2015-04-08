@@ -2,7 +2,7 @@
 
 ### aggregator
 
-**Central service acting as a publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to all hosts.**
+**Central service acting as a publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to all hosts (union of [forwarder](#forwarder) and [poller](#poller) feeds).**
 
 ### controller
 
