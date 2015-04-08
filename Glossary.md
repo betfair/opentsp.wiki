@@ -10,7 +10,9 @@ Central service responsible for cluster management.
 
 ### data point
 
-**Value of a [time series](#time-series) at the given time. In a line plot, it corresponds to every (x,y) that contributes to line's shape.**
+**Value of a [time series](#time-series) at the given time.**
+
+**In a line plot, it corresponds to every (x,y) that contributes to line's shape.**
 
 ### feed
 
@@ -46,15 +48,19 @@ through continuous statistical aggregation.
 
 ### time series
 
-**Sequence of [data points](#data-point) created based on periodic sampling of the same variable (e.g. cpu utilization of the local host). In a line plot, it corresponds to the line itself.**
+**Sequence of [data points](#data-point) created based on periodic sampling of the same variable (e.g. cpu utilization of the local host).**
 **Produced by [plugins](#plugin).**
+
+**In a line plot, it corresponds to the line itself.**
 
 ### time series identifier
 
-Human-readable name of a [time series](#time-series). In a line plot, it corresponds to line's label in the legend (key) section.
+Human-readable name of a [time series](#time-series).
 
 The identifier consists of two sections:
 
 Metric: A dot-delimited string that represents a broad category of time series (e.g. os.filesystem.usage).
 
 Tags: List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
+
+In a line plot, time series identifier corresponds to line's label in the legend (key) section.
