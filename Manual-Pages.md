@@ -7,7 +7,11 @@ Look up unfamiliar terms in the [glossary](Glossary).
 
 [collect-statse(1)](#collect-statse1) - derive time series from a flow of Statse records
 
+***
+
 [statse(5)](#statse5) - protocol for exporting event-based metric data
+
+***
 
 [tsp-aggregator(8)](#tsp-aggregator8) - aggregate time series
 
