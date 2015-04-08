@@ -26,7 +26,14 @@ Agent distributed to every host. Publisher of a [feed](#feed) that carries [data
 
 ### plugin
 
-User program running a loop that extracts [data points](#data-point) from the local host (if executed by [forwarder](#forwarder)) or from remote hosts (if executed by [poller](#poller)). It submits these points to forwarder/poller for [filtering](#filter) and delivery to [subscribers](#subscriber).
+User program running a loop that extracts [data points](#data-point)
+from the local host (if executed by [forwarder](#forwarder))
+or from remote hosts (if executed by [poller](#poller)).
+It writes these points to standard output,
+one line per data point.
+Standard output is typically a pipe to forwarder or poller,
+which evaluate the points using the [filter](#filter)
+and publish the final points to [subscribers](#subscriber).
 
 ### poller
 
