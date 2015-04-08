@@ -222,6 +222,8 @@ which does not require consolidated feed,
 and in fact scales better with many partial feeds
 because of its thread-per-connection design.
 
+_TABLE_OF_DIRECT_VS_INDIRECT_PROS_AND_CONS_
+
 # FITNESS FOR PURPOSE
 
 The information contained in this section
