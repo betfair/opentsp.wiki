@@ -14,8 +14,7 @@ Central service responsible for cluster management.
 
 ### feed
 
-1. **Indirect: [subscriber](#subscriber) connection carrying [data points](#data-point) pertaining to all hosts.**
-2. Direct: subscriber connection carrying data points pertaining to specific host.
+**TCP connection carrying a real-time stream of recently extracted [data points](#data-point). Produced by [forwarder](#forwarder), [poller](#poller), and [aggregator](#aggregator).**
 
 ### filter
 
