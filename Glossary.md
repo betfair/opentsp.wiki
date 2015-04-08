@@ -40,11 +40,11 @@ through continuous statistical aggregation.
 
 ### subscriber
 
-**User program that consumes data points from the pipeline (e.g. time series database).**
+**User program that consumes data points from the pipeline, for example in order to store them in a database, or to analyse them on the fly. A direct subscriber reads directly from forwarders and the poller. An indirect subscriber reads from just the aggregator, which simplifies subscriber code (only one connection to manage) and deployment (fewer firewall reconfigurations).**
 
 ### time series
 
-**Data points representing regular sampling of a variable (e.g. of %cpu used)**
+**Data points representing regular sampling of a variable (e.g. cpu utilization of the local host).**
 **Produced by plugins.**
 
 ### time series identifier
