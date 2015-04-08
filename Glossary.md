@@ -59,8 +59,7 @@ Human-readable name of a [time series](#time-series).
 
 The identifier consists of two sections:
 
-Metric: A dot-delimited string that represents a broad category of time series (e.g. os.filesystem.usage).
+1. Metric: A dot-delimited string that represents a broad category of time series (e.g. os.filesystem.usage).
+2. Tags: List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
 
-Tags: List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
-
-In a line plot, time series identifier corresponds to line's label in the legend (key) section.
+In a line plot, it corresponds to line's label in the legend (key) section.
