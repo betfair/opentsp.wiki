@@ -30,7 +30,7 @@ User program running a loop that extracts [data points](#data-point) from the lo
 
 ### poller
 
-Central service acting as a publisher of the [feed](#feed) that carries [data points](#data-point) pertaining to remote hosts (e.g. SNMP devices).
+Central service acting as a publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to remote hosts (e.g. SNMP devices).
 
 ### statse
 
