@@ -28,7 +28,7 @@ Ruleset used to drop [data points](#data-point) received from [plugins](#plugin)
 
 ### plugin
 
-**User program that extracts [data points](#data-point) from the local host (if executed by [forwarder](#forwarder)) or from remote hosts (if executed by [poller](#poller)). It submits these points to forwarder/poller for [filtering](#filter) and delivery to [subscribers](#subscriber).**
+**User program running a loop that extracts [data points](#data-point) from the local host (if executed by [forwarder](#forwarder)) or from remote hosts (if executed by [poller](#poller)). It submits these points to forwarder/poller for [filtering](#filter) and delivery to [subscribers](#subscriber).**
 
 ### poller
 
