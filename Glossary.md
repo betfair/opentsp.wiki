@@ -50,7 +50,7 @@ through continuous statistical aggregation.
 ### time series
 
 **Sequence of [data points](#data-point) created based on periodic sampling of the same variable (e.g. cpu utilization of the local host). In a line plot, it corresponds to the line itself.**
-**Produced by plugins.**
+**Produced by [plugins](#plugin).**
 
 ### time series identifier
 
