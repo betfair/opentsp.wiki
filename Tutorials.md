@@ -5,6 +5,8 @@
 * [Poll remote hosts](#poll-remote-hosts)
 * [Shed load](#shed-load)
 
+TODO: troubleshooting
+
 ## Write to OpenTSDB
 
 OpenTSDB is seen as a feed subscriber with special requirements:
