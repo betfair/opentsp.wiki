@@ -10,7 +10,7 @@ Service responsible for cluster management.
 
 ### data point
 
-**(id, time, value) triple representing a sample of variable's value at a specific time.**
+**Value of a time series at the given time. In a line plot, it corresponds to every (X,Y) point that contributes to line shape.**
 
 ### feed
 
