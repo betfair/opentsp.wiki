@@ -41,11 +41,11 @@ through continuous statistical aggregation.
 
 ### subscriber
 
-**User program that consumes data points from the pipeline, for example in order to store them in a database, or to analyse them on the fly.**
+**User program that consumes the [feed](#feed), for example in order to store them in a database, or to analyse them on the fly.**
 
-**1) A direct subscriber receives points directly from forwarders and the poller.**
+**1) A direct subscriber receives points directly from [forwarders](#forwarder) and the [poller](#poller).**
 
-**2) An indirect subscriber receives same data points as direct subscriber, but it gets them via aggregator. This indirection simplifies subscriber code (only one connection to manage) and deployment (fewer firewall reconfigurations).**
+**2) An indirect subscriber receives same data points as direct subscriber, but it gets them via [aggregator](#aggregator). This indirection simplifies subscriber code (only one connection to manage) and deployment (fewer firewall reconfigurations).**
 
 ### time series
 
