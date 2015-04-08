@@ -41,7 +41,7 @@ through continuous statistical aggregation.
 
 ### subscriber
 
-**User program that consumes the [feed](#feed), for example in order to store them in a database, or to analyse them on the fly.**
+**User program that consumes the [feed](#feed).**
 
 **1) A direct subscriber receives points directly from [forwarders](#forwarder) and the [poller](#poller).**
 
