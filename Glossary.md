@@ -2,7 +2,7 @@
 
 ### aggregator
 
-**Central service acting as a publisher of the feed that carries [data points](#datapoint) pertaining to all hosts.**
+**Central service acting as a publisher of the feed that carries [data points](#data-point) pertaining to all hosts.**
 **In other words, it publishes a union of [forwarder](#forwarder) and [poller](#poller) feeds.**
 
 ### controller
@@ -15,16 +15,16 @@ Central service responsible for cluster management.
 
 ### feed
 
-1. **TCP stream carrying [data points](#datapoint) pertaining to all hosts (indirect feed).**
+1. **TCP stream carrying [data points](#data-point) pertaining to all hosts (indirect feed).**
 2. TCP stream carrying data points pertaining to the local host (direct feed).
 
 ### filter
 
-Ruleset used to drop [data points](#datapoint) received from [plugins](#plugin), or to rewrite them before publishing to [subscribers](#subscriber).
+Ruleset used to drop [data points](#data-point) received from [plugins](#plugin), or to rewrite them before publishing to [subscribers](#subscriber).
 
 ### forwarder
 
-**Agent distributed to every host. Publisher of a [feed](#feed) that carries [data points](#datapoint) pertaining to the local host.**
+**Agent distributed to every host. Publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to the local host.**
 
 ### plugin
 
