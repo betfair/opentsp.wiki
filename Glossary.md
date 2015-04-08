@@ -49,17 +49,15 @@ through continuous statistical aggregation.
 
 ### time series
 
-**Sequence of data points created based on periodic sampling of the same variable (e.g. cpu utilization of the local host). In a line plot, it corresponds to the line itself.**
+**Sequence of [data points](#data-point) created based on periodic sampling of the same variable (e.g. cpu utilization of the local host). In a line plot, it corresponds to the line itself.**
 **Produced by plugins.**
 
 ### time series identifier
 
-Human-readable name of a time series. In a line plot, it corresponds to line's label in the legend (key) section.
+Human-readable name of a [time series](#time-series). In a line plot, it corresponds to line's label in the legend (key) section.
 
 The identifier consists of two sections:
 
-Metric: the first section of a time series identifier.
-A dot-delimited string that represents a broad category of time series (e.g. filesys.usage).
+Metric: A dot-delimited string that represents a broad category of time series (e.g. filesys.usage).
 
-Tags: the second section of a time series identifier.
-List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
+Tags: List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
