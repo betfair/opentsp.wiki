@@ -54,7 +54,9 @@ through continuous statistical aggregation.
 
 ### time series identifier
 
-The id part in the (id, time, value) data point triple.
+Human-readable name for a sequence of data points tracking the same variable. In a line plot, it corresponds to line's label in the legend (key) section.
+
+The identifier consists of two sections:
 
 Metric: the first section of a time series identifier.
 A dot-delimited string that represents a broad category of time series (e.g. filesys.usage).
