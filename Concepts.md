@@ -129,7 +129,7 @@ Forwarder starts the procfs.sh child on startup,
 and restarts it in case of crashes, hangs, or new releases
 (detected by periodically checking mtime of procfs.sh).
 
-It rewrites every incoming point using a filter ruleset
+Forwarder rewrites every incoming point using a filter ruleset
 downloaded from controller.
 The main role of the filter is
 to decorate points with host-identifying tags.
