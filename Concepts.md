@@ -126,7 +126,8 @@ would look as follows:
 <img src="http://opentsp.org/wiki/lifecycle.svg">
 
 Forwarder starts the procfs.sh child on startup,
-and restarts it in case of crashes, hangs, or mtime changes.
+and restarts it in case of crashes, hangs, or upgrades
+(detected by periodically checking mtime of procfs.sh).
 
 It rewrites every incoming point using a filter ruleset
 downloaded from controller.
