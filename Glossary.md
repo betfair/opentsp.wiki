@@ -8,7 +8,7 @@ Central service responsible for cluster management.
 
 ### data point
 
-Numeric value obtained by reading of a statistic at a specific time. Element of a [time series](#time-series). Produced by [plugins](#plugin).
+Numeric value obtained by reading of a statistic at a specific time. Element of a [time series](#time-series). Every line output by a [plugin](#plugin) is a data point.
 
 In a line plot, it corresponds to every (x,y) that contributes to line's shape.
 
