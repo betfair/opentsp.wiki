@@ -16,7 +16,7 @@ Central service responsible for cluster management.
 
 ### feed
 
-**TCP connection carrying a real-time stream of recently extracted [data points](#data-point). Produced by [forwarder](#forwarder), [poller](#poller), and [aggregator](#aggregator).**
+**TCP connection carrying real-time stream of recently extracted [data points](#data-point). Produced by [forwarder](#forwarder), [poller](#poller), and [aggregator](#aggregator).**
 
 ### filter
 
