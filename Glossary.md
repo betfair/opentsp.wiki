@@ -32,7 +32,7 @@ or from remote hosts (if executed by [poller](#poller)).
 It writes these points to standard output,
 one line per data point.
 Standard output is typically a pipe to forwarder or poller,
-which evaluate the points using the [filter](#filter)
+which evaluate the points using a [filter](#filter)
 and publish the final points to [subscribers](#subscriber).
 
 ### poller
