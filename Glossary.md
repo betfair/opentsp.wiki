@@ -74,4 +74,5 @@ Metric: A dot-delimited string that represents a broad category of time series (
 
 Tags: List of key=value pairs that subdivide metric along independent dimensions (e.g. host=localhost,mount=/var/log).
 
-In a line plot, it corresponds to line's label in the legend (key) section.
+In a line plot,
+time series identifier corresponds to line's label in the legend (key) section.
