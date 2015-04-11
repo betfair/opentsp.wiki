@@ -22,7 +22,10 @@ Ruleset used to drop [data points](#data-point) received from [plugins](#plugin)
 
 ### forwarder
 
-Agent distributed to every host. Publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to the local host.
+Lightweight agent distributed to every host.
+Reads [data points](#data-point) from [plugins](#plugin)
+and publishes them in a single [feed](#feed)
+to any [subscribers](#subscriber).
 
 ### plugin
 
@@ -37,7 +40,11 @@ and publish the final points to [subscribers](#subscriber).
 
 ### poller
 
-Central service acting as a publisher of a [feed](#feed) that carries [data points](#data-point) pertaining to remote hosts (e.g. SNMP devices).
+Central service polling remote hosts,
+for example SNMP-only devices.
+Reads [data points](#data-point) from [plugins](#plugin)
+and publishes them in a single [feed](#feed)
+to any [subscribers](#subscriber).
 
 ### statse
 
