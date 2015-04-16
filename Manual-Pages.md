@@ -2,8 +2,6 @@ This document contains
 snapshots of all man pages released with TSP.
 Look up unfamiliar terms in the [glossary](Glossary).
 
-## Index
-
 ### man1
 
 [collect-netscaler(1)](#collect-netscaler1) - collect metrics from NetScaler load balancer
