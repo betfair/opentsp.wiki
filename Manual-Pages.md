@@ -6,6 +6,8 @@ Look up unfamiliar terms in the [glossary](Glossary).
 
 ### man1
 
+[collect-netscaler(1)](#collect-netscaler1) - collect metrics from NetScaler load balancer
+
 [collect-statse(1)](#collect-statse1) - derive time series from a flow of Statse records
 
 ### man5
@@ -52,6 +54,80 @@ a low-level detail.
 Humans only ever edit [controller](#tsp-controller8)'s config,
 which is currently xml-based
 (although it may get replaced with dedicated syntax eventually).
+
+## collect-netscaler(1)
+
+    NAME
+           collect-netscaler - collect metrics from NetScaler load balancer
+
+    SYNOPSIS
+           collect-netscaler [-uv] [-a path] [-i interval] host
+
+    DESCRIPTION
+           collect-netscaler  polls  the  specified  load balancer host for metric
+           data, translates it to OpenTSDB format, and writes the resulting  lines
+           to standard output.
+
+           Metrics  are  obtained  from  the  Nitro API, which is a HTTP interface
+           exposed by NetScaler load balancers from Citrix Systems.   The  metrics
+           are rooted in the netscaler branch of the metrics hierarchy.
+
+           -a path
+                  Set  path  to  a file containing the authentication secret.  The
+                  file contains single JSON object with string  properties:  User-
+                  name, Password. The default path is ./auth.
+
+           -i interval
+                  Set polling interval. Default: 7s.
+
+           -u
+                  Disable transport security. Use HTTPS but skip certificate veri-
+                  fication.
+
+           -v
+                  Print debugging information.
+
+    EXAMPLE
+           Poll netscaler01.example.com using the given auth credentials:
+
+           #!/bin/bash
+
+           exec collect-netscaler -a /dev/stdin netscaler01.example.com << 'EOF'
+           {
+                   "Username": "opentsp",
+                   "Password": "13donkeys",
+           }
+           EOF
+
+    SEE ALSO
+           tsp-poller(8)
+
+    BUGS
+           At startup, collect-netscaler begins a learning process aimed  at  dis-
+           covering  the  available  VServer-to-service bindings. This process may
+           take a few minutes to complete because of performance bugs in the Nitro
+           API. While it is in progress, some metrics are unavailable.
+
+           Nitro  API suffers from regular crashes. It recovers automatically, but
+           while it is restarting, no data is being collected. These data gaps can
+           be correlated to i/o timeout errors logged on standard error.
+
+           Most NetScaler metrics are updated on a ~7-second schedule on the Nitro
+           API side. It is possible for collect-netscaler to  make  a  query  that
+           results in a response payload that is an exact duplicate of the preced-
+           ing response's payload. Counters carried in such stale  response  cause
+           visualization  artifacts: when they are used to plot rate-per-second of
+           a counter, they cause the plotted line  to  incorrectly  drop  to  Y=0.
+           This  makes  it difficult to distinguish true drops from the artificial
+           ones.  Luckily, some metrics  are  available  in  two  variants:  total
+           counter and rate-per-second gauge. For these metrics, collect-netscaler
+           emits only the pre-computed rate-per-second gauge (which does not  lead
+           to visualization artifacts), and ignores the total counter.
+
+           Some  VServers are deliberately omitted. A VServer must receive traffic
+           within the past 24 hours in order to be considered for collection. This
+           restriction  protects OpenTSDB server from creating metrics for defunct
+           VServers.
 
 ## collect-statse(1)
 
