@@ -120,7 +120,7 @@ reconfigure an entire computer network.
 # LIFETIME OF A DATA POINT
 
 The processing stages of
-of a data point created by
+a data point created by
 a hypothetical procfs collector:
 
 <img src="http://opentsp.org/wiki/lifecycle.svg">
