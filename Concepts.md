@@ -26,7 +26,7 @@ _HIGH_LEVEL_GRAPH_GOES_HERE_
 
 # ARCHITECTURE
 
-TSP is broken down in a few services (white boxes):
+Core of TSP is broken down in a few services (white boxes):
 
 <img src="http://opentsp.org/wiki/services.svg">
 
