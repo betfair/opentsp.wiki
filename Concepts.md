@@ -142,7 +142,7 @@ In this case,
 forwarder has learned about two relays: OpenTSDB and aggregator.
 
 Every point is transmitted twice:
-each relays gets a copy of the point over a
+each relay gets a copy of the point over a
 long-lived connection.
 If a relay cannot keep up with the rate of data point arrivals,
 its forwarder-side queue eventually fills,
