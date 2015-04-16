@@ -95,7 +95,7 @@ which is currently xml-based
            exec collect-netscaler -a /dev/stdin netscaler01.example.com << 'EOF'
            {
                    "Username": "opentsp",
-                   "Password": "13donkeys",
+                   "Password": "13donkeys"
            }
            EOF
 
