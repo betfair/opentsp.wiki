@@ -18,8 +18,15 @@ adding the following entry to ```/etc/tsp-controller/network```:
 
     <subscriber id="tsd" host="tsd.example.com" direct="true" dedup="true"/>
 
-In case your OpenTSDB servers aren't reachable via single domain name,
-list all domain names separated using commas.
+In case your OpenTSDB servers aren't reachable via single domain name (e.g. a VIP),
+provide domain names of OpenTSDB servers as a comma-separated list:
+
+    <subscriber
+     id="tsd"
+     host="tsd01.example.com,tsd02.example.com"
+     direct="true"
+     dedup="true"
+    />
 
 Apply by restarting controller:
 
