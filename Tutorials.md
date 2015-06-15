@@ -33,7 +33,7 @@ Apply by restarting controller:
     service tsp-controller restart
 
 Once the config propagates (about 1 minute),
-tsd.example.com will start receiving feeds on
+OpenTSDB will start receiving feeds on
 TCP/4242 from all forwarders and the poller.
 
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
