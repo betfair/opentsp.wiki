@@ -30,4 +30,4 @@ which are standalone and independent programs.
 New data sinks are integrated as remote services
 that receive a copy of the metric feed.
 
-Learn more by reading [[Documentation]].
+Continue to [[Documentation]].
