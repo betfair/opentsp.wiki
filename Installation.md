@@ -141,4 +141,6 @@ Look for a substring that looks like ```host=foo01.example.com```.
 If data is missing,
 read the logs under ```/var/log/tsp```.
 
-The installation is now complete. See [[Tutorials]] to learn about common use cases.
+Continue to [[Tutorials]].
+
+Return to [[Documentation]].
