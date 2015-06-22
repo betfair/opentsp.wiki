@@ -14,4 +14,4 @@ and so on.
 The current release is LINK_GOES_HERE,
 released DATE_GOES_HERE.
 
-See the [[Status]] page for more information about the project.
+Continue to [[Status]].
