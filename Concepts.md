@@ -336,4 +336,6 @@ There is nothing more demotivating than waiting for
 a monitoring system to unblock/unbreak and supply fresh data,
 especially during an outage.
 
-Read [[Installation]] for the deployment instructions.
+Continue to [[Installation]].
+
+Return to [[Documentation]].
