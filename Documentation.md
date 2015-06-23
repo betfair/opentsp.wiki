@@ -1,5 +1,4 @@
 1) [[Concepts]]
-explains the core concepts of the system
 
 * 1.1. [Overview](https://github.com/betfair/opentsp/wiki/Concepts#overview)
 * 1.2. [Architecture](https://github.com/betfair/opentsp/wiki/Concepts#architecture)
@@ -8,7 +7,6 @@ explains the core concepts of the system
 * 1.5. [Fitness for Purpose](https://github.com/betfair/opentsp/wiki/Concepts#fitness-for-purpose)
 
 2) [[Installation]]
-helps you deploy to a production environment
 
 * 2.1. [Prerequisites](https://github.com/betfair/opentsp/wiki/Installation#0-prerequsites)
 * 2.2. [Deploy services](https://github.com/betfair/opentsp/wiki/Installation#1-deploy-services)
@@ -16,7 +14,6 @@ helps you deploy to a production environment
 * 2.4. [Test](https://github.com/betfair/opentsp/wiki/Installation#3-test)
 
 3) [[Tutorials]]
-teach how to do common tasks
 
 * 3.1. [Write to OpenTSDB](https://github.com/betfair/opentsp/wiki/Tutorials#write-to-opentsdb)
 * 3.2. [Collect operating system metrics](https://github.com/betfair/opentsp/wiki/Tutorials#collect-operating-system-metrics)
@@ -26,7 +23,6 @@ teach how to do common tasks
 * 3.6. [Shed load](https://github.com/betfair/opentsp/wiki/Tutorials#shed-load)
 
 4) [[Manual Pages]]
-describe every component of the system
 
 * 4.1. [collect-netscaler(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#collect-netscaler1)
 * 4.2. [collect-statse(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#collect-statse1)
@@ -38,4 +34,3 @@ describe every component of the system
 * 4.8. [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
 
 5) [[Glossary]]
-explains the terminology
