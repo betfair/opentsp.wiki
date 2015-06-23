@@ -1,10 +1,10 @@
 1) [[Concepts]]
 
-* 1.1. [Overview](https://github.com/betfair/opentsp/wiki/Concepts#overview)
-* 1.2. [Architecture](https://github.com/betfair/opentsp/wiki/Concepts#architecture)
-* 1.3. [Lifetime of a Data Point](https://github.com/betfair/opentsp/wiki/Concepts#lifetime-of-a-data-point)
-* 1.4. [Feed](https://github.com/betfair/opentsp/wiki/Concepts#feed)
-* 1.5. [Fitness for Purpose](https://github.com/betfair/opentsp/wiki/Concepts#fitness-for-purpose)
+* 1.1. [Overview](https://github.com/betfair/opentsp/wiki/Concepts#11-overview)
+* 1.2. [Architecture](https://github.com/betfair/opentsp/wiki/Concepts#12-architecture)
+* 1.3. [Lifetime of a Data Point](https://github.com/betfair/opentsp/wiki/Concepts#13-lifetime-of-a-data-point)
+* 1.4. [Feed](https://github.com/betfair/opentsp/wiki/Concepts#14-feed)
+* 1.5. [Fitness for Purpose](https://github.com/betfair/opentsp/wiki/Concepts#15-fitness-for-purpose)
 
 2) [[Installation]]
 
