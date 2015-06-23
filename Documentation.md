@@ -15,12 +15,12 @@
 
 3) [[Tutorials]]
 
-* 3.1. [Write to OpenTSDB](https://github.com/betfair/opentsp/wiki/Tutorials#write-to-opentsdb)
-* 3.2. [Collect operating system metrics](https://github.com/betfair/opentsp/wiki/Tutorials#collect-operating-system-metrics)
-* 3.3. [Set the cluster tag](https://github.com/betfair/opentsp/wiki/Tutorials#set-the-cluster-tag)
-* 3.4. [Access the API](https://github.com/betfair/opentsp/wiki/Tutorials#access-the-api)
-* 3.5. [Poll remote hosts](https://github.com/betfair/opentsp/wiki/Tutorials#poll-remote-hosts)
-* 3.6. [Shed load](https://github.com/betfair/opentsp/wiki/Tutorials#shed-load)
+* 3.1. [Write to OpenTSDB](https://github.com/betfair/opentsp/wiki/Tutorials#31-write-to-opentsdb)
+* 3.2. [Collect operating system metrics](https://github.com/betfair/opentsp/wiki/Tutorials#32-collect-operating-system-metrics)
+* 3.3. [Set the cluster tag](https://github.com/betfair/opentsp/wiki/Tutorials#33-set-the-cluster-tag)
+* 3.4. [Access the API](https://github.com/betfair/opentsp/wiki/Tutorials#34-access-the-api)
+* 3.5. [Poll remote hosts](https://github.com/betfair/opentsp/wiki/Tutorials#35-poll-remote-hosts)
+* 3.6. [Shed load](https://github.com/betfair/opentsp/wiki/Tutorials#36-shed-load)
 
 4) [[Manual Pages]]
 
