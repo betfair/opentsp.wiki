@@ -76,3 +76,5 @@ Tags: List of key=value pairs that subdivide metric along independent dimensions
 
 In a line plot,
 time series identifier corresponds to a label in the legend (key) section.
+
+Return to [[Documentation]].
