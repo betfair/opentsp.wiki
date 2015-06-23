@@ -24,13 +24,13 @@
 
 4) [[Manual Pages]]
 
-* 4.1. [collect-netscaler(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#collect-netscaler1)
-* 4.2. [collect-statse(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#collect-statse1)
-* 4.3. [statse(5)](https://github.com/betfair/opentsp/wiki/Manual-Pages#statse5)
-* 4.4. [tsp(5)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp5)
-* 4.5. [tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
-* 4.6. [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
-* 4.7. [tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
-* 4.8. [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
+* 4.1. [collect-netscaler(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#41-collect-netscaler1)
+* 4.2. [collect-statse(1)](https://github.com/betfair/opentsp/wiki/Manual-Pages#42-collect-statse1)
+* 4.3. [statse(5)](https://github.com/betfair/opentsp/wiki/Manual-Pages#43-statse5)
+* 4.4. [tsp(5)](https://github.com/betfair/opentsp/wiki/Manual-Pages#44-tsp5)
+* 4.5. [tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#45-tsp-aggregator8)
+* 4.6. [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#46-tsp-controller8)
+* 4.7. [tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#47-tsp-forwarder8)
+* 4.8. [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#48-tsp-poller8)
 
 5) [[Glossary]]
