@@ -8,10 +8,10 @@
 
 2) [[Installation]]
 
-* 2.1. [Prerequisites](https://github.com/betfair/opentsp/wiki/Installation#0-prerequsites)
-* 2.2. [Deploy services](https://github.com/betfair/opentsp/wiki/Installation#1-deploy-services)
-* 2.3. [Register aggregator and poller hosts](https://github.com/betfair/opentsp/wiki/Installation#2-register-aggregator-and-poller-hosts)
-* 2.4. [Test](https://github.com/betfair/opentsp/wiki/Installation#3-test)
+* 2.1. [Prerequisites](https://github.com/betfair/opentsp/wiki/Installation#21-prerequsites)
+* 2.2. [Deploy services](https://github.com/betfair/opentsp/wiki/Installation#22-deploy-services)
+* 2.3. [Register aggregator and poller hosts](https://github.com/betfair/opentsp/wiki/Installation#23-register-aggregator-and-poller-hosts)
+* 2.4. [Test](https://github.com/betfair/opentsp/wiki/Installation#24-test)
 
 3) [[Tutorials]]
 
