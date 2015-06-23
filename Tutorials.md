@@ -1,13 +1,13 @@
-* [Write to OpenTSDB](#write-to-opentsdb)
-* [Collect operating system metrics](#collect-operating-system-metrics)
-* [Set the cluster tag](#set-the-cluster-tag)
-* [Access the API](#access-the-api)
-* [Poll remote hosts](#poll-remote-hosts)
-* [Shed load](#shed-load)
+* [Write to OpenTSDB](#31-write-to-opentsdb)
+* [Collect operating system metrics](#32-collect-operating-system-metrics)
+* [Set the cluster tag](#33-set-the-cluster-tag)
+* [Access the API](#34-access-the-api)
+* [Poll remote hosts](#35-poll-remote-hosts)
+* [Shed load](#36-shed-load)
 
 TODO: troubleshooting
 
-## Write to OpenTSDB
+## 3.1. Write to OpenTSDB
 
 OpenTSDB is seen as a feed subscriber with special requirements:
 * It scales best when receiving feeds directly from forwarders (without indirecting via aggregator).
@@ -39,7 +39,7 @@ TCP/4242 from all forwarders and the poller.
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
 has more details about registering subscribers.
 
-## Collect operating system metrics
+## 3.2. Collect operating system metrics
 
 TSP does not ship a plugin that reads operating systems metrics.
 Instead,
@@ -62,7 +62,7 @@ by running the following command on the aggregator host:
 
     tcpdump -Alnp -i any "dst net localnet and dst port 4242" | grep "put proc\."
 
-## Set the cluster tag
+## 3.3. Set the cluster tag
 
 By default,
 data points obtained from TSP lack explicit server group information.
@@ -102,7 +102,7 @@ for all metrics originating at these three web hosts.
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
 has more details about the format of the ```config``` file.
 
-## Access the API
+## 3.4. Access the API
 
 In order to access the real-time API,
 you must write a job that accepts single TCP connection on TCP/4242,
@@ -157,7 +157,7 @@ and the third is the diagnostic message.
 [tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
 has more details on the data contract of the feed.
 
-## Poll remote hosts
+## 3.5. Poll remote hosts
 
 The
 [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
@@ -168,7 +168,7 @@ except these plugins are installed under ```/etc/tsp-poller/collect.d```.
 
 TODO: include collect-f5 and collect-netscaler examples.
 
-## Shed load
+## 3.6. Shed load
 
 Betfair experienced complete failure of OpenTSDB caused by
 partial failure of the underlying HBase layer.
