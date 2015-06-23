@@ -4,25 +4,25 @@ Look up unfamiliar terms in the [glossary](Glossary).
 
 ### man1
 
-[collect-netscaler(1)](#collect-netscaler1) - collect metrics from NetScaler load balancer
+[collect-netscaler(1)](#41-collect-netscaler1) - collect metrics from NetScaler load balancer
 
-[collect-statse(1)](#collect-statse1) - derive time series from a flow of Statse records
+[collect-statse(1)](#42-collect-statse1) - derive time series from a flow of Statse records
 
 ### man5
 
-[statse(5)](#statse5) - import event-based metric data
+[statse(5)](#43-statse5) - import event-based metric data
 
-TODO: [tsp(5)](#tsp5) - import periodically sampled metric data
+TODO: [tsp(5)](#44-tsp5) - import periodically sampled metric data
 
 ### man8
 
-[tsp-aggregator(8)](#tsp-aggregator8) - aggregate time series
+[tsp-aggregator(8)](#45-tsp-aggregator8) - aggregate time series
 
-[tsp-controller(8)](#tsp-controller8) - control the time series pipeline
+[tsp-controller(8)](#46-tsp-controller8) - control the time series pipeline
 
-[tsp-forwarder(8)](#tsp-forwarder8) - forward time series
+[tsp-forwarder(8)](#47-tsp-forwarder8) - forward time series
 
-[tsp-poller(8)](#tsp-poller8) - extract time series from remote hosts
+[tsp-poller(8)](#48-tsp-poller8) - extract time series from remote hosts
 
 ## Note about configuration
 
@@ -53,7 +53,7 @@ Humans only ever edit [controller](#tsp-controller8)'s config,
 which is currently xml-based
 (although it may get replaced with dedicated syntax eventually).
 
-## collect-netscaler(1)
+## 4.1. collect-netscaler(1)
 
     NAME
            collect-netscaler - collect metrics from NetScaler load balancer
@@ -127,7 +127,7 @@ which is currently xml-based
            restriction  protects OpenTSDB server from creating metrics for defunct
            VServers.
 
-## collect-statse(1)
+## 4.2. collect-statse(1)
 
     NAME
            collect-statse - derive time series from a flow of Statse records
@@ -251,7 +251,7 @@ which is currently xml-based
            tifier  to  the  metric  name of every outgoing record, for example the
            application's name.  Failing that, the records will be merged.
 
-## statse(5)
+## 4.3. statse(5)
 
     NAME
            statse - a protocol for exporting event-based metric data
@@ -416,7 +416,7 @@ which is currently xml-based
     SEE ALSO
            collect-statse(1)
 
-## tsp-aggregator(8)
+## 4.5. tsp-aggregator(8)
 
     NAME
            tsp-aggregator - aggregate time series
@@ -468,7 +468,7 @@ which is currently xml-based
     SEE ALSO
            tsp-forwarder(8)
 
-## tsp-controller(8)
+## 4.6. tsp-controller(8)
 
     NAME
            tsp-controller - control the time series pipeline
@@ -604,7 +604,7 @@ which is currently xml-based
                  dedup="true"/>
            </network>
 
-## tsp-forwarder(8)
+## 4.7. tsp-forwarder(8)
 
     NAME
            tsp-forwarder - forward time series
@@ -759,7 +759,7 @@ which is currently xml-based
                 }
            }
 
-## tsp-poller(8)
+## 4.8. tsp-poller(8)
 
     NAME
            tsp-poller - extract time series from remote hosts
