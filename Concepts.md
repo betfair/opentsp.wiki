@@ -1,8 +1,8 @@
-1. [Overview](#overview)
-2. [Architecture](#architecture)
-3. [Lifetime of a Data Point](#lifetime-of-a-data-point)
-4. [Feed](#feed)
-5. [Fitness for Purpose](#fitness-for-purpose)
+1. [Overview](#11-overview)
+2. [Architecture](#12-architecture)
+3. [Lifetime of a Data Point](#13-lifetime-of-a-data-point)
+4. [Feed](#14-feed)
+5. [Fitness for Purpose](#15-fitness-for-purpose)
 
 # 1.1. Overview
 
