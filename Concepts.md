@@ -4,7 +4,7 @@
 4. [Feed](#feed)
 5. [Fitness for Purpose](#fitness-for-purpose)
 
-# OVERVIEW
+# 1.1. Overview
 
 The overarching goal is to
 _make all cluster metrics accessible as a real-time stream API_.
@@ -24,7 +24,7 @@ or add service capacity by starting more containers.
 
 _HIGH_LEVEL_GRAPH_GOES_HERE_
 
-# ARCHITECTURE
+# 1.2. Architecture
 
 Core of TSP is broken down in a few services (white boxes):
 
@@ -117,7 +117,7 @@ dynamically reconfigure the pipeline
 analogously to how dhcpd(8) helps
 reconfigure an entire computer network.
 
-# LIFETIME OF A DATA POINT
+# 1.3. Lifetime of a Data Point
 
 The processing stages of
 a data point created by
@@ -171,7 +171,7 @@ any firewalls on the network path between forwarders and Riemann.
 As usual,
 aggregator's relay list is downloaded from controller.
 
-# FEED
+# 1.4. Feed
 
 The metric feed format is a plain-text sequence of lines,
 one data point per line.
@@ -224,7 +224,7 @@ because of its thread-per-connection design.
 
 _TABLE_OF_DIRECT_VS_INDIRECT_PROS_AND_CONS_
 
-# FITNESS FOR PURPOSE
+# 1.5. Fitness For Purpose
 
 The information contained in this section
 is not necessary for understanding TSP
