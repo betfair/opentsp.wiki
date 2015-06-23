@@ -1,7 +1,7 @@
-1. (Prerequisites)[#21-prerequsites]
-2. (Deploy services)[#22-deploy-services]
-3. (Register aggregator and poller hosts)[#23-register-aggregator-and-poller-hosts]
-4. (Test)[#24-test]
+1. [Prerequisites](#21-prerequsites)
+2. [Deploy services](#22-deploy-services)
+3. [Register aggregator and poller hosts](#23-register-aggregator-and-poller-hosts)
+4. [Test](#24-test)
 
 This guide takes you through
 the steps required to install TSP
