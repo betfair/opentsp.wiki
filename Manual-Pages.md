@@ -1,7 +1,7 @@
 1. [collect-netscaler(1)](#41-collect-netscaler1)
 2. [collect-statse(1)](#42-collect-statse1)
 3. [statse(5)](#43-statse5)
-4. [tsp(5)](#44-tsp5) (TODO)
+4. [tsp(5)](#44-tsp5)
 5. [tsp-aggregator(8)](#45-tsp-aggregator8)
 6. [tsp-controller(8)](#46-tsp-controller8)
 7. [tsp-forwarder(8)](#47-tsp-forwarder8)
