@@ -10,7 +10,7 @@ canonical placement of configs and logs,
 automatic log rotation,
 and so on.
 
-## 0. Prerequsites
+## 2.1. Prerequsites
 
 To make it easy to set up a local mirror,
 TSP is released in the form of a yum repository
@@ -42,9 +42,9 @@ Thereafter,
 the only use of disk is
 logging of occasional diagnostic message.
 
-## 1. Deploy services
+## 2.2. Deploy services
 
-### 1.1. controller
+### 2.2.1. controller
 
 [tsp-controller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-controller8)
 is a service responsible for cluster management.
@@ -56,7 +56,7 @@ Start it on every controller machine:
     service tsp-controller start
     chkconfig tsp-controller on
 
-### 1.2. forwarder
+### 2.2.2. forwarder
 
 [tsp-forwarder(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-forwarder8)
 is a lightweight agent that collects metrics
@@ -69,7 +69,7 @@ Start it on every server in the data center:
     service tsp start
     chkconfig tsp on
 
-### 1.3. poller
+### 2.2.3. poller
 
 [tsp-poller(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-poller8)
 is a service that collects metrics from remote hosts.
@@ -86,7 +86,7 @@ Start it on the poller machine:
     service tsp-poller start
     chkconfig tsp-poller on
 
-### 1.4. aggregator
+### 2.2.4. aggregator
 
 [tsp-aggregator(8)](https://github.com/betfair/opentsp/wiki/Manual-Pages#tsp-aggregator8)
 is a service that receives feeds from individual servers,
@@ -99,7 +99,7 @@ Start it on the aggregator machine:
     service tsp-aggregator start
     chkconfig tsp-aggregator on
 
-## 2. Register aggregator and poller hosts
+## 2.3. Register aggregator and poller hosts
 
 Forwarders must learn the address of the aggregator host
 before they can forward their feed to it.
@@ -128,7 +128,7 @@ Controller will propagate updated configuration to the forwarders
 (and the poller).
 The propagation delay is about 1 minute.
 
-## 3. Test
+## 2.4. Test
 
 Check health of the pipeline
 by running the following command on the aggregator host:
