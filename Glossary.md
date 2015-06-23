@@ -60,7 +60,7 @@ User program that consumes the [feed](#feed).
 
 ### time series
 
-Sequence of [data points](#data-point) created by periodically reading the value of a statistic (e.g. cpu utilization of the local host).
+Historical record of [data points](#data-point) created by periodically reading the value of a statistic (e.g. cpu utilization of the local host).
 
 In a line plot, it corresponds to the line itself.
 
