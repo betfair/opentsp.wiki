@@ -1,30 +1,15 @@
+1. [collect-netscaler(1)](#41-collect-netscaler1) - collect metrics from NetScaler load balancer
+2. [collect-statse(1)](#42-collect-statse1) - derive time series from a flow of Statse records
+3. [statse(5)](#43-statse5) - import event-based metric data
+4. [tsp(5)](#44-tsp5) - import periodically sampled metric data (TODO)
+5. [tsp-aggregator(8)](#45-tsp-aggregator8) - aggregate time series
+6. [tsp-controller(8)](#46-tsp-controller8) - control the time series pipeline
+7. [tsp-forwarder(8)](#47-tsp-forwarder8) - forward time series
+8. [tsp-poller(8)](#48-tsp-poller8) - extract time series from remote hosts
+
 This document contains
 snapshots of all man pages released with TSP.
 Look up unfamiliar terms in the [glossary](Glossary).
-
-### man1
-
-[collect-netscaler(1)](#41-collect-netscaler1) - collect metrics from NetScaler load balancer
-
-[collect-statse(1)](#42-collect-statse1) - derive time series from a flow of Statse records
-
-### man5
-
-[statse(5)](#43-statse5) - import event-based metric data
-
-TODO: [tsp(5)](#44-tsp5) - import periodically sampled metric data
-
-### man8
-
-[tsp-aggregator(8)](#45-tsp-aggregator8) - aggregate time series
-
-[tsp-controller(8)](#46-tsp-controller8) - control the time series pipeline
-
-[tsp-forwarder(8)](#47-tsp-forwarder8) - forward time series
-
-[tsp-poller(8)](#48-tsp-poller8) - extract time series from remote hosts
-
-## Note about configuration
 
 Many programs take an
 **-f**
