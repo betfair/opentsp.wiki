@@ -1,12 +1,13 @@
-**[[Home]]**
+## [[Home]]
 
-**[[Status]]**
+## [[Status]]
 
-**[[Documentation]]**
+## [[Documentation]]
+
 * [[Concepts]]
 * [[Installation]]
 * [[Tutorials]]
 * [[Manual Pages]]
 * [[Glossary]]
 
-**[[Contacts]]**
+## [[Contacts]]
