@@ -265,7 +265,7 @@ Pulling offers two advantages:
 (1) control over the sampling interval,
 (2) monitored programs don't require any changes.
 The main advantage of pushing
-is that each subscriber get a dedicated sender-side queue
+is that each subscriber gets a dedicated sender-side queue
 that helps recover from
 temporary network partition or receiver overload.
 Once the receiver becomes available again,
