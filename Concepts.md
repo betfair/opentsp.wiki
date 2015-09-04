@@ -181,7 +181,7 @@ A sample wire-level view of the data feed:
     put os.cpu.Percent 1423944435 0.2 host=www001.example.com
     put os.memory.Size 1423944435 129078112 host=www001.example.com type=Used
     put os.memory.Size 1423944435 5139616 host=www001.example.com type=Free
-    put os.cpu.percent 1423944445 100.0 host=www001.example.com
+    put os.cpu.Percent 1423944445 100.0 host=www001.example.com
     put os.memory.Size 1423944445 129078112 host=www001.example.com type=Used
     put os.memory.Size 1423944445 5139616 host=www001.example.com type=Free
 
