@@ -70,7 +70,7 @@ and forwards them to any subscribers.
 Start it on every server in the data center:
 
     yum install tsp
-    echo CONTROL_HOST=controller-vip >/etc/sysconfig/tsp
+    echo CONTROL_HOST=controller-vip:8084 >/etc/sysconfig/tsp
     service tsp start
     chkconfig tsp on
 
